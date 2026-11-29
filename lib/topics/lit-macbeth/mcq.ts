@@ -158,7 +158,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "tragic-hamartia-soliloquies",
         question:
-          "In Act 1 Scene 7, Macbeth opens his soliloquy: *\"If it were done when 'tis done, then 'twere well / It were done quickly.\"* What does his three-fold repetition of the vague pronoun *\"it\"* betray?",
+          "In Act 1 Scene 7, Macbeth opens his soliloquy: *\"If it were done when 'tis done, then 'twere well / It were done quickly.\"* What does his repeated use of the vague pronoun *\"it\"* betray?",
         options: [
           "Impatient bloodlust — he eagerly anticipates boasting publicly across Scotland after slaying King Duncan.",
           "Practical confusion — he has forgotten which guest chamber Lady Macbeth prepared for the sleeping King.",
@@ -167,7 +167,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         hints: [
-          "Notice he also calls the murder Duncan's 'taking-off' rather than 'assassination' at first.",
+          "Notice he also calls the murder Duncan's 'taking-off' and 'the deed' as well as 'it'.",
           "What linguistic device replaces a taboo horror with a bland pronoun?",
         ],
         explanation:
@@ -210,7 +210,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 1,
         hints: [
           "Notice the handle points 'toward my hand' and Macbeth himself suspects 'a dagger of the mind'.",
-          "Why does Shakespeare start the speech with questions before hardening into 'I have done'?",
+          "Why does Shakespeare start the speech with questions before hardening into 'I go, and it is done'?",
         ],
         explanation:
           "Whether staged as invisible or lit, Macbeth's own diagnosis (*\"dagger of the mind... heat-oppressed brain\"*) dramatises acute psychosomatic guilt projecting his ambition outward as if the weapon itself were leading him.",
@@ -221,7 +221,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "dramatic-structure-symmetry",
         question:
-          "Immediately after Duncan's murder in Act 2 Scene 2, Shakespeare writes:\n\n> *MACBETH: I have done the deed. Didst thou not hear a noise?*\n> *LADY MACBETH: I heard the owl scream and the crickets cry.*\n> *MACBETH: Did not you speak?*\n> *LADY MACBETH: When?*\n> *MACBETH: Now.*\n> *LADY MACBETH: As I descended?*\n\nWhat is the dramatic effect of **splitting single iambic pentameter lines** across rapid-fire half-lines here?",
+          "Immediately after Duncan's murder in Act 2 Scene 2, Shakespeare writes:\n\n> *MACBETH: I have done the deed. Didst thou not hear a noise?*\n> *LADY MACBETH: I heard the owl scream and the crickets cry.*\n> *LADY MACBETH: Did not you speak?*\n> *MACBETH: When?*\n> *LADY MACBETH: Now.*\n> *MACBETH: As I descended?*\n\nWhat is the dramatic effect of **splitting single iambic pentameter lines** across rapid-fire half-lines here?",
         options: [
           "It slows the theatrical tempo into solemn, stately court ritual, emphasising the dignity of Macbeth's impending coronation.",
           "It creates breathless conspiratorial panic and fractured rhythm, showing both partners' nerves trembling in unison.",
@@ -251,11 +251,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         hints: [
-          "Hear the grand rolling syllables of 'multitudinous seas incarnadine' alongside five plain one-syllable words.",
+          "Hear the grand rolling syllables of 'multitudinous seas incarnadine' alongside the plain, mostly one-syllable words of 'Making the green one red'.",
           "Contrast this with Lady Macbeth's 'A little water clears us of this deed'.",
         ],
         explanation:
-          "Shakespeare first stretches language to cosmic grandeur (*\"multitudinous seas incarnadine\"*) to show regicide polluting creation itself, then lands five stark **monosyllables** (*\"Making the green one red\"*) that refuse any rhetorical escape.",
+          "Shakespeare first stretches language to cosmic grandeur (*\"multitudinous seas incarnadine\"*) to show regicide polluting creation itself, then lands blunt, mostly monosyllabic Anglo-Saxon words (*\"Making the green one red\"*) that refuse any rhetorical escape.",
       },
       {
         id: "lit-macbeth-m1-q13",
@@ -389,7 +389,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "lady-macbeth-gender-guilt",
         question:
-          "Waiting outside Duncan's chamber in Act 2 Scene 2, Lady Macbeth confesses aside: *\"Had he not resembled / My father as he slept, I had done't.\"* Why is this brief confession analytically vital across the whole play?",
+          "Waiting outside Duncan's chamber in Act 2 Scene 2, Lady Macbeth confesses in soliloquy: *\"Had he not resembled / My father as he slept, I had done't.\"* Why is this brief confession analytically vital across the whole play?",
         options: [
           "It reveals that King Duncan was secretly Lady Macbeth's biological father, making Macbeth's assassination a hidden domestic vendetta over family inheritance.",
           "It demonstrates that Lady Macbeth backs out purely from practical cowardice, fearing the drugged Scottish chamberlains might wake and overpower her.",
@@ -660,7 +660,7 @@ export const mcqPapers: Paper[] = [
           "King James I himself practised 'touching for the King's Evil'.",
         ],
         explanation:
-          "Edward the Confessor embodies sacred **Divine Right** benevolence — healing subjects where Macbeth wounds Scotland — while complimenting **King James I**, who revived the royal healing ceremony.",
+          "Edward the Confessor embodies sacred **Divine Right** benevolence — healing subjects where Macbeth wounds Scotland — while complimenting **King James I**, who continued the royal healing ceremony.",
       },
       {
         id: "lit-macbeth-m2-q12",
@@ -1034,7 +1034,7 @@ export const mcqPapers: Paper[] = [
           "Compare these paired lines from **Act 2 Scene 2** and **Act 5 Scene 1**:\n- Lady Macbeth (2.2): *\"A little water clears us of this deed\"*\n- Lady Macbeth (5.1): *\"All the perfumes of Arabia will not sweeten this little hand.\"*\n\nWhat structural technique links these two moments?",
         options: [
           "Proleptic foreshadowing of Malcolm's coronation ritual, linking purification water to the sacred anointing oil of kingship.",
-          "Ironic reversal from hubristic litotes (understatement) to agonised hyperbole, proving moral guilt cannot be washed away physically.",
+          "Ironic reversal from hubristic understatement (meiosis) to agonised hyperbole, proving moral guilt cannot be washed away physically.",
           "Satirical comic relief mocking aristocratic Jacobean obsession with imported Arabian perfumes and ostentatious court luxury.",
           "A formal prosodic ascent from fragmented prose in Act 2 Scene 2 to serene, regular iambic pentameter by Act 5 Scene 1.",
         ],
@@ -1052,7 +1052,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "imagery-blood-sleep-light",
         question:
-          "Across Acts 4 and 5, Caithness calls Malcolm *\"the med'cine of the sickly weal\"* (5.2) while Macbeth asks the Doctor if he can *\"cast / The water of my land, find her disease\"* (5.3). What does this **disease-and-purgation motif** imply?",
+          "In Act 5, Caithness calls Malcolm *\"the med'cine of the sickly weal\"* (5.2) while Macbeth asks the Doctor if he can *\"cast / The water of my land, find her disease\"* (5.3). What does this **disease-and-purgation motif** imply?",
         options: [
           "A literal outbreak of bubonic plague has swept through Malcolm's English camp, threatening to halt the liberation march before it reaches Birnam Wood.",
           "The Scottish Doctor is secretly collaborating with Caithness and Lennox to poison Macbeth's evening wine before the English troops storm Dunsinane.",
@@ -1078,7 +1078,7 @@ export const mcqPapers: Paper[] = [
           "To warn the Jacobean court that hereditary Scottish kingship is doomed to collapse, prophesying the abolition of the British monarchy in favour of parliamentary rule.",
           "To celebrate Queen Elizabeth I's Tudor lineage before the Globe audience, depicting eight crowned Tudor forebears uniting England and Wales under Protestant rule.",
           "To reassure Macbeth with an authentic prophecy that eight generations of his own direct descendants will inherit Scotland and expand his royal dominion abroad.",
-          "To flatter King James I directly in the audience — the eighth Stuart monarch descended from Banquo, uniting the crowns of England, Scotland and Ireland ('treble sceptres'), reflected into perpetuity.",
+          "To flatter King James I directly in the audience — the eighth Stuart king (excluding Mary, Queen of Scots) descended from Banquo, uniting the crowns of England, Scotland and Ireland ('treble sceptres'), reflected into perpetuity.",
         ],
         answerIndex: 3,
         hints: [
@@ -1241,7 +1241,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "dramatic-structure-symmetry",
         question:
-          "Although Act 5 Scene 9 restores natural order with Macbeth's severed head and Malcolm's coronation at Scone, why do top-band critics note a lingering note of **structural tension** at the final curtain?",
+          "Although Act 5 Scene 9 restores natural order with Macbeth's severed head and Malcolm's promised coronation at Scone, why do top-band critics note a lingering note of **structural tension** at the final curtain?",
         options: [
           "Because Lady Macbeth's off-stage suicide remains unconfirmed, leaving the audience expecting her sudden return to assassinate Malcolm at Scone.",
           "Because Macduff openly refuses to kneel to King Malcolm in Act 5 Scene 9, threatening an immediate Highland civil war over Fife's independence.",
@@ -1292,7 +1292,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "jacobean-divine-right-witchcraft",
         question:
-          "In chants such as *\"FAIR is FOUL, and FOUL is FAIR\"* (1.1) and *\"DOU-ble, DOU-ble TOIL and TROU-ble\"* (4.1), Shakespeare often uses **catalectic** trochaic tetrameter — dropping the final unstressed syllable. What auditory effect does this prosodic choice produce?",
+          "In chants such as *\"FAIR is FOUL, and FOUL is FAIR\"* (1.1) and *\"WHEN shall WE three MEET a-GAIN\"* (1.1), Shakespeare often uses **catalectic** trochaic tetrameter — dropping the final unstressed syllable. What auditory effect does this prosodic choice produce?",
         options: [
           "It smooths the Witches' verse into dignified ten-syllable courtly blank verse indistinguishable from King Duncan's speeches.",
           "It lengthens each line into meandering conversational prose, showing the Witches belong to Inverness's comic serving class.",
@@ -1679,11 +1679,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         hints: [
-          "Remember Lady Macbeth's closing urgency at the end of Act 2 Scene 2: 'Get on your nightgown, lest occasion call us... retire we to our chambers.'",
+          "Remember Lady Macbeth's closing urgency at the end of Act 2 Scene 2: 'retire we to our chamber... Get on your nightgown, lest occasion call us'",
           "Jacobean theatre ran continuously without curtain-drops between scenes!",
         ],
         explanation:
-          "Because Jacobean stages ran continuously without scene-breaks, the Porter's **prose** interlude creates essential off-stage time for the bloodied Macbeths to wash and appear innocently in nightgowns (*\"retire we to our chambers\"*, 2.2), seamlessly marrying practical theatre with **bathos** and **dramatic irony**. Avoid thinking the scene had no theatrical staging purpose.",
+          "Because Jacobean stages ran continuously without scene-breaks, the Porter's **prose** interlude creates essential off-stage time for the bloodied Macbeths to wash and appear innocently in nightgowns (*\"retire we to our chamber\"*, 2.2), seamlessly marrying practical theatre with **bathos** and **dramatic irony**. Avoid thinking the scene had no theatrical staging purpose.",
       },
       {
         id: "lit-macbeth-m4-q20",
@@ -2112,7 +2112,7 @@ export const mcqPapers: Paper[] = [
           "In 1.5 she *welcomed* hell's darkness; how does she experience it in 5.1?",
         ],
         explanation:
-          "In Act 1 Scene 5, Lady Macbeth treated hellish darkness as an obedient tool (*\"dunnest smoke of hell\"*); by Act 5 Scene 1, clutching her candle and whispering *\"Hell is murky\"*, she inhabits damnation as a waking nightmare. Notice the student trap of misattributing Duncan's Act 1 Scene 6 praise of Inverness's air to Lady Macbeth.",
+          "In Act 1 Scene 5, Lady Macbeth treated hellish darkness as an obedient tool (*\"dunnest smoke of hell\"*); by Act 5 Scene 1, clutching her candle and whispering *\"Hell is murky\"*, she inhabits damnation as a waking nightmare. Notice the student trap of misattributing Duncan's and Banquo's Act 1 Scene 6 praise of Inverness's air and martlets to Lady Macbeth.",
       },
       {
         id: "lit-macbeth-m5-q20",
@@ -2171,7 +2171,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "imagery-blood-sleep-light",
         question:
-          "Terrified right after killing Duncan in Act 2 Scene 2, Macbeth imagines a voice praising *\"innocent sleep, / Sleep that knits up the ravell'd sleave of care.\"* Why does Shakespeare describe sleep through this delicate **domestic weaving metaphor** (*untangling frayed silk thread*)?",
+          "Terrified right after killing Duncan in Act 2 Scene 2, Macbeth, haunted by an imagined voice, praises *\"innocent sleep, / Sleep that knits up the ravell'd sleave of care.\"* Why does Shakespeare describe sleep through this delicate **domestic weaving metaphor** (*untangling frayed silk thread*)?",
         options: [
           "To reveal that King Duncan personally wove fine Scottish silk tapestries as a quiet evening hobby inside Inverness Castle.",
           "To contrast sleep's gentle, nurturing daily repair with the violent tearing of natural harmony Macbeth has just inflicted by stabbing a sleeping king.",
@@ -2465,7 +2465,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "jacobean-divine-right-witchcraft",
         question:
-          "Immediately after chanting *\"Fair is foul, and foul is fair\"* in Act 1 Scene 1, the Witches cry *\"Hover through the fog and filthy air.\"* How do Shakespeare's **sound patterning** and verb choice establish the play's moral landscape in under twelve lines?",
+          "Immediately after chanting *\"Fair is foul, and foul is fair\"* in Act 1 Scene 1, the Witches cry *\"Hover through the fog and filthy air.\"* How do Shakespeare's **sound patterning** and verb choice establish the play's moral landscape in a brief opening scene of barely a dozen lines?",
         options: [
           "Breathless fricative alliteration ('fog and filthy') paired with the suspended verb 'Hover' creates a choking, murky haze blurring moral sight before any mortal speaks.",
           "Crisp martial trumpets and clear outdoor daylight reassure the Jacobean audience that Scotland's skies remain pure and untroubled until Act 2.",

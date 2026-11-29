@@ -101,7 +101,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "lit-of-mice-and-men-p3-q04",
         question:
-          "Explain why Steinbeck includes George's **Section 3 confession to Slim about the Sacramento River prank** (`'he was so nice to me for pullin' him out'`) and how it deepens our understanding of George's loyalty (**AO1 + AO4**). [4 marks]",
+          "Explain why Steinbeck includes George's **Section 3 confession to Slim about the Sacramento River prank** (`'he was so damn nice to me for pullin' him out'`) and how it deepens our understanding of George's loyalty (**AO1 + AO4**). [4 marks]",
         marks: 4,
         modelAnswer:
           "Through George's candid admission that he once mocked Lennie for entertainment until nearly drowning him in the river, Steinbeck prevents George from appearing a flat, saintly cliché. Lennie's absolute lack of resentment — thanking his rescuer while forgetting who endangered him — triggered George's lasting moral awakening, replacing casual dominance with fierce guardianship. Set against a 1930s ranch hierarchy where insecure men like Curley and bitter outcasts routinely bully those beneath them, George's chosen restraint makes their brotherhood radically counter-cultural and elevates his Section 6 sacrifice into genuine devotion.",
@@ -212,7 +212,7 @@ export const morePapers: Paper[] = [
           "Trace how the **Weed flashback** (red dress, panic, irrigation ditch, lynch mob) structurally foreshadows the tragedy in **Section 5's barn** and reinforces fatalism (**AO1 + AO4**). [4 marks]",
         marks: 4,
         modelAnswer:
-          "George's Section 1 recollection of fleeing Weed establishes an inescapable tragic template before the ranch plot even starts. Just as Lennie innocently stroked a girl's soft red fabric and froze in terror when she screamed, he repeats the identical reflex in Section 5 when clutching Curley's wife's soft hair — visually linked through her crimson ostrich-feather slippers and rouged lips. Both accidents instantly trigger vigilante manhunts (`'strung up'` in Weed; Curley's shotgun posse), exposing a 1930s society devoid of compassionate disability care where Burns's `'best laid schemes'` are doomed to repeat until death.",
+          "George's Section 1 recollection of fleeing Weed establishes an inescapable tragic template before the ranch plot even starts. Just as Lennie innocently stroked a girl's soft red fabric and froze in terror when she screamed, he repeats the identical reflex in Section 5 when clutching Curley's wife's soft hair — visually linked through her crimson ostrich-feather slippers and rouged lips. Both accidents instantly trigger vigilante manhunts (a party out `'to lynch Lennie'` in Weed; Curley's shotgun posse), exposing a 1930s society devoid of compassionate disability care where Burns's `'best laid schemes'` are doomed to repeat until death.",
         markScheme: [
           {
             point: "Connects Lennie's innocent tactile fascination and terrified freezing in Weed directly to Curley's wife's hair in Section 5 (AO1)",
@@ -245,7 +245,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "lit-of-mice-and-men-p3-q08",
         question:
-          "Examine how Steinbeck uses minor bunkhouse anecdotes — **Whitey abruptly quitting** (`'jes' quit, the way a guy will'`) and **Whit's excitement over Bill Tenner's *Western Magazine* letter** — to expose powerlessness and escapism among 1930s bindle-stiffs (**AO1 + AO4**). [4 marks]",
+          "Examine how Steinbeck uses minor bunkhouse anecdotes — **Whitey abruptly quitting** (`'just quit, the way a guy will'`) and **Whit's excitement over Bill Tenner's *Western Magazine* letter** — to expose powerlessness and escapism among 1930s bindle-stiffs (**AO1 + AO4**). [4 marks]",
         marks: 4,
         modelAnswer:
           "Even through brief off-stage vignettes, Steinbeck anatomises the quiet desperation of Depression migrant life. Fastidious blacksmith Whitey dressed cleanly on Sundays despite having nowhere to go, then walked away over petty food complaints — revealing that workers stripped of unions or land ownership possessed only one hollow illusion of agency: trading one identical ranch for the next. Similarly, Whit's awe at seeing former crewmate Bill Tenner's name in a ten-cent pulp magazine exposes how fiercely anonymous itinerant men craved fleeting permanence and romantic cowboy escapism amid monotonous barley bucking.",
@@ -325,7 +325,7 @@ export const morePapers: Paper[] = [
           "Analyse the significance of **Lennie's Section 6 hallucinations** of **Aunt Clara** and the **gigantic talking rabbit** as Steinbeck's sole departure from his objective play-novelette camera (**AO1 + AO4**). [5 marks]",
         marks: 5,
         modelAnswer:
-          "Across Sections 1 to 5, Steinbeck adheres strictly to theatrical externality, letting dialogue and stage cues carry meaning without narrator mind-reading. Breaking that restraint solely in Section 6 immerses readers inside Lennie's fractured panic immediately before his death, maximising tragic pathos. Both visions speak out of Lennie's own mouth, externalising crushing guilt rather than criminal malice: scolding Aunt Clara embodies his childhood shame over burdening George, while the monstrous rabbit horribly inverts his tenderest American Dream motif into a voice of rejection (`'He gonna leave you alone'`). In a harsh 1930s world offering only Curley's mob or an asylum `'cage'`, proving Lennie fears losing George's love above death itself turns George's gentle `'I never been mad'` into heartbreaking mercy.",
+          "Across Sections 1 to 5, Steinbeck adheres strictly to theatrical externality, letting dialogue and stage cues carry meaning without narrator mind-reading. Breaking that restraint solely in Section 6 immerses readers inside Lennie's fractured panic immediately before his death, maximising tragic pathos. Both visions speak out of Lennie's own mouth, externalising crushing guilt rather than criminal malice: scolding Aunt Clara embodies his childhood shame over burdening George, while the monstrous rabbit horribly inverts his tenderest American Dream motif into a voice of rejection (`'He gonna leave ya all alone'`). In a harsh 1930s world offering only Curley's mob or an asylum `'cage'`, proving Lennie fears losing George's love above death itself turns George's gentle `'I never been mad'` into heartbreaking mercy.",
         markScheme: [
           {
             point: "Explains the structural shift from objective play-novelette externality (Secs 1–5) to rare psychological interiority (AO1)",
@@ -540,7 +540,7 @@ export const morePapers: Paper[] = [
           "Explain how Steinbeck uses **Saturday-night leisure in Soledad** — contrasting **Old Susy's** parlour against **Clara's** expensive house — to deepen our understanding of migrant loneliness rather than merely depicting vice (**AO1 + AO4**). [4 marks]",
         marks: 4,
         modelAnswer:
-          "Beneath Whit and George's jovial Section 3 banter comparing two Soledad brothels, Steinbeck exposes acute emotional deprivation among 1930s bindle-stiffs. Whereas pretentious Clara's charges twice as much, George explains he prefers Old Susy's even when merely buying a drink to sit in the bright parlour, hear jokes and look at nice chairs. Rather than moralising about vice, Steinbeck reveals that homeless Depression workers blew their fifty-dollar monthly stake purchasing a brief illusion of domestic warmth and conversation. Crucially, while able-bodied white hands buy fleeting comfort in town, the ranch's four marginalised outcasts remain trapped behind in Crooks's shed.",
+          "Beneath Whit and George's jovial Section 3 banter comparing two Soledad brothels, Steinbeck exposes acute emotional deprivation among 1930s bindle-stiffs. Whereas pretentious Clara's charges more and tells no jokes, Whit explains that at Old Susy's a man can simply buy a couple of drinks, sit in the nice chairs and pass the time of day. Rather than moralising about vice, Steinbeck reveals that homeless Depression workers blew their fifty-dollar monthly stake purchasing a brief illusion of domestic warmth and conversation. Crucially, while able-bodied white hands buy fleeting comfort in town, the ranch's four marginalised outcasts remain trapped behind in Crooks's shed.",
         markScheme: [
           {
             point: "Contrasts Old Susy's warm, affordable parlour and jokes against Clara's pretentious, overpriced house (AO1)",
@@ -564,7 +564,7 @@ export const morePapers: Paper[] = [
         difficulty: "core",
         guideRef: "depression-dust-bowl-context",
         hints: [
-          "Why does George say a man can go to Susy's just to sit in the front parlour and look at the chairs?",
+          "Why does Whit say a man can go to Susy's just to sit in the front parlour and look at the chairs?",
           "Connect the able-bodied white men departing for Soledad on Saturday night to who gets left behind in Section 4.",
         ],
         strategy: "Uncover poignant emotional subtext beneath colloquial ranch humour",

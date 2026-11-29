@@ -465,7 +465,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "sentence-punctuation-craft",
         question:
-          "Read this extract from an urban cycling essay:\n\n*\"We pedalled past shuttered bakeries and past steaming drain-grates and past neon laundrettes and past taxi ranks where drivers slept over their steering wheels.\"*\n\nWhy does the writer repeat **'and past'** four times (**polysyndeton**) rather than using commas?",
+          "Read this extract from an urban cycling essay:\n\n*\"We pedalled past shuttered bakeries and past steaming drain-grates and past neon laundrettes and past taxi ranks where drivers slept over their steering wheels.\"*\n\nWhy does the writer repeat **'and past'** three times (**polysyndeton**) rather than using commas?",
         options: [
           "It creates a hypnotic, accumulative rhythm that mimics continuous nocturnal motion through unending city blocks.",
           "It proves the writer did not know how to use commas accurately.",
@@ -643,7 +643,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "Notice the lofty register of 'timeless communion with the sublime eternal ice' colliding instantly with 'singed off my left eyebrow'.",
-          "What four-syllable or two-syllable Greek term (starting with 'b') names a sudden plunge from the sublime to the absurd?",
+          "What two-syllable Greek term (starting with 'b') names a sudden plunge from the sublime to the absurd?",
         ],
         explanation:
           "**Bathos** punctures lofty, self-important solemnity ('sublime eternal ice') with sudden comic mundanity ('singed off my left eyebrow'), a classic travel-writing pivot.",
@@ -717,7 +717,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "evaluating-writers-viewpoint",
         question:
-          "Read this journalism extract on high-speed rail cutting through an ancient woodland:\n\n*\"Undoubtedly, shaving nineteen minutes off the commuter sprint to Birmingham is a triumph of modern concrete; three hundred-year-old oaks, after all, contribute painfully little to quarterly productivity spreadsheets.\"*\n\nHow does the writer convey condemnation of the rail project?",
+          "Read this journalism extract on high-speed rail cutting through an ancient woodland:\n\n*\"Undoubtedly, shaving nineteen minutes off the commuter sprint to Birmingham is a triumph of modern concrete; three-hundred-year-old oaks, after all, contribute painfully little to quarterly productivity spreadsheets.\"*\n\nHow does the writer convey condemnation of the rail project?",
         options: [
           "Through biting, sardonic irony — adopting the cold corporate jargon of 'quarterly productivity spreadsheets' to expose how short-sightedly ancient nature is sacrificed for trivial time savings.",
           "Through sincere, pragmatic endorsement of high-speed engineering — praising modern concrete infrastructure for delivering vital economic efficiency across commuter routes.",
@@ -726,7 +726,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "Contrast 'nineteen minutes' and 'concrete' with 'three hundred-year-old oaks'.",
+          "Contrast 'nineteen minutes' and 'concrete' with 'three-hundred-year-old oaks'.",
           "Does the writer *really* believe ancient oaks are worthless because they aren't on spreadsheets?",
         ],
         explanation:
@@ -1210,7 +1210,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "lexical-imagery-effects",
         question:
-          "Read this quarry-blasting eyewitness sentence:\n\n*\"Detonators cracked the quarry-face, kicking jagged basalt blocks down onto the trackbed.\"*\n\nHow should a Grade-9 candidate analyse the **plosive consonants** (`/k/`, `/b/`, `/t/`, `/d/`) in *'cracked'*, *'kicking'*, and *'basalt blocks'*?",
+          "Read this quarry-blasting eyewitness sentence:\n\n*\"Detonators cracked the quarry-face, kicking jagged basalt blocks down onto the trackbed.\"*\n\nHow should a Grade-9 candidate analyse the **plosive consonants** (`/k/`, `/b/`, `/t/`) in *'cracked'*, *'kicking'*, and *'basalt blocks'*?",
         options: [
           "Claim the repeated hard consonants create a smooth, velvety auditory flow that makes the industrial quarry feel tranquil and harmonious.",
           "Ignore the sound pattern completely because consonant sounds only carry analytical weight inside metered lyric poetry, never non-fiction prose.",
@@ -1577,7 +1577,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "structural-shifts-focus",
         question:
-          "During your 10-minute active reading time on a 4-section watchtower fire-lookout memoir, you margin-label the extract:\n- **Sec 1:** Drowsy August heat haze\n- **Sec 2:** Sudden grey plume on northern ridge\n- **Sec 3:** Flashback to 1998 crown-fire\n- **Sec 4:** Midnight ash drifting over silent pines\n\nWhy does margin-labelling each section in 3–5 words unlock Grade-9 structural analysis?",
+          "During your 10-minute active reading time on a 4-section watchtower fire-lookout memoir, you margin-label the extract:\n- **Sec 1:** Drowsy August heat haze\n- **Sec 2:** Sudden plume on northern ridge\n- **Sec 3:** Flashback to 1998 crown-fire\n- **Sec 4:** Midnight ash over silent pines\n\nWhy does margin-labelling each section in 3–5 words unlock Grade-9 structural analysis?",
         options: [
           "Because OxfordAQA examiners inspect your printed insert after the exam and award up to four extra bonus marks for neat marginalia.",
           "Because summarising each section in four words allows you to copy those exact bullet points straight into your final answer without paragraphs.",
@@ -1590,7 +1590,7 @@ export const mcqPapers: Paper[] = [
           "Remember that examiners never mark your insert annotations — the labels exist purely to sharpen *your* macro-structural overview.",
         ],
         explanation:
-          "Three-word margin labels make the **whole-text structural trajectory** (Equilibrium → Inciting Clue → Analepsis → Aftermath) instantly visible, guiding Beginning-Pivot-Ending coverage. Candidates often skip active mapping and then write disconnected paragraph-by-paragraph summaries that miss how sections reframe one another.",
+          "Short 3–5 word margin labels make the **whole-text structural trajectory** (Equilibrium → Inciting Clue → Analepsis → Aftermath) instantly visible, guiding Beginning-Pivot-Ending coverage. Candidates often skip active mapping and then write disconnected paragraph-by-paragraph summaries that miss how sections reframe one another.",
       },
       {
         id: "lang-p1-reading-m4-q15",
@@ -2093,7 +2093,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Read this Trans-Siberian rail travelogue sentence:\n\n*\"Sharing a cramped upper berth with four crates of agitated geese and a radiator locked permanently on tropical was not entirely conducive to meditative serenity.\"*\n\nHow does the **litotes** (*'not entirely conducive'*) shape the writer's tone and alignment with the reader?",
         options: [
-          "Deliberate double-negative understatement masks chaotic physical misery behind dry, urbane composure, inviting the reader to relish the comic incongruity.",
+          "Deliberate understatement by negation masks chaotic physical misery behind dry, urbane composure, inviting the reader to relish the comic incongruity.",
           "Soft polite wording proves the writer genuinely found the noisy geese and broken radiator mildly soothing and almost meditative.",
           "Exaggerated hyperbole dramatises the train journey as a life-threatening humanitarian catastrophe demanding official protest.",
           "Formal academic diction signals that the passage is an impartial railway engineering report rather than a personal travelogue.",
@@ -2219,7 +2219,7 @@ export const mcqPapers: Paper[] = [
           "Count how many words sit inside the quotation marks (aim for 2–5 load-bearing words).",
         ],
         explanation:
-          "Weaving two crisp micro-quotes ('spiralled downward', 'echoing damp stone') straight inside your own analytical syntax saves exam time and focuses zoom directly on key words. Dropping unembedded 20-word block quotes followed by 'This quote proves it' wastes minutes and obscures which word is being analysed.",
+          "Weaving two crisp micro-quotes ('spiralled downward', 'echoing damp stone') straight inside your own analytical syntax saves exam time and focuses zoom directly on key words. Dropping unembedded 15-word block quotes followed by 'This quote proves it' wastes minutes and obscures which word is being analysed.",
       },
       {
         id: "lang-p1-reading-m6-q04",

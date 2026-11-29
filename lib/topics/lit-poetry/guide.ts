@@ -552,7 +552,7 @@ Spend **7 minutes annotating** across four rapid passes, then **28 minutes writi
       },
       {
         wrong: "Writing a long historical biography ('Robert Browning lived in Victorian England and moved to Italy; Carol Ann Duffy was Poet Laureate...').",
-        right: "Edexcel 4ET1 Section A awards **0 marks for AO4 context**! Spend 100% of your words on **AO2 poetic craft** and **AO3 comparative evaluation**.",
+        right: "Edexcel 4ET1 Paper 1 Sections A and B award **0 marks for AO4 context**! Spend 100% of your words on **AO2 poetic craft** and **AO3 comparative evaluation**.",
       },
       {
         wrong: "Writing 'The poet uses enjambment so the poem flows nicely and makes the reader read on.'",

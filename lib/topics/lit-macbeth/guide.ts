@@ -32,7 +32,7 @@ First performed around **1606** before **King James I** (formerly James VI of Sc
 
 **Prosody as moral barometer: Iambic Pentameter vs Trochaic Tetrameter**
 - **Iambic pentameter** (*da-DUM da-DUM da-DUM da-DUM da-DUM* — ten syllables, rising heartbeat rhythm) is the noble **blank verse** of royal order, loyalty and rational self-command.
-- **Trochaic tetrameter** (*DUM-da DUM-da DUM-da DUM-da* — eight syllables, falling stresses, often **catalectic** with the final unstressed beat dropped: *\"DOU-ble, DOU-ble TOIL and TROU-ble\"*) sets the Witches apart as linguistic outsiders whose chants invert courtly order.`,
+- **Trochaic tetrameter** (*DUM-da DUM-da DUM-da DUM-da* — eight syllables, falling stresses, often **catalectic** with the final unstressed beat dropped: *\"WHEN shall WE three MEET a-GAIN\"*) sets the Witches apart as linguistic outsiders whose chants invert courtly order.`,
       diagram: `<svg viewBox="0 0 640 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of the Jacobean Great Chain of Being ruptured by Macbeth's regicide and the rhythmic inversion from iambic pentameter to trochaic tetrameter">
   <rect x="8" y="8" width="624" height="224" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
   <text x="320" y="32" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Cosmic Order vs Linguistic Inversion in 1606 Jacobean Tragedy</text>
@@ -415,7 +415,7 @@ Many candidates analyse only metaphors (language) and forget **dramatic form and
           problem:
             "Why does Shakespeare insert the drunken **Porter** immediately between Duncan's murder (2.2) and Macduff discovering the corpse (2.3)?",
           steps: [
-            "**Practical & rhythmic contrast**: Allows actors bloodied in 2.2 (*\"retire we to our chambers\"*) time to wash and change into nightgowns while shifting from breathless blank verse to earthy **prose**.",
+            "**Practical & rhythmic contrast**: Allows actors bloodied in 2.2 (*\"retire we to our chamber\"*) time to wash and change into nightgowns while shifting from breathless blank verse to earthy **prose**.",
             "**Dramatic irony**: The Porter jokes about being *\"porter of hell-gate\"* without knowing Macbeth has genuinely turned Inverness into a Jacobean hell by murdering God's anointed King.",
             "**Thematic echo**: His satire on an *\"equivocator\"* who *\"committed treason enough for God's sake, yet could not equivocate to heaven\"* indicts both Gunpowder Plotters and Macbeth's self-deception.",
           ],

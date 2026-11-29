@@ -204,20 +204,20 @@ export const practice: TopicPractice = {
       difficulty: "core",
       guideRef: "anthology-comparative-thesis",
       question:
-        "On Pearson Edexcel 4ET1 Paper 1 Section A, why must you **avoid** writing paragraphs of poet biography (e.g. Keats's tuberculosis or Browning's marriage)?",
+        "On Pearson Edexcel 4ET1 Paper 1 Sections A and B, why must you **avoid** writing paragraphs of poet biography (e.g. Keats's tuberculosis or Browning's marriage)?",
       options: [
         "Because biographical knowledge of the Anthology poets is assessed separately in a dedicated Paper 1 Section C essay.",
         "Because Edexcel examiners assume lyric poets invent purely fictional scenarios that never draw upon personal life.",
         "Because AO4 biographical context is rewarded exclusively on Part 1 Unseen Modern Poetry rather than the set Anthology.",
-        "Because AO4 context carries zero marks anywhere in Paper 1 Section A — only AO2 (craft) and AO3 (comparison) are credited.",
+        "Because AO4 context carries zero marks in Paper 1 Sections A and B — only AO2 (craft) and AO3 (comparison) are credited.",
       ],
       answerIndex: 3,
       hints: [
-        "Check the Assessment Objectives for Paper 1 Section A.",
-        "Save AO4 context strictly for *Of Mice and Men* (Paper 1B) and *Macbeth* (Paper 2B)!",
+        "Check the Assessment Objectives for the two poetry sections of Paper 1.",
+        "Save AO4 context for the *Of Mice and Men* and *Macbeth* essays!",
       ],
       explanation:
-        "Edexcel 4ET1 Section A awards **0 marks for AO4**: spend every minute analysing **AO2** (language, form, structure) and **AO3** (comparative synthesis).",
+        "Edexcel 4ET1 Paper 1 Sections A and B award **0 marks for AO4**: spend every minute analysing **AO2** (language, form, structure) and **AO3** (comparative synthesis).",
     },
     {
       id: "lit-poetry-quiz-q10",
@@ -507,7 +507,7 @@ export const practice: TopicPractice = {
             "Complete the famous opening line of William Shakespeare's ***Sonnet 116***:\n\n> *\"Let me not to the marriage of true _____ / Admit impediments.\"* (One plural word)",
           answer: {
             type: "text",
-            accept: ["minds", "mind"],
+            accept: ["minds"],
             display: "minds",
           },
           traps: [
@@ -817,7 +817,7 @@ export const practice: TopicPractice = {
             "In ***My Last Duchess***, complete the Duke's chilling euphemism for eliminating his wife:\n\n> *\"This grew; I gave commands; / Then all _____ stopped together.\"* (One plural noun)",
           answer: {
             type: "text",
-            accept: ["smiles", "smile"],
+            accept: ["smiles"],
             display: "smiles",
           },
           traps: [
@@ -858,7 +858,7 @@ export const practice: TopicPractice = {
           ],
           hints: [
             "Biblical allusion to Isaiah 40:6 comparing human mortality to meadow vegetation.",
-            "Rhymes with 'intone a Mass' two lines earlier.",
+            "Rhymes with 'intone a Mass' in the line before.",
           ],
           solution: [
             "*\"All flesh is **grass**\"* — biblical allusion emphasising fragile, universal human mortality.",
@@ -1182,7 +1182,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "love-memory-loss-poems",
       question:
-        "In Line 2–3 of Shakespeare's ***Sonnet 116*** — *\"Love is not love / Which alters when it alteration finds, / Or bends with the remover to remove\"* — what rhetorical term names repeating words derived from the **same root** in different grammatical forms (*alters / alteration*, *remover / remove*)?",
+        "In Lines 2–4 of Shakespeare's ***Sonnet 116*** — *\"Love is not love / Which alters when it alteration finds, / Or bends with the remover to remove\"* — what rhetorical term names repeating words derived from the **same root** in different grammatical forms (*alters / alteration*, *remover / remove*)?",
       answer: {
         type: "text",
         accept: ["polyptoton"],
@@ -1209,7 +1209,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "conflict-suffering-blessing-poems",
       question:
-        "In William Blake's ***The Tyger***, every line of Stanza 1 (`TY-ger TY-ger, BURN-ing BRIGHT`) drops the final unstressed syllable of its fourth trochaic foot (7 syllables instead of 8, ending on a hard stressed beat). What exact prosodic term describes dropping that final unstressed syllable?",
+        "In William Blake's ***The Tyger***, the first three lines of Stanza 1 (`TY-ger TY-ger, BURN-ing BRIGHT`) drops the final unstressed syllable of its fourth trochaic foot (7 syllables instead of 8, ending on a hard stressed beat). What exact prosodic term describes dropping that final unstressed syllable?",
       options: [
         "Feminine ending (trailing unstressed syllable)",
         "Catalexis (catalectic trochaic tetrameter)",
@@ -1348,7 +1348,7 @@ export const practice: TopicPractice = {
       modelAnswer:
         "Composed in measured **iambic** **pentameter**, the extract pivots at the line-4 em-dash **caesura** from shared observation into **existential** **epiphany**. Initially, the watchers' **posture** of bowed **reverence** contrasts a deceptively **ordinary** **metaphor** whose **predatory** verb devours daylight. Mid-stanza **auditory** **silence** and creeping **sibilance** deliver a **tactile** shudder, preparing the **aphoristic** closing line: through stark **antithesis** of **scale**, the poet exposes how **precarious** human security remains before sudden **vulnerability** or **grief**.",
       hints: [
-        "Notice the steady 10-syllable iambic pentameter rhythm and the em-dash volta at the end of line 4.",
+        "Notice the largely regular iambic pentameter rhythm (line 1 is one syllable short) and the em-dash volta at the end of line 4.",
         "Unpack 'bowed' (reverent posture) and 'coin of shadow eat the noon' (tiny currency vs predatory verb).",
         "Zoom onto the scale contrast in the final line ('small' vs 'everything') to unlock the deeper existential meaning.",
       ],

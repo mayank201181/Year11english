@@ -8,7 +8,7 @@ export const mcqPapers: Paper[] = [
       {
         "kind": "mcq",
         "id": "lit-of-mice-and-men-m1-q01",
-        "question": "In **Edexcel IGCSE English Literature (4ET1) Paper 1 Section B**, which combination of Assessment Objectives is assessed in your *Of Mice and Men* essay?",
+        "question": "In **Edexcel IGCSE English Literature (4ET1) Paper 1 Section C**, which combination of Assessment Objectives is assessed in your *Of Mice and Men* essay?",
         "options": [
           "AO1 (textual knowledge & interpretation) and AO4 (relationship between text and context) equally",
           "AO1 (plot recall) and AO2 (language, form and structure) with zero marks for context",
@@ -16,12 +16,12 @@ export const mcqPapers: Paper[] = [
           "AO4 (1930s American history) for 35 marks and SPaG accuracy for 5 marks"
         ],
         "answerIndex": 0,
-        "explanation": "Edexcel 4ET1 Paper 1 Section B awards 20 marks for AO1 and 20 marks for AO4 in a closed-book 40-mark essay. Unlike Modern Drama or Anthology Poetry, AO2 is not separately weighted on Modern Prose, and there is no cross-text prose comparison.",
+        "explanation": "Edexcel 4ET1 Paper 1 Section C awards 20 marks for AO1 and 20 marks for AO4 in a closed-book 40-mark essay. Unlike Modern Drama or Anthology Poetry, AO2 is not separately weighted on Modern Prose, and there is no cross-text prose comparison.",
         "difficulty": "warmup",
         "guideRef": "depression-dust-bowl-context",
         "hints": [
           "Think about why weaving 1930s Great Depression context into every paragraph is worth half your marks.",
-          "Paper 1 Section B is a single closed-book Modern Prose essay split 20 + 20."
+          "Paper 1 Section C is a single closed-book Modern Prose essay split 20 + 20."
         ],
         "strategy": "Check the Edexcel 4ET1 assessment weighting"
       },
@@ -477,12 +477,12 @@ export const mcqPapers: Paper[] = [
         "question": "What causes sceptical Crooks to drop his cynicism momentarily in Section 4 and offer to work `'for nothing—just his keep'` on the dream farm?",
         "options": [
           "Lennie promises that Crooks can be the sole boss of the rabbit hutches",
-          "Candy confirms that the money (`'right in the bank'`) is already secured rather than an empty daydream",
+          "Candy confirms that the money (`'That money's in the bank'`) is already secured rather than an empty daydream",
           "Curley's wife warns Crooks that the Boss plans to sell the ranch next month",
           "George returns early from Soledad and invites Crooks to join their partnership"
         ],
         "answerIndex": 1,
-        "explanation": "Crooks has heard countless broke drifters talk of land, so only Candy's concrete proof that the cash is `'right in the bank'` pierces Crooks's armour — awakening his buried childhood memory of his father's chicken ranch before Curley's wife crushes his hope.",
+        "explanation": "Crooks has heard countless broke drifters talk of land, so only Candy's concrete proof that `'That money's in the bank'` pierces Crooks's armour — reviving the hope he lost with his father's chicken ranch before Curley's wife crushes his hope.",
         "difficulty": "core",
         "guideRef": "crooks-candy-marginalisation",
         "hints": [
@@ -554,7 +554,7 @@ export const mcqPapers: Paper[] = [
       {
         "kind": "mcq",
         "id": "lit-of-mice-and-men-m2-q08",
-        "question": "In Section 5, Curley's wife tells Lennie about a man from a travelling show who told her `'I was a natural'` and promised to write so she could be `'in the pitchers'`. How does this detail deepen **AO4**?",
+        "question": "In Section 5, Curley's wife tells Lennie about a man `'in pitchers'` she met at the Riverside Dance Palace who said she was `'a natural'` and promised to write to her from Hollywood. How does this detail deepen **AO4**?",
         "options": [
           "It proves she genuinely possessed a signed Hollywood studio contract that jealous Curley secretly destroyed before their wedding",
           "It shows that major 1930s California film studios routinely sent talent scouts to recruit actresses from Salinas Valley barley ranches",
@@ -562,11 +562,11 @@ export const mcqPapers: Paper[] = [
           "It mirrors the farm dream through 1930s Golden Age cinema escapism, revealing her gullible teenage vulnerability to hollow promises of glamour"
         ],
         "answerIndex": 3,
-        "explanation": "Every week during the Great Depression millions escaped poverty at the cinema; Steinbeck uses the smooth-talking actor's cliché (`'He says I was a natural'`) to show her naive ache for validation — a female parallel to the unreachable ten-acre farm.",
+        "explanation": "Every week during the Great Depression millions escaped poverty at the cinema; Steinbeck uses the smooth-talking stranger's cliché (`'Says I was a natural'`) to show her naive ache for validation — a female parallel to the unreachable ten-acre farm.",
         "difficulty": "core",
         "guideRef": "curleys-wife-patriarchy",
         "hints": [
-          "Did the man from the show truly intend to make a fifteen-year-old small-town girl a movie star, or was it a cheap pickup line?",
+          "Did the man at the Riverside Dance Palace truly intend to make a small-town girl a movie star, or was it a cheap pickup line?",
           "Connect 'in the pitchers' to 1930s Depression-era Hollywood escapism."
         ],
         "strategy": "Compare parallel versions of the American Dream"
@@ -654,7 +654,7 @@ export const mcqPapers: Paper[] = [
       {
         "kind": "mcq",
         "id": "lit-of-mice-and-men-m2-q13",
-        "question": "Contrast the two Saturday-night brothels **George and Whit** discuss in Section 3: **Old Susy's** versus **Clara's** house in Soledad. Why does George prefer Susy's even when he only goes to buy a drink and look at the chairs?",
+        "question": "Contrast the two Saturday-night brothels **George and Whit** discuss in Section 3: **Old Susy's** versus **Clara's** house in Soledad. Why does Whit prefer Susy's, where a man can `'just set in the chairs and have a couple or three shots'`?",
         "options": [
           "Susy's offers cheap drinks, jokes and a welcoming front parlour, exposing that itinerant men visit town starving for warmth and companionship rather than mere vice",
           "Clara's house is run by Lennie's stern Aunt Clara, who disapproves of George gambling his barley wages away on Saturday nights",
@@ -662,11 +662,11 @@ export const mcqPapers: Paper[] = [
           "Clara's expensive establishment refuses admission to migrant labourers carrying temporary Murray and Ready's employment agency slips"
         ],
         "answerIndex": 0,
-        "explanation": "Susy's chatty parlour with comfy chairs costs half as much as Clara's pretentious house; Steinbeck uses comic ranch banter to reveal a poignant AO4 truth — lonely bindle-stiffs pay simply to sit in a domestic living room and feel human warmth.",
+        "explanation": "Susy's chatty parlour with comfy chairs is cheaper than Clara's pretentious house ($2.50 against $3); Steinbeck uses comic ranch banter to reveal a poignant AO4 truth — lonely bindle-stiffs pay simply to sit in a domestic living room and feel human warmth.",
         "difficulty": "challenge",
         "guideRef": "depression-dust-bowl-context",
         "hints": [
-          "Listen to why Whit and George praise Susy's front parlour and jokes.",
+          "Listen to why Whit praises Susy's chairs and jokes.",
           "Note that brothel keeper Clara is NOT Lennie's deceased Aunt Clara!"
         ],
         "strategy": "Uncover emotional subtext beneath colloquial ranch humour"
@@ -734,7 +734,7 @@ export const mcqPapers: Paper[] = [
       {
         "kind": "mcq",
         "id": "lit-of-mice-and-men-m2-q17",
-        "question": "In a 1938 letter to Broadway actress **Claire Luce**, Steinbeck described Curley's wife as `'a symbol'` and `'a danger to Lennie'` before adding: `'Wait — she IS a nice girl, not a floozy.'` How should this guide an Edexcel essay?",
+        "question": "In a 1938 letter to Broadway actress **Claire Luce**, Steinbeck explained that Curley's wife had learned `'to be hard to cover her fright'` and insisted: `'She is a nice, kind girl, not a floozy.'` How should this guide an Edexcel essay?",
         "options": [
           "By proving she should be analysed solely as an innocent fairy-tale victim while ignoring her confrontation with Crooks in Section 4",
           "By encouraging a balanced, ambivalent critique that holds her patriarchal vulnerability, structural danger and displaced racial cruelty in tension",
@@ -794,7 +794,7 @@ export const mcqPapers: Paper[] = [
       {
         "kind": "mcq",
         "id": "lit-of-mice-and-men-m2-q20",
-        "question": "In Section 4, Crooks recalls growing up on his father's ten-acre California chicken ranch where white children visited and played beside him (`'Some of 'em was pretty nice'`). What AO4 point does this memory sharpen?",
+        "question": "In Section 4, Crooks recalls growing up on his father's ten-acre California chicken ranch where white children visited and played beside him (`'some of them was pretty nice'`). What AO4 point does this memory sharpen?",
         "options": [
           "It proves that racial prejudice existed only in the American Deep South while California ranches treated Black families as social equals",
           "It exposes Jim Crow segregation as an artificially enforced social hierarchy rather than a natural divide, deepening the tragedy of Crooks's adult isolation",
@@ -848,7 +848,7 @@ export const mcqPapers: Paper[] = [
           "It inverts Section 1's peaceful gliding water snake into cold Darwinian predation, foreshadowing how an indifferent world devours the vulnerable"
         ],
         "answerIndex": 3,
-        "explanation": "In Section 1 the water snake glided unharmed past the heron's legs; in Section 6 a heron swallows one whole just as another snake swims up — embodying non-teleological naturalism (predator-prey cycles continuing indifferently) right before Lennie's death.",
+        "explanation": "In Section 1 a water snake slipped safely along the pool after the heron had flown off downriver; in Section 6 a heron swallows one whole just as another snake swims up — embodying non-teleological naturalism (predator-prey cycles continuing indifferently) right before Lennie's death.",
         "difficulty": "core",
         "guideRef": "cyclical-novella-fatalism",
         "hints": [
@@ -868,7 +868,7 @@ export const mcqPapers: Paper[] = [
           "The Boss and Old Susy from Soledad"
         ],
         "answerIndex": 0,
-        "explanation": "First **Aunt Clara** (scolding him for burdening George) and then a **gigantic rabbit** (`'He gonna leave you alone, ya crazy bastard'`) externalise Lennie's internalised shame and terror of losing George's love — the sole moment Steinbeck enters a character's psyche.",
+        "explanation": "First **Aunt Clara** (scolding him for burdening George) and then a **gigantic rabbit** (`'He gonna leave you, ya crazy bastard'`) externalise Lennie's internalised shame and terror of losing George's love — the sole moment Steinbeck enters a character's psyche.",
         "difficulty": "warmup",
         "guideRef": "cyclical-novella-fatalism",
         "hints": [
@@ -908,7 +908,7 @@ export const mcqPapers: Paper[] = [
           "Either Lennie stands trial in San Francisco, or returns to work on the ranch in Weed"
         ],
         "answerIndex": 0,
-        "explanation": "Slim calmly explains that even if George saved Lennie from Curley's shotgun, `'They'd lock him up an' strap him down and put him in a cage. That ain't no good, George'` — grounding George's terrible choice in the harsh 1930s institutional treatment of intellectually disabled people (AO4).",
+        "explanation": "Slim calmly explains that even if George saved Lennie from Curley's shotgun, `'An' s'pose they lock him up an' strap him down and put him in a cage. That ain't no good, George'` — grounding George's terrible choice in the harsh 1930s institutional treatment of intellectually disabled people (AO4).",
         "difficulty": "core",
         "guideRef": "george-lennie-american-dream",
         "hints": [
@@ -948,7 +948,7 @@ export const mcqPapers: Paper[] = [
           "It exposes how thoroughly 1930s itinerant survivalism has numbed ordinary men to grief, empathy and fraternal love"
         ],
         "answerIndex": 3,
-        "explanation": "Carlson and Curley view Lennie's death purely as removing a nuisance (`'You hadda, George'`), utterly unable to comprehend why George is shattered or why Slim comforts him — clinching Steinbeck's indictment of atomised 1930s masculinity.",
+        "explanation": "Carlson and Curley view Lennie's death purely as removing a nuisance (Curley's `'Got him, by God'`), utterly unable to comprehend why George is shattered or why Slim comforts him — clinching Steinbeck's indictment of atomised 1930s masculinity.",
         "difficulty": "core",
         "guideRef": "cyclical-novella-fatalism",
         "hints": [
@@ -1000,7 +1000,7 @@ export const mcqPapers: Paper[] = [
       {
         "kind": "mcq",
         "id": "lit-of-mice-and-men-m3-q10",
-        "question": "In Section 2, Candy praises former blacksmith **Whitey** as `'a clean guy'` who dressed up every Sunday even without anywhere to go, then abruptly quit saying `'Why—jes' quit, the way a guy will'` over the food. What **AO4** reality does Whitey illustrate?",
+        "question": "In Section 2, Candy praises former blacksmith **Whitey** as `'clean'` — he dressed up every Sunday even without anywhere to go, then abruptly quit over the food (`'he . . . just quit, the way a guy will'`). What **AO4** reality does Whitey illustrate?",
         "options": [
           "Contaminated ranch provisions during Dust Bowl droughts regularly forced skilled farmworkers to seek hospital treatment",
           "Chronic powerlessness left 1930s bindle-stiffs only one hollow gesture of agency — quitting one identical ranch to drift onto the next",
@@ -1008,7 +1008,7 @@ export const mcqPapers: Paper[] = [
           "Ranch owners routinely dismissed fastidious workers who dressed in Sunday suits rather than staying in bunkhouse overalls"
         ],
         "answerIndex": 1,
-        "explanation": "Denied land, unions or promotion, transient workers exercised a pathetic illusion of freedom (`'jes' quit, the way a guy will'`), walking down the highway only to buck the exact same barley under another identical Boss.",
+        "explanation": "Denied land, unions or promotion, transient workers exercised a pathetic illusion of freedom (`'just quit, the way a guy will'`), walking down the highway only to buck the exact same barley under another identical Boss.",
         "difficulty": "challenge",
         "guideRef": "depression-dust-bowl-context",
         "hints": [
@@ -1048,7 +1048,7 @@ export const mcqPapers: Paper[] = [
           "Neither man ever believes the ten-acre farm actually exists because George refuses to show them the old couple's signed property deed in Section 4"
         ],
         "answerIndex": 2,
-        "explanation": "Candy throws his life savings and soul into the dream (still asking George in Section 5 if the two of them could buy it), whereas Crooks — scarred deeper by lifelong Jim Crow racism — dares hope for only minutes before armouring himself again (`'I didn't mean nothing, jus' foolin''`).",
+        "explanation": "Candy throws his life savings and soul into the dream (still asking George in Section 5 if the two of them could buy it), whereas Crooks — scarred deeper by lifelong Jim Crow racism — dares hope for only minutes before armouring himself again (`'I didn' mean it. Jus' foolin''`).",
         "difficulty": "challenge",
         "guideRef": "crooks-candy-marginalisation",
         "hints": [
@@ -1063,7 +1063,7 @@ export const mcqPapers: Paper[] = [
         "question": "In Section 3, George confesses to Slim that back home he once played cruel jokes on Lennie — until the day he told Lennie to jump into the **Sacramento River**, even though Lennie could not swim, and Lennie nearly drowned. What made George stop forever?",
         "options": [
           "Furious Aunt Clara threatened to report George to the Weed county sheriff for endangering Lennie's life in the river",
-          "After George pulled him out, Lennie wasn't angry at all — he was simply grateful George saved him (`'he was so nice to me for pullin' him out'`)",
+          "After George pulled him out, Lennie wasn't angry at all — he was simply grateful George saved him (`'he was so damn nice to me for pullin' him out'`)",
           "Slim sternly warned George that mistreating vulnerable companions always provoked retaliation from other ranch hands",
           "Lennie instinctively fought back in panic on the riverbank, bruising George's shoulder and frightening him into restraint"
         ],
@@ -1200,7 +1200,7 @@ export const mcqPapers: Paper[] = [
       {
         "kind": "mcq",
         "id": "lit-of-mice-and-men-m3-q20",
-        "question": "At the start of Section 6, moments after the motionless **heron** swallows the little water snake, Steinbeck adds: `'Already another little water snake swam up the pool, turning its periscope head from side to side.'` What does this second snake signify?",
+        "question": "At the start of Section 6, moments after the motionless **heron** swallows the little water snake, Steinbeck adds: `'Another little water snake swam up the pool, turning its periscope head from side to side.'` What does this second snake signify?",
         "options": [
           "A hopeful religious miracle signalling that Lennie will soon escape Curley's posse and build a new farm across the mountains",
           "Indifferent naturalistic continuity: nature's predatory cycle rolls on unchanged, mirroring how endless replaceable bindle-stiffs will keep walking down the Soledad road",
@@ -1390,7 +1390,7 @@ export const mcqPapers: Paper[] = [
         "options": [
           "George wants to resell the ten acres at a speculative profit during the Depression, whereas Lennie wants to hire Slim and Whit as wage hands",
           "George focuses strictly on raising colourful rabbits for show prizes, whereas Lennie focuses on managing bank deposits and barley prices",
-          "For George, the farm promises autonomy from exploitative bosses (`'wouldn't have to buck no barley for nobody'`); for Lennie, it promises tactile gentleness and safety from trouble",
+          "For George, the farm promises autonomy from exploitative bosses (`'wouldn't have to buck no barley eleven hours a day'`); for Lennie, it promises tactile gentleness and safety from trouble",
           "Neither man cares about personal independence; both view the farm purely as a temporary hiding place from Curley's Weed posse"
         ],
         "answerIndex": 2,
@@ -1398,7 +1398,7 @@ export const mcqPapers: Paper[] = [
         "difficulty": "core",
         "guideRef": "george-lennie-american-dream",
         "hints": [
-          "Look at George's excited words in Section 3: `'we wouldn't have to buck no barley for nobody'` and choosing to go to a circus or ballgame.",
+          "Look at George's excited words in Section 3: `'We wouldn't have to buck no barley eleven hours a day'` and choosing to go to a circus or ballgame.",
           "Now contrast that with the ONE detail Lennie interrupts to ask about every single time."
         ],
         "strategy": "Differentiate nuanced character motivations within a shared motif"
@@ -1466,19 +1466,19 @@ export const mcqPapers: Paper[] = [
       {
         "kind": "mcq",
         "id": "lit-of-mice-and-men-m4-q13",
-        "question": "Across the novella, Steinbeck's zoomorphism for **Lennie** spans `'bear'`, `'strong as a bull'`, `'terrier'` fetching the dead mouse, and bleating like a `'lamb'`. Why is tracking this **full animal spectrum** more insightful than citing only `'bear'`?",
+        "question": "Across the novella, Steinbeck's zoomorphism for **Lennie** spans `'bear'`, `'strong as a bull'`, `'terrier'` fetching the dead mouse, and `'bleated with terror'` like a lamb. Why is tracking this **full animal spectrum** more insightful than citing only `'bear'`?",
         "options": [
-          "It traces Lennie's tragic duality from massive, unmanageable strength (`bear`, `bull`) to eager domesticated loyalty (`terrier`) and helpless sacrificial vulnerability (`lamb`)",
+          "It traces Lennie's tragic duality from massive, unmanageable strength (`bear`, `bull`) to eager domesticated loyalty (`terrier`) and helpless sacrificial vulnerability (lamb-like `'bleated'`)",
           "It demonstrates that Lennie gradually grows physically weaker from Thursday night to Sunday evening due to poor bunkhouse rations",
           "It proves Steinbeck intended the ranch animals to symbolise individual members of President Roosevelt's 1930s Cabinet",
           "It shows Lennie learning to imitate farm livestock so the Boss will promote him to work alongside Slim's mule team"
         ],
         "answerIndex": 0,
-        "explanation": "Pairing powerful beasts (`'bear'`, `'bull'`) with an obedient `'terrier'` and a helpless `'lamb'` prevents any one-sided reading of Lennie as merely monstrous: Steinbeck makes the reader feel both his lethal physical force and his pathetic innocence as a doomed sacrificial victim. Citing only `'bear'` overlooks his puppy-like devotion and vulnerability.",
+        "explanation": "Pairing powerful beasts (`'bear'`, `'bull'`) with an obedient `'terrier'` and a helpless, lamb-like `'bleated'` cry prevents any one-sided reading of Lennie as merely monstrous: Steinbeck makes the reader feel both his lethal physical force and his pathetic innocence as a doomed sacrificial victim. Citing only `'bear'` overlooks his puppy-like devotion and vulnerability.",
         "difficulty": "core",
         "guideRef": "george-lennie-american-dream",
         "hints": [
-          "Contrast the connotations of `'bull'` / `'bear'` with `'terrier'` and `'lamb'`.",
+          "Contrast the connotations of `'bull'` / `'bear'` with `'terrier'` and the lamb-like `'bleated'`.",
           "Which creature is traditionally associated with gentle innocence and sacrifice?"
         ],
         "strategy": "Track shifting connotations across a lexical field"
@@ -1506,7 +1506,7 @@ export const mcqPapers: Paper[] = [
       {
         "kind": "mcq",
         "id": "lit-of-mice-and-men-m4-q15",
-        "question": "In Section 1, George explodes when Lennie casually mentions wanting **ketchup** with his canned beans (`'Whatever we ain't got, that's what you want'`) before softening immediately (`'If there was any ketchup I'd give it all to you'`). What does this micro-moment reveal?",
+        "question": "In Section 1, George explodes when Lennie casually mentions wanting **ketchup** with his canned beans (`'Whatever we ain't got, that's what you want'`) before softening immediately (`'If it was here, you could have some'`). What does this micro-moment reveal?",
         "options": [
           "That George deliberately rations Lennie's evening meals to save enough cash toward buying a horse and wagon in Soledad",
           "That stubborn Lennie routinely refuses to eat ranch provisions unless George buys luxury condiments from San Francisco",
@@ -1534,7 +1534,7 @@ export const mcqPapers: Paper[] = [
           "It demonstrates that Hollywood films actively campaigned against rural marriage and encouraged young wives to join agricultural unions"
         ],
         "answerIndex": 1,
-        "explanation": "Golden Age cinema sold glittering illusions of fame and `'nice clothes'` to millions trapped in Depression hardship — making Curley's wife's faith in a smooth-talking travelling scout (`'He says I was a natural'`) a sharp cultural parallel to George's farm myth. Assuming she actually attended Hollywood premieres contradicts her bitter confinement in Curley's house.",
+        "explanation": "Golden Age cinema sold glittering illusions of fame and `'nice clothes'` to millions trapped in Depression hardship — making Curley's wife's faith in a smooth-talking man who was `'in pitchers'` (`'Says I was a natural'`) a sharp cultural parallel to George's farm myth. Assuming she actually attended Hollywood premieres contradicts her bitter confinement in Curley's house.",
         "difficulty": "warmup",
         "guideRef": "curleys-wife-patriarchy",
         "hints": [
@@ -1546,7 +1546,7 @@ export const mcqPapers: Paper[] = [
       {
         "kind": "mcq",
         "id": "lit-of-mice-and-men-m4-q17",
-        "question": "In the bunkhouse scenes, **Whit and Carlson** play **euchre** together while **George** repeatedly lays out hands of **solitaire**. Why is this visual contrast quietly ominous?",
+        "question": "In the bunkhouse scenes, **George** repeatedly lays out hands of **solitaire**, joining Whit for the partner game **euchre** only briefly in Section 3. Why is this visual contrast quietly ominous?",
         "options": [
           "Because euchre was strictly restricted to permanent California residents whereas temporary bindle-stiffs were forced to play solitaire",
           "Because George refuses to socialise with any of the bunkhouse hands out of elitist pride over his Murray and Ready's work ticket",
@@ -1606,7 +1606,7 @@ export const mcqPapers: Paper[] = [
       {
         "kind": "mcq",
         "id": "lit-of-mice-and-men-m4-q20",
-        "question": "On **Edexcel 4ET1 Paper 1 Section B** (*Of Mice and Men*), **AO2** (language, form and structure) is not separately weighted. How should a Grade-9 candidate handle Steinbeck's zoomorphism, red motif and cyclical structure?",
+        "question": "On **Edexcel 4ET1 Paper 1 Section C** (*Of Mice and Men*), **AO2** (language, form and structure) is not separately weighted. How should a Grade-9 candidate handle Steinbeck's zoomorphism, red motif and cyclical structure?",
         "options": [
           "Avoid mentioning any literary imagery, motifs or structure altogether and write purely about plot events and 1930s dates",
           "Dedicate half the essay to listing grammatical parts of speech without connecting them to themes or 1930s California",
@@ -1614,7 +1614,7 @@ export const mcqPapers: Paper[] = [
           "Replace textual quotations from *Of Mice and Men* with secondary historical quotations from President Hoover and Franklin Roosevelt"
         ],
         "answerIndex": 2,
-        "explanation": "Although AO2 is not marked as a separate column on Paper 1 Section B, evaluating how Steinbeck uses zoomorphism, colour symbolism and cyclical framing proves assured critical style under **AO1** (20 marks) and deepens **AO4** (20 marks). Omitting craft analysis flattens AO1 into plot summary, while isolated technique-spotting misses AO4 completely.",
+        "explanation": "Although AO2 is not marked as a separate column on Paper 1 Section C, evaluating how Steinbeck uses zoomorphism, colour symbolism and cyclical framing proves assured critical style under **AO1** (20 marks) and deepens **AO4** (20 marks). Omitting craft analysis flattens AO1 into plot summary, while isolated technique-spotting misses AO4 completely.",
         "difficulty": "challenge",
         "guideRef": "depression-dust-bowl-context",
         "hints": [
@@ -1720,7 +1720,7 @@ export const mcqPapers: Paper[] = [
           "Because economic hierarchy protects him from consequences: if a big labourer loses, Curley boasts; if the worker fights back, the Boss fires (`'cans'`) him"
         ],
         "answerIndex": 3,
-        "explanation": "As Candy observes, Curley `'never loses'` socially: inherited economic privilege shields his fragile masculine insecurity, rigging every confrontation against desperate Depression wage hands who cannot afford to get `'canned'`. Viewing Curley simply as a fearless tough fighter misses how his bullying depends entirely on his father's power to hire and fire.",
+        "explanation": "As Candy observes, Curley `'Won't ever get canned 'cause his old man's the boss'`: inherited economic privilege shields his fragile masculine insecurity, rigging every confrontation against desperate Depression wage hands who cannot afford to get `'canned'`. Viewing Curley simply as a fearless tough fighter misses how his bullying depends entirely on his father's power to hire and fire.",
         "difficulty": "core",
         "guideRef": "crooks-candy-marginalisation",
         "hints": [
@@ -1732,7 +1732,7 @@ export const mcqPapers: Paper[] = [
       {
         "kind": "mcq",
         "id": "lit-of-mice-and-men-m5-q06",
-        "question": "Every male ranch figure — even minor characters like **Whit**, **Whitey** and **Smitty** — plus Slim's female dog **Lulu** receive personal names, while **Curley's wife** does not. What sharp critical point does this contrast support?",
+        "question": "Even minor male figures like **Whit**, **Whitey** and **Smitty**, plus Slim's female dog **Lulu** receive personal names, while **Curley's wife** does not. What sharp critical point does this contrast support?",
         "options": [
           "That patriarchal ranch culture grants individual identity even to minor labourers and livestock while reducing the lone woman grammatically to her husband's possession",
           "That Steinbeck forgot to invent a first name for her while drafting the manuscript rapidly for its 1937 Broadway premiere",
@@ -1792,7 +1792,7 @@ export const mcqPapers: Paper[] = [
       {
         "kind": "mcq",
         "id": "lit-of-mice-and-men-m5-q09",
-        "question": "Seconds after Curley's wife leaves Crooks's room in Section 4, Crooks calls after Candy: `'Member what I said about hoein' and doin' odd jobs? ... Well, jus' forget it... I didn't mean nothing, jus' foolin'.'` What psychological mechanism is Steinbeck dramatising?",
+        "question": "Seconds after Curley's wife leaves Crooks's room in Section 4, Crooks calls after Candy: `'Member what I said about hoein' and doin' odd jobs? ... Well, jus' forget it... I didn' mean it. Jus' foolin'.'` What psychological mechanism is Steinbeck dramatising?",
         "options": [
           "Survivalist self-erasure under 1930s Jim Crow terror: having been violently reminded of his vulnerability (`'strung up on a tree'`), Crooks instantly rebuilds his defensive wall against hope",
           "Genuine relief on Crooks's part after realising that working on George's ten-acre farm would pay less than his stable buck salary",
@@ -1964,7 +1964,7 @@ export const mcqPapers: Paper[] = [
         "difficulty": "challenge",
         "guideRef": "curleys-wife-patriarchy",
         "hints": [
-          "Remember what Lennie fears the exact instant Curley's wife starts screaming (`'George won't let me tend no rabbits'`).",
+          "Remember what Lennie fears the exact instant Curley's wife starts screaming (`'He ain't gonna let me tend no rabbits'`).",
           "Pair the male agrarian dream with the female Hollywood dream as twin 1930s ideological mirages."
         ],
         "strategy": "Synthesise parallel gendered American Dreams in Section 5"
@@ -2086,7 +2086,7 @@ export const mcqPapers: Paper[] = [
           "To demonstrate that angry Lennie intentionally killed Slim's puppy out of resentment over waiting for rabbits on the farm"
         ],
         "answerIndex": 0,
-        "explanation": "Placing the crushed puppy directly beside Lennie at the start of Section 5 puts the reader on razor-sharp alert: we witness Lennie's uncontrollable tactile force and panicked guilt (`'George won't let me tend no rabbits'`) seconds before Curley's wife unwittingly places her hair under his fingers. Treating the puppy's death as deliberate cruelty misreads Lennie's bewildered sorrow.",
+        "explanation": "Placing the crushed puppy directly beside Lennie at the start of Section 5 puts the reader on razor-sharp alert: we witness Lennie's uncontrollable tactile force and panicked guilt (`'George ain't gonna let me tend no rabbits now'`) seconds before Curley's wife unwittingly places her hair under his fingers. Treating the puppy's death as deliberate cruelty misreads Lennie's bewildered sorrow.",
         "difficulty": "core",
         "guideRef": "cyclical-novella-fatalism",
         "hints": [
@@ -2098,7 +2098,7 @@ export const mcqPapers: Paper[] = [
       {
         "kind": "mcq",
         "id": "lit-of-mice-and-men-m6-q04",
-        "question": "During Lennie's Section 6 hallucination by the Salinas pool, a **gigantic rabbit** rises from his own mind and sneers in George's frustrated voice (`'He gonna leave you alone, ya crazy bastard'`). What makes this surreal image so devastating?",
+        "question": "During Lennie's Section 6 hallucination by the Salinas pool, a **gigantic rabbit** rises from his own mind and sneers in Lennie's own voice (`'He gonna leave you, ya crazy bastard. He gonna leave ya all alone'`). What makes this surreal image so devastating?",
         "options": [
           "It shows Lennie has lost all recollection of George's kindness and now believes George is his bitter enemy",
           "It hints that wild rabbits living in the Salinas brush actually provoked Lennie into returning to the riverbank",
@@ -2338,7 +2338,7 @@ export const mcqPapers: Paper[] = [
       {
         "kind": "mcq",
         "id": "lit-of-mice-and-men-m6-q16",
-        "question": "In Section 4, **Candy** bravely defends Crooks and insists they have money for their own land — yet the instant Curley's wife threatens Crooks with lynching (`'strung up on a tree'`), Candy drops his eyes and falls silent. What does Candy's retreat underscore?",
+        "question": "In Section 4, **Candy** bravely defends Crooks and insists they have money for their own land — yet after Curley's wife threatens Crooks with lynching (`'strung up on a tree'`) and sneers that `'Nobody'd listen to you'`, Candy's protest collapses (`'Nobody'd listen to us'`). What does Candy's retreat underscore?",
         "options": [
           "That Candy secretly agrees with Curley's wife and never truly wanted Crooks to join the ten-acre farm",
           "That Candy suddenly realises Curley's wife has arrived to offer him a promotion inside the Boss's farmhouse",
@@ -2346,11 +2346,11 @@ export const mcqPapers: Paper[] = [
           "That Candy fears George will punish him for disclosing their $350 savings plan inside the harness room"
         ],
         "answerIndex": 2,
-        "explanation": "Candy genuinely warmed to Crooks minutes earlier, yet one reminder of white lynching terror (`'strung up'`) and her status as the Boss's daughter-in-law silences him (`'Candy looked helplessly at him'`) — proving that systemic hierarchy paralyses resistance among `'all the weak ones'`. Assuming Candy agreed with her threat overlooks his obvious distress.",
+        "explanation": "Candy genuinely warmed to Crooks minutes earlier, yet one reminder of white lynching terror (`'strung up'`) and her status as the Boss's daughter-in-law silences him (`'Candy subsided'`) — proving that systemic hierarchy paralyses resistance among `'all the weak ones'`. Assuming Candy agreed with her threat overlooks his obvious distress.",
         "difficulty": "core",
         "guideRef": "crooks-candy-marginalisation",
         "hints": [
-          "Contrast Candy standing up to Curley's wife a moment earlier (`'We gonna have a little place'`) with his helpless silence once she invokes lynching.",
+          "Contrast Candy standing up to Curley's wife a moment earlier (`'we got our own ranch to go to, an' our own house'`) with how quickly he subsides once she invokes lynching.",
           "Why does solidarity collapse the instant racial terror enters the room?"
         ],
         "strategy": "Trace how systemic terror silences bystanders in Section 4"
@@ -2426,7 +2426,7 @@ export const mcqPapers: Paper[] = [
           "It encodes the first initials of the five main ranch characters who survive Curley's armed posse at the close of Section 6"
         ],
         "answerIndex": 0,
-        "explanation": "**B-J-H-D-A** equips candidates with five concrete, text-linked 1930s AO4 threads spanning class, race, gender, disability and ideology — preventing monotonous repetition of generic `'Wall Street Crash'` facts. Note that the six-scene setting mnemonic is **P-B-B-H-B-P**, and Paper 1 Section B assesses only **AO1 + AO4**.",
+        "explanation": "**B-J-H-D-A** equips candidates with five concrete, text-linked 1930s AO4 threads spanning class, race, gender, disability and ideology — preventing monotonous repetition of generic `'Wall Street Crash'` facts. Note that the six-scene setting mnemonic is **P-B-B-H-B-P**, and Paper 1 Section C assesses only **AO1 + AO4**.",
         "difficulty": "warmup",
         "guideRef": "depression-dust-bowl-context",
         "hints": [

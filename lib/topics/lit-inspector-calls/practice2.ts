@@ -15,7 +15,7 @@ export const morePapers: Paper[] = [
         guideRef: "edwardian-1912-vs-1945-irony",
         marks: 2,
         question:
-          "Read Arthur Birling's Act 1 predictions: *'The Germans don't want war. Nobody wants war... fiddlesticks!'* and *'there'll be peace and prosperity and rapid progress everywhere — except of course in Russia.'* Explain how Priestley uses **language and 1945 audience hindsight** here to undermine Birling. *(2 marks)*",
+          "Read Arthur Birling's Act 1 predictions: *'And to that I say — fiddlesticks! The Germans don't want war. Nobody wants war...'* and *'there'll be peace and prosperity and rapid progress everywhere — except of course in Russia.'* Explain how Priestley uses **language and 1945 audience hindsight** here to undermine Birling. *(2 marks)*",
         modelAnswer:
           "Priestley deploys the flippant colloquial exclamation to make Birling sound foolishly complacent right before two global conflicts killed tens of millions, demolishing his credibility through sharp dramatic irony. Simultaneously, his casual aside about Russia rebounds against him because post-war spectators remember the 1917 Russian Revolution toppling tsarist autocracy, mocking Birling's delusion that industrial workers will stay permanently docile.",
         markScheme: [
@@ -71,7 +71,7 @@ export const morePapers: Paper[] = [
         guideRef: "capitalism-vs-social-responsibility",
         marks: 3,
         question:
-          "Compare how Priestley makes Arthur Birling and Inspector Goole contest the meaning of the noun **'duty'** across Acts 1 and 2 (*'It's my duty to keep labour costs down'* versus *'No, thank you... I'm on duty'*). *(3 marks)*",
+          "Compare how Priestley makes Arthur Birling and Inspector Goole contest the meaning of the noun **'duty'** in Act 1 (*'It's my duty to keep labour costs down'* versus *'No, thank you... I'm on duty'*). *(3 marks)*",
         modelAnswer:
           "Arthur Birling hijacks an ethical vocabulary to sanitise capitalist exploitation, narrowing moral obligation downward to shareholder profits and suppressed factory wages. Conversely, Inspector Goole reclaims the identical noun while refusing bourgeois port hospitality, keeping himself incorruptibly outside the Birlings' circle of privilege. Through this deliberate lexical echo across rival speakers, Priestley exposes the irreconcilable collision between private profit-maximisation and collective public service.",
         markScheme: [
@@ -171,9 +171,9 @@ export const morePapers: Paper[] = [
         guideRef: "capitalism-vs-social-responsibility",
         marks: 4,
         question:
-          "Explore how Priestley uses **allegorical naming** (*Eva Smith* and *Daisy Renton*) together with Inspector Goole's **visceral physical refrain** (*'burnt her inside out'*) to shatter polite bourgeois euphemism. *(4 marks)*",
+          "Explore how Priestley uses **allegorical naming** (*Eva Smith* and *Daisy Renton*) together with Inspector Goole's **visceral physical phrase** (*'burnt her inside out'*) to shatter polite bourgeois euphemism. *(4 marks)*",
         modelAnswer:
-          "Priestley fuses biblical archetype with industrial anonymity in his first charactonym: echoing Eve, the archetypal woman, and Britain's commonest artisan surname constructs a universal working-class Everywoman rather than an isolated victim. Renaming her in Act 2 tracks her economic degradation, combining a fragile meadow blossom easily trampled underfoot with a commercial verb signalling that wealthy men rent and discard her body. Against the Birlings' genteel drawing-room evasions, Goole repeatedly injects stark, monosyllabic bodily horror describing caustic disinfectant destroying her organs. Together, symbolic universality and graphic physicality strip upper-class audiences of polite insulation from capitalist cruelty.",
+          "Priestley fuses biblical archetype with industrial anonymity in his first charactonym: echoing Eve, the archetypal woman, and Britain's commonest artisan surname constructs a universal working-class Everywoman rather than an isolated victim. Renaming her in Act 2 tracks her economic degradation, combining a fragile meadow blossom easily trampled underfoot with a commercial verb signalling that wealthy men rent and discard her body. Against the Birlings' genteel drawing-room evasions, Goole injects stark, blunt bodily horror describing caustic disinfectant destroying her organs. Together, symbolic universality and graphic physicality strip upper-class audiences of polite insulation from capitalist cruelty.",
         markScheme: [
           {
             point: "Unpacks 'Eva Smith' as biblical Eve + common English worker surname constructing a universal Everywoman.",
@@ -243,7 +243,7 @@ export const morePapers: Paper[] = [
         guideRef: "generational-divide-sheila-eric",
         marks: 5,
         question:
-          "Compare **Eric Birling's** bitter Act 3 indictments of his father (*'You're not the kind of father a chap could go to when he's in trouble'*) and his mother (*'you killed her — and the child she'd have had too — my own child — your own grandchild'*). How does Priestley use Eric's voice and syntax here to dismantle the myth of Edwardian family values? *(5 marks)*",
+          "Compare **Eric Birling's** bitter Act 3 indictments of his father (*'You're not the kind of father a chap could go to when he's in trouble'*) and his mother (*'you killed her — and the child she'd have had too — my child — your own grandchild'*). How does Priestley use Eric's voice and syntax here to dismantle the myth of Edwardian family values? *(5 marks)*",
         modelAnswer:
           "Eric's blunt rebuke to Arthur directly refutes Birling's Act 1 claim to care for his own household, corroborating the opening stage description of a wealthy home devoid of genuine warmth. Emotionally alienated by patriarchal status-obsession, Eric felt forced into furtive office embezzlement rather than seeking paternal counsel. Turning furiously on Sybil, Priestley fractures Eric's syntax with jagged em-dashes that physically enact breathless grief and breakdown on stage. Crucially, the escalating possessive shift from paternal ownership to shared bloodline destroys Sybil's imaginary class barrier, proving her snobbish cruelty annihilated her own kin. Through Eric's agonised candour, Priestley exposes how rigid bourgeois respectability rots family bonds from within.",
         markScheme: [
@@ -260,7 +260,7 @@ export const morePapers: Paper[] = [
             keywords: ["em-dashes", "dashes", "fractured", "jagged", "breathless", "breakdown"],
           },
           {
-            point: "Unpacks the possessive escalation ('my own' → 'your own grandchild') shattering Sybil's class wall via bloodline.",
+            point: "Unpacks the possessive escalation ('my child' → 'your own grandchild') shattering Sybil's class wall via bloodline.",
             keywords: ["escalating", "possessive", "bloodline", "kin", "barrier", "annihilated"],
           },
           {
@@ -270,7 +270,7 @@ export const morePapers: Paper[] = [
         ],
         hints: [
           "Cross-reference Eric's attack on Arthur back to Act 1's opening set note ('not cosy and homelike') and Birling's speech.",
-          "Zoom closely onto punctuation (em-dashes) and the escalating shift from 'my own child' to 'your own grandchild'.",
+          "Zoom closely onto punctuation (em-dashes) and the escalating shift from 'my child' to 'your own grandchild'.",
           "Conclude with what this reveals about respectable Edwardian domestic life as a whole.",
         ],
         commonError:
@@ -408,7 +408,7 @@ export const morePapers: Paper[] = [
         guideRef: "generational-divide-sheila-eric",
         marks: 2,
         question:
-          "Explain how Priestley's opening stage direction describing Eric (*'not quite at ease, half shy, half assertive'*) and Sheila's playful Act 1 slang (*'half squiffy'*) foreshadow his later crisis. *(2 marks)*",
+          "Explain how Priestley's opening stage direction describing Eric (*'not quite at ease, half shy, half assertive'*) and Sheila's playful Act 1 slang (*'You're squiffy'*) foreshadow his later crisis. *(2 marks)*",
         modelAnswer:
           "Priestley's balanced antithetical stage note diagnoses an immediate psychological fracture: Eric feels deeply alienated inside his father's pompous dining room, oscillating between insecurity and nervous defiance. Meanwhile, Sheila's lighthearted Edwardian slang discreetly hints at Eric's secret two-year alcoholism long before Act 3 exposes his drunken coercion and theft — highlighting Sybil's obliviousness when she scolds the word instead of investigating the habit.",
         markScheme: [
@@ -502,7 +502,7 @@ export const morePapers: Paper[] = [
         question:
           "Compare Arthur Birling's interrupted Act 1 maxim (*'a man has to mind his own business and look after himself and his own — and —'*) with his interrupted Act 3 taunt (*'the famous younger generation who know it all. And they can't even take a joke —'*). How does Priestley use this **structural echo** to punish hubris? *(4 marks)*",
         modelAnswer:
-          "In Act 1, Priestley slices mid-clause across Birling's laissez-faire creed with the sharp front doorbell, acoustically staging socialist conscience invading capitalist selfishness at its rhetorical climax. In Act 3, Birling's smug relapse reaches an equally arrogant peak as he mocks his awakened children and trivialises Eva's tragedy as a mere prank. Immediately cutting off that second boast with the sharp hall telephone creates unmistakable structural symmetry, proving Birling learned nothing between the two acoustic intrusions. Through this paired comic-to-tragic interruption, Priestley dramatises hubris triggering swift, inescapable retribution.",
+          "In Act 1, Priestley slices mid-clause across Birling's laissez-faire creed with the sharp front doorbell, acoustically staging socialist conscience invading capitalist selfishness at its rhetorical climax. In Act 3, Birling's smug relapse reaches an equally arrogant peak as he mocks his awakened children and trivialises Eva's tragedy as a mere prank. Immediately cutting off that second boast with the sharp telephone ring creates unmistakable structural symmetry, proving Birling learned nothing between the two acoustic intrusions. Through this paired comic-to-tragic interruption, Priestley dramatises hubris triggering swift, inescapable retribution.",
         markScheme: [
           {
             point: "Analyses the Act 1 doorbell cutting mid-clause across Birling's individualist dogma as socialist interruption.",

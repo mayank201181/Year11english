@@ -164,7 +164,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Shivering beneath the woollen blanket, I listened for footsteps on the gravel.",
           "Outside, sleet needles rattled the skylight; inside, the kettle began to hum.",
-          "Only one object remained on the mantlepiece: a stopped brass carriage clock.",
+          "Only one object remained on the mantelpiece: a stopped brass carriage clock.",
           "The station clock struck midnight, nobody stepped off the final carriage.",
         ],
         answerIndex: 3,
@@ -257,7 +257,7 @@ export const mcqPapers: Paper[] = [
           "Also compare artificial purple prose against one muscular verb like *trudged* or *shuffled*.",
         ],
         explanation:
-          "Blindly stuffing thesaurus words produces self-contradictory **malapropism** (*sleepy* + *tireless*) and stilted purple prose; exact verbs (*shuffled, trudged*) always beat bloated adjective chains.",
+          "Blindly stuffing thesaurus words produces self-contradictory **word misuse** (*sleepy* + *tireless*) and stilted purple prose; exact verbs (*shuffled, trudged*) always beat bloated adjective chains.",
       },
       {
         id: "lang-p1-composition-m1-q13",
@@ -1691,7 +1691,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "ambitious-register-proofreading",
         question:
-          "George Orwell advised writers never to use a long word where a short one will do — unless the long word carries a precision the short word lacks. Which descriptive sentence best embodies this **Anglo-Saxon + selective Latinate** balance?",
+          "George Orwell advised writers never to use a long word where a short one will do; a long word earns its place only when it carries a precision the short word lacks. Which descriptive sentence best embodies this **Anglo-Saxon + selective Latinate** balance?",
         options: [
           "Frost gripped the iron latches as an austere, imperceptible twilight settled over the empty yard.",
           "Glacial crystallisation encompassed the ferrous fasteners while a lugubrious, crepuscular illumination descended upon the vacant enclosure.",
@@ -1765,7 +1765,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Which descriptive sentence best conveys **quiet bereavement** in a family sitting room using **show-don't-tell** — without naming *sad, grief, lonely,* or *dead*?",
         options: [
-          "Beside the stopped mantel-clock lay a pair of horn-rimmed spectacles folded neatly over Thursday's half-finished crossword, its fountain pen capped beside three untouched cloves of lemon.",
+          "Beside the stopped mantel-clock lay a pair of horn-rimmed spectacles folded neatly over Thursday's half-finished crossword, its fountain pen capped beside three untouched wedges of lemon.",
           "The family sitting room felt unbearably sad and tragic because everyone was grieving deeply and missing their beloved grandfather every single day.",
           "Dark clouds outside made the lonely room look super depressing while melancholy shadows reminded us constantly of our sorrowful loss.",
           "All the antique wooden chairs and floral curtains were arranged tidily along the painted walls of the quiet sitting room.",
@@ -1876,7 +1876,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "Count how many different characters' hidden inner thoughts the narrator leaps into inside just 42 words!",
+          "Count how many different characters' hidden inner thoughts the narrator leaps into inside just 38 words!",
           "Under the Rule of One, close third-person narration should stay anchored inside **one** focal consciousness.",
         ],
         explanation:
@@ -1910,7 +1910,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Look at this comma-spliced draft sentence where the second clause starkly reveals the hidden reason behind the first:\n\n*\"Every upstairs shutter along the terrace was bolted from the inside, the entire lane had been evacuated before dawn.\"*\n\nWhich cure from the **Comma-Splice Cure Trio** best spotlights that sudden revelation?",
         options: [
-          "Leave the comma untouched because descriptive atmosphere permits joining independent causes with commas.",
+          "Leave the comma untouched because descriptive atmosphere permits joining independent clauses with commas.",
           "Insert a comma plus 'and so therefore' to stretch the reveal across four extra linking words.",
           "Replace the comma with an exclamation mark followed by three ellipses ('!...') to heighten shock.",
           "Replace the illegal comma with a colon (':') — letting the complete left-hand clause open directly onto the stark explanation.",
@@ -1950,7 +1950,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "syntax-rhythm-punctuation",
         question:
-          "Examiners praise a **deliberate minor sentence** (*\"Still nothing.\"*) surrounded by controlled complex prose, yet penalise accidental fragments. Which underlined sequence shows an **accidental grammatical fragment** rather than purposeful craft?",
+          "Examiners praise a **deliberate minor sentence** (*\"Still nothing.\"*) surrounded by controlled complex prose, yet penalise accidental fragments. Which sequence shows an **accidental grammatical fragment** rather than purposeful craft?",
         options: [
           "Across the harbour, foghorns moaned through iron sleet while trawler hulls knocked blindly against tyres. Silence.",
           "We hurried along the wind-scoured quay toward the departing steamer. Because the gangplank had already been hauled onto the damp wooden deck.",
@@ -1959,7 +1959,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         hints: [
-          "Compare a crisp 1–3 word punchy arrest (*Silence.*, *Too late.*, *Not one passenger remained.*) against a long subordinate **Because…** clause snapped carelessly off its main sentence!",
+          "Compare a crisp 1–4 word punchy arrest (*Silence.*, *Too late.*, *Not one passenger remained.*) against a long subordinate **Because…** clause snapped carelessly off its main sentence!",
           "Ask which second sentence clearly belongs attached to the first sentence as a standard subordinate clause.",
         ],
         explanation:
@@ -2301,7 +2301,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "Compare a spare, quiet 8-word concrete fact (*The brass key turned cleanly on the first try.*) against over-explained emotional shouting (*totally stunned, overwhelmingly relieved…!*).",
+          "Compare a spare, quiet 9-word concrete fact (*The brass key turned cleanly on the first try.*) against over-explained emotional shouting (*totally stunned, overwhelmingly relieved…!*).",
           "Why does restraint make a single-sentence paragraph hit ten times harder?",
         ],
         explanation:
@@ -2325,7 +2325,7 @@ export const mcqPapers: Paper[] = [
           "Check all three beats in sequence: (1) fronted `-ing` or prepositional opener, (2) a rich 25–35 word flowing wave, and (3) a stark 2–5 word arrest at the close!",
         ],
         explanation:
-          "Opening with a fronted participle (**'Pushing through the rusted latch,'**), building a 32-word sensory wave, and snapping shut on **'The porch light died.'** delivers textbook **3-Speed Cadence**. Common student traps include uniform 6-word SVO choppiness, monotonous *and… and…* chaining, or turning every line into choppy fragments.",
+          "Opening with a fronted participle (**'Pushing through the rusted latch,'**), building a 28-word sensory wave, and snapping shut on **'The porch light died.'** delivers textbook **3-Speed Cadence**. Common student traps include uniform 6-word SVO choppiness, monotonous *and… and…* chaining, or turning every line into choppy fragments.",
       },
       {
         id: "lang-p1-composition-m6-q10",

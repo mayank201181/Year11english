@@ -421,7 +421,7 @@ export const practice: TopicPractice = {
           },
           traps: [
             {
-              spec: { type: "text", accept: ["litotes"], display: "litotes" },
+              spec: { type: "text", accept: ["litotes", "understatement", "ironic understatement"], display: "litotes" },
               feedback: "**Litotes** understates; claiming roadworks outlasted the Pyramids and fossilised drivers is **hyperbole**!",
             },
             {
@@ -565,7 +565,7 @@ export const practice: TopicPractice = {
           question:
             "Using **Source A** and **Source B** below, synthesise what both writers reveal about the decline of evening adult-education classes. [3 marks]\n\n> **Source A (Retired pottery tutor's letter):** *'When council subsidies vanished in 2018, termly fees tripled to £240 overnight; pensioners on fixed incomes simply stopped coming through our kiln-room door.'*\n> **Source B (Workplace sociologist's article):** *'Always-on smartphone emails mean salaried workers now answer spreadsheets at 8 p.m. on the sofa, leaving zero mental bandwidth for Tuesday-night Spanish.'*",
           modelAnswer:
-            "Both sources recognise that participation in evening community learning has eroded, yet they trace this decline to contrasting pressures. Source A identifies prohibitive financial barriers after council funding cuts priced out older learners ('tripled to £240'), whereas Source B blames intrusive digital work culture ('8 p.m. on the sofa') for exhausting commuters' cognitive energy.",
+            "Both sources recognise that participation in evening community learning has eroded, yet they trace this decline to contrasting pressures. Source A identifies prohibitive financial barriers after council funding cuts priced out older learners ('tripled to £240'), whereas Source B blames intrusive digital work culture ('8 p.m. on the sofa') for exhausting salaried workers' cognitive energy.",
           markScheme: [
             {
               point: "Identifies the shared umbrella trend: declining attendance/access to evening adult classes across both texts.",
@@ -693,7 +693,7 @@ export const practice: TopicPractice = {
           question:
             "Compare how the writers of **Source A** and **Source C** use language and structure to persuade readers about marine plastic pollution. [4 marks]\n\n> **Source A (Oceanographer's policy briefing):** *'Microplastic concentrations across Mediterranean surface trawls rose by 42% in a decade; without binding packaging levies, remediation costs will treble by 2035.'*\n> **Source C (Wildlife photographer's diary):** *'Inside the albatross chick's ribcage lay no silver fish — only bottle-caps, a crimson cigarette lighter, and silent starvation.'*",
           modelAnswer:
-            "Both writers urgently indict marine plastic pollution, yet whereas Source A constructs a macro-scale empirical case for legislators, Source C deploys intimate visual pathos for general readers. Source A uses stark longitudinal percentages ('42%') and fiscal warning ('treble') to appeal to rational economic logos. Conversely, Source C structures a devastating antithetical reveal ('no silver fish — only...'), closing on a stark tricolon of synthetic debris ('crimson cigarette lighter') to provoke visceral grief.",
+            "Both writers urgently indict marine plastic pollution, yet whereas Source A constructs a macro-scale empirical case for legislators, Source C deploys intimate visual pathos for general readers. Source A uses stark longitudinal percentages ('42%') and fiscal warning ('treble') to appeal to rational economic logos. Conversely, Source C structures a devastating antithetical reveal ('no silver fish — only...'), closing on a stark tricolon that slides from synthetic debris ('crimson cigarette lighter') to 'silent starvation' to provoke visceral grief.",
           markScheme: [
             {
               point: "Establishes a woven comparative thesis uniting shared anti-plastic urgency with divergent scale/audience.",
@@ -704,7 +704,7 @@ export const practice: TopicPractice = {
               keywords: ["statistic", "logos", "quantit", "fiscal", "economic", "42%", "treble"],
             },
             {
-              point: "Analyses Source C's dash reveal, antithesis, or tricolon of synthetic objects inside the chick.",
+              point: "Analyses Source C's dash reveal, antithesis, or tricolon ending on 'silent starvation'.",
               keywords: ["tricolon", "antithes", "dash", "contrast", "lighter", "visceral", "imagery"],
             },
             {
@@ -791,7 +791,7 @@ export const practice: TopicPractice = {
             "Read **Source C** (an Antarctic explorer's journal):\n\n> *'All night the blizzard clawed furiously at our canvas seams, demanding admission like a bailiff.'*\n\nAttributing deliberate legal intent (*'demanding admission'*) to a snowstorm is an example of what figurative method?",
           answer: {
             type: "text",
-            accept: ["personification", "simile", "zoomorphism"],
+            accept: ["personification"],
             display: "personification",
           },
           traps: [
@@ -1151,7 +1151,7 @@ export const practice: TopicPractice = {
           question:
             "Compare how the writers of **Source A** and **Source D** convey their perspectives on space exploration. [4 marks]\n\n> **Source A (Astrophysicist's keynote):** *'Every telescope launched beyond Earth's veil extends our species' horizon: Apollo's microchips gave us kidney dialysis machines, solar cells, and the audacity to think beyond borders.'*\n> **Source D (Community housing activist's column):** *'Billionaires joyriding into the stratosphere for four minutes of weightless selfies while families below ration winter heating is not progress — it is gilded escapism.'*",
           modelAnswer:
-            "Whereas Source A adopts a reverent, inspirational register framing space science as shared human advancement, Source D deploys scathing moral indignation against privatised space tourism. Source A builds inclusive solidarity ('our species') and a climactic tricolon pairing tangible medical spin-offs ('dialysis') with philosophical awe. Diametrically opposed, Source D uses demeaning diction ('joyriding', 'selfies') and sharp antithesis ('gilded escapism') to expose grotesque wealth inequality.",
+            "Whereas Source A adopts a reverent, inspirational register framing space science as shared human advancement, Source D deploys scathing moral indignation against privatised space tourism. Source A builds inclusive solidarity ('our species') and a climactic tricolon pairing tangible medical spin-offs ('dialysis') with philosophical awe. Diametrically opposed, Source D uses demeaning diction ('joyriding', 'selfies') and sharp antithesis ('not progress — it is gilded escapism') to expose grotesque wealth inequality.",
           markScheme: [
             {
               point: "Opens with a woven comparative thesis contrasting public scientific inspiration against privatised billionaire excess.",
@@ -1278,7 +1278,7 @@ export const practice: TopicPractice = {
       ],
       commonError: "Reversing polysyndetic (many conjunctions) and asyndetic (zero conjunctions).",
       solution: [
-        "Five participial fragments are separated solely by commas with zero *'and'* to offer syntactic closure.",
+        "Five verbless fragments (four built on participles) are separated solely by commas with zero *'and'* to offer syntactic closure.",
         "Listing without conjunctions is **asyndetic** listing (**asyndeton**).",
       ],
       hints: [
@@ -1320,7 +1320,7 @@ export const practice: TopicPractice = {
       question:
         "Compare how **both** writers shift their tone to deepen their viewpoints on competitive youth sport. [4 marks]\n\n> **Source A (Former child tennis prodigy):** *'At twelve, hoisting silver trophies beneath floodlights felt like coronation. By nineteen, counting cortisone injections alone in hotel bathrooms, I understood I had been a depreciating asset.'*\n> **Source C (Grassroots Saturday football coach):** *'Watching nine-year-olds trip over oversized laces in sideways sleet hardly resembles Wembley glory — yet when the shyest boy scores off his shin and twenty muddy teammates mob him, elite academies look impoverished.'*",
       modelAnswer:
-        "Both writers deploy contrasting two-part tonal arcs that invert conventional sporting prestige. Source A opens in intoxicating glamour ('coronation') before pivoting bleakly to cold, commodified disillusionment via the financial metaphor 'depreciating asset'. Conversely, Source C opens with wry, bathetic understatement ('sideways sleet') before elevating amateur chaos into joyous communal triumph, judging slick academies emotionally 'impoverished'.",
+        "Both writers deploy contrasting two-part tonal arcs that invert conventional sporting prestige. Source A opens in intoxicating glamour ('coronation') before pivoting bleakly to cold, commodified disillusionment via the financial metaphor 'depreciating asset'. Conversely, Source C opens with wry, bathetic understatement ('hardly resembles Wembley glory') before elevating amateur chaos into joyous communal triumph, judging slick academies emotionally 'impoverished'.",
       markScheme: [
         {
           point: "Identifies that BOTH extracts execute inverse/mirror-image tonal shifts challenging conventional sporting success.",

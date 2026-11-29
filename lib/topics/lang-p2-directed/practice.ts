@@ -58,7 +58,7 @@ export const practice: TopicPractice = {
       options: [
         "In Source E of the reading paper, 38% of rural bus services have been withdrawn since 2016.",
         "38% of rural bus services have been withdrawn since 2016, which is really bad for villages.",
-        "In less than a decade, nearly two in five village bus routes have vanished from this county — marooning pensioners and apprentices alike.",
+        "Within a decade, nearly two in five village bus routes have vanished from this county — marooning pensioners and apprentices alike.",
         "Every single rural bus in Europe stopped running in 2016.",
       ],
       answerIndex: 2,
@@ -210,7 +210,7 @@ export const practice: TopicPractice = {
         "Never split a verb ('are:' / 'to:') or subordinator ('Because:') from its complement with a colon.",
       ],
       explanation:
-        "*'Three years of data converged on one stark truth'* is a complete independent clause, letting the **colon** spotlight the blunt six-word verdict that follows.",
+        "*'Three years of data converged on one stark truth'* is a complete independent clause, letting the **colon** spotlight the blunt five-word verdict that follows.",
     },
     {
       id: "lang-p2-directed-quiz-q10",
@@ -586,7 +586,7 @@ export const practice: TopicPractice = {
           question:
             "Write a **4–5 sentence preemptive steelman concession-and-rebuttal paragraph** for a speech arguing that **city museums should remain free of admission charges**, addressing the council's concern over rising heating and staffing bills.",
           modelAnswer:
-            "Admittedly, museum directors confront spiralling energy tariffs and conservation salaries that strain municipal ledgers to breaking point. Nobody in this hall pretends historic roofs repair themselves for free. Yet erecting a fifteen-pound turnstile at the entrance is a textbook false economy: ticket barriers deter local school families first, shrinking footfall, civic donations, and the very cultural literacy a public gallery exists to nurture.",
+            "Admittedly, museum directors confront spiralling energy tariffs and conservation salaries that strain municipal ledgers to breaking point. Nobody in this hall pretends historic roofs repair themselves for free. Yet erecting a fifteen-pound turnstile at the entrance is a textbook false economy: ticket barriers deter local school families first, shrinking footfall, civic donations, and the very cultural literacy a public gallery exists to nurture. Keep the doors free, and this city invests in visitors who return, learn and donate for decades.",
           markScheme: [
             {
               point: "Opens with an explicit concessive discourse marker ('Admittedly', 'Granted', 'Undeniably')",
@@ -620,7 +620,7 @@ export const practice: TopicPractice = {
           question:
             "Write a **3–4 sentence speech climax** persuading fellow Year 11 students to volunteer two hours a month tutoring younger primary readers. Deliberately deploy **hypophora**, **antithesis**, and an **escalating tricolon**.",
           modelAnswer:
-            "What do two Saturday hours actually cost us? Barely the length of a streamed film — yet to a hesitant seven-year-old, that hour unlocks every page on the shelf. Tutoring is not an obligation stamped onto a school prefect form; it is a gift of confidence passed from one generation to the next. Step forward this term to spark a child's fluency, strengthen our neighbourhood primaries, and build a community where nobody reads alone.",
+            "What do two Saturday hours actually cost us? Barely the length of a streamed film — yet to a hesitant seven-year-old, those hours unlock every page on the shelf. Tutoring is not an obligation stamped onto a school prefect form; it is a gift of confidence passed from one generation to the next. Step forward this term to spark a child's fluency, strengthen our neighbourhood primaries, and build a community where nobody reads alone.",
           markScheme: [
             {
               point: "Deploys clear hypophora (poses a question and immediately answers it)",
@@ -959,7 +959,7 @@ export const practice: TopicPractice = {
           question:
             "Read these two raw facts from a Section A stimulus pack on urban tree canopies:\n- *Fact 1: Tree-lined streets lower summer tarmac temperatures by up to 6°C.*\n- *Fact 2: Mature street trees absorb thousands of litres of storm-water runoff annually.*\n\nTransform both facts into a **3–4 sentence live town-hall speech opening** addressed to residents and councillors, arguing against felling mature plane trees.",
           modelAnswer:
-            "Neighbours and councillors — look down Elm Avenue before the chainsaws arrive, and ask what those century-old plane trees quietly do for us free of charge. Every August their canopy cools scorching pavements by nearly six degrees; every autumn downpour their roots drink thousands of litres of floodwater before it reaches our cellars. Felling living flood defences to tidy a kerbsheet is scarcely prudent engineering.",
+            "Neighbours and councillors — look down Elm Avenue before the chainsaws arrive, and ask what those century-old plane trees quietly do for us free of charge. Every August their canopy cools scorching pavements by as much as six degrees; every autumn downpour their roots drink thousands of litres of floodwater before it reaches our cellars. Felling living flood defences to tidy a spreadsheet is scarcely prudent engineering.",
           markScheme: [
             {
               point: "Opens with direct live-room address appropriate to a town-hall speech",
@@ -990,7 +990,7 @@ export const practice: TopicPractice = {
           marks: 4,
           guideRef: "cohesive-discourse-counterargument",
           question:
-            "Paragraph 2 of a persuasive essay ends with the sentence:\n> *'…treating teenager leisure solely as a policing problem rather than a developmental need.'*\n\nWrite a **3–4 sentence Paragraph 3** that opens with a **lexical echo transition** (zero *'Secondly / Furthermore'*) and develops what positive community youth spaces provide.",
+            "Paragraph 2 of a persuasive essay ends with the sentence:\n> *'…treating teenage leisure solely as a policing problem rather than a developmental need.'*\n\nWrite a **3–4 sentence Paragraph 3** that opens with a **lexical echo transition** (zero *'Secondly / Furthermore'*) and develops what positive community youth spaces provide.",
           modelAnswer:
             "A genuine developmental need cannot be met by CCTV cameras and dispersal orders alone: sixteen-year-olds require spaces where adult mentorship replaces suspicion. Walk into any thriving evening youth workshop — whether a boxing gym, a rehearsal studio, or a coding lab — and idle energy transforms rapidly into disciplined craft. Investing in open doors builds civic belonging long before anti-social behaviour ever takes root.",
           markScheme: [
@@ -1025,7 +1025,7 @@ export const practice: TopicPractice = {
           question:
             "Read this opposing claim from a Section A stimulus text:\n> *Source D (Haulage Lobbyist): 'Restricting heavy lorries during school drop-off windows (8:15–9:00 a.m.) will delay supermarket deliveries by forty minutes.'*\n\nWrite **3–4 sentences** for a **formal letter to the Transport Minister** that **concedes** this logistical concern fairly and **rebuts** it on child-safety grounds.",
           modelAnswer:
-            "Granted, freight operators face tight urban schedules, and pausing heavy goods access for forty-five morning minutes requires supermarket depots to adjust unloading slots. Yet weighing a brief warehouse reschedule against the physical safety of primary schoolchildren crossing narrow junctions admits only one ethical answer: supply chains can adapt their clocks, whereas a child struck at a crowded kerb has no second chance.",
+            "Granted, freight operators face tight urban schedules, and pausing heavy goods access for forty-five morning minutes requires supermarket depots to adjust unloading slots. Yet weighing a brief warehouse reschedule against the physical safety of primary schoolchildren crossing narrow junctions admits only one ethical answer: supply chains can adapt their clocks, whereas a child struck at a crowded kerb has no second chance. I would therefore urge the Department to protect this brief morning window for pupils.",
           markScheme: [
             {
               point: "Uses a formal concessive marker ('Granted', 'Admittedly', 'Undeniably') to acknowledge freight scheduling fairly",
@@ -1058,7 +1058,7 @@ export const practice: TopicPractice = {
           question:
             "An article defending local independent bookshops opened in Paragraph 1 with:\n> *'On rainy Thursdays after school, the brass bell above Mr Sato's corner bookshop rang for anyone seeking shelter and a story — even teenagers with only bus fare in their pockets.'*\n\nWrite a **4–5 sentence concluding paragraph** executing a **cyclical callback** to that opening image while landing a wider cultural warning.",
           modelAnswer:
-            "Algorithms can recommend what we bought yesterday, yet no warehouse conveyor belt ever welcomed an undecided reader out of the rain or pressed an unexpected novel into curious hands. Once high-street rents silence that brass bell above the corner door, a town loses far more than a retail unit: it surrenders a quiet sanctuary of serendipity, conversation, and shared neighbourhood memory. Whether such thresholds survive the decade depends on where we choose to spend our Saturdays now.",
+            "Algorithms can recommend what we bought yesterday, yet no warehouse conveyor belt ever welcomed an undecided reader out of the rain or pressed an unexpected novel into curious hands. Once high-street rents silence that brass bell above the corner door, a town loses far more than a retail unit: it surrenders a quiet sanctuary of serendipity, conversation, and shared neighbourhood memory. Whether such thresholds survive the decade depends on where we choose to spend our Saturdays now. Let that bell keep ringing.",
           markScheme: [
             {
               point: "Executes an explicit cyclical callback to the brass bell, rainy doorway, or corner shop motif",
@@ -1211,7 +1211,7 @@ export const practice: TopicPractice = {
         "What classical Greek rhetorical term (also taught alongside *concession*) specifically names **anticipating and answering an opponent's objection BEFORE they can raise it**?",
       answer: {
         type: "text",
-        accept: ["prolepsis", "preemptive rebuttal", "concession"],
+        accept: ["prolepsis", "preemptive rebuttal", "procatalepsis"],
         display: "prolepsis",
       },
       hints: [
@@ -1292,7 +1292,7 @@ export const practice: TopicPractice = {
       question:
         "Write the **headline, one-sentence strapline, and opening 4-sentence hook + thesis paragraph** of a **broadsheet newspaper article** arguing that **compulsory financial literacy (taxes, mortgages, compound interest) belongs on every secondary timetable**. Deploy **hypophora**, an **escalating tricolon**, and a **colon or semicolon**.",
       modelAnswer:
-        "FLUENT IN QUADRATICS, ILLITERATE IN RENT\nSchools drill sixteen-year-olds in abstract theorems while leaving them defenceless against predatory credit agreements.\n\nWhy can a bright school-leaver factorise a cubic polynomial in ninety seconds, yet freeze before a payslip tax code or an overdraft contract? Simply because our national curriculum still confuses academic prestige with everyday survival. Sending eighteen-year-olds into adulthood blind to compound interest invites preventable debt, widens generational wealth gaps, and hands high-interest lenders a captive market: financial fluency is no longer an optional enrichment module, but a basic civic shield.",
+        "FLUENT IN QUADRATICS, ILLITERATE IN RENT\nSchools drill sixteen-year-olds in abstract theorems while leaving them defenceless against predatory credit agreements.\n\nWhy can a bright school-leaver factorise a cubic polynomial in ninety seconds, yet freeze before a payslip tax code or an overdraft contract? Simply because our national curriculum still confuses academic prestige with everyday survival. Sending eighteen-year-olds into adulthood blind to compound interest invites preventable debt, widens generational wealth gaps, and hands high-interest lenders a captive market: financial fluency is no longer an optional enrichment module, but a basic civic shield. Every secondary timetable should now treat it as one.",
       markScheme: [
         {
           point: "Crafts an incisive broadsheet headline and distinct one-sentence strapline",

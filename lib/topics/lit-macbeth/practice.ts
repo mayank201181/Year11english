@@ -1140,7 +1140,7 @@ export const practice: TopicPractice = {
             },
           ],
           modelAnswer:
-            "Shakespeare's **cyclical** **symmetry** **bookends** the tragedy with identical stage **props** — **Macdonwald**'s severed head in Act 1 mirrored by Macbeth's in Act 5 — proving the national saviour has become the exact rebel monster he once executed. Subtle **martial** irony exposes the perilous **boundary** between state-celebrated **brutality** on Duncan's battlefield and treasonous tyranny. Visually, **Malcolm**'s coronation and creation of Earls enacts **Jacobean** **providence** and divine **retribution**, reassuring 1606 audiences that **treason** ends in **nemesis** and **natural order** is **purged**; yet Malcolm's **reductive** epitaph cannot erase the **tragic waste** and **pathos** the audience witnessed inside Macbeth's agonised **soliloquies**.",
+            "Shakespeare's **cyclical** **symmetry** **bookends** the tragedy with mirrored severed heads — **Macdonwald**'s, reported fixed on the battlements in Act 1, and Macbeth's, carried onstage as a **prop** in Act 5 — proving the national saviour has become the exact rebel monster he once executed. Subtle **martial** irony exposes the perilous **boundary** between state-celebrated **brutality** on Duncan's battlefield and treasonous tyranny. Visually, **Malcolm**'s coronation and creation of Earls enacts **Jacobean** **providence** and divine **retribution**, reassuring 1606 audiences that **treason** ends in **nemesis** and **natural order** is **purged**; yet Malcolm's **reductive** epitaph cannot erase the **tragic waste** and **pathos** the audience witnessed inside Macbeth's agonised **soliloquies**.",
           hints: [
             "Name the cyclical mirror between Macdonwald (1.2) and Macbeth (5.9).",
             "Notice how extreme battlefield violence was *praised* by Duncan in Act 1 before turning inward.",
@@ -1235,7 +1235,7 @@ export const practice: TopicPractice = {
         "What classical Greek dramatic term names **rapid-fire alternating single lines or shared half-lines** between two characters in heightened tension — such as Macbeth and Lady Macbeth whispering *\"Did not you speak? / When? / Now. / As I descended?\"* in Act 2 Scene 2?",
       answer: {
         type: "text",
-        accept: ["stichomythia", "shared half-lines", "broken verse"],
+        accept: ["stichomythia", "antilabe"],
         display: "stichomythia",
       },
       traps: [
@@ -1347,7 +1347,7 @@ export const practice: TopicPractice = {
         },
       ],
       modelAnswer:
-        "**While** Macbeth's public **atrocities** — culminating in the cowardly on-stage **slaughter** of Macduff's children at **Fife** — fully justify Malcolm's political verdict of **tyrant**, Shakespeare's **soliloquies** forbid reducing him to a flat pantomime monster. By granting us relentless **intimacy** with Macbeth's **interiority**, Shakespeare forces spectators to witness an eloquent **conscience** knowingly poisoning itself: from his **venomous** arachnid **metaphor** of royal torment to his **metatheatrical** **nihilism** in Act 5, Macbeth suffers every inch of his own **damnation**. Within **Jacobean** **Aristotelian** tragedy, **Divine Right** demands his destruction, yet **pathos** and **tragic waste** endure precisely because we remember the **noble** warrior whose **free will** squandered greatness.",
+        "**While** Macbeth's public **atrocities** — culminating in the cowardly on-stage **slaughter** of Macduff's young son at **Fife** — fully justify Malcolm's political verdict of **tyrant**, Shakespeare's **soliloquies** forbid reducing him to a flat pantomime monster. By granting us relentless **intimacy** with Macbeth's **interiority**, Shakespeare forces spectators to witness an eloquent **conscience** knowingly poisoning itself: from his **venomous** arachnid **metaphor** of royal torment to his **metatheatrical** **nihilism** in Act 5, Macbeth suffers every inch of his own **damnation**. Within **Jacobean** **Aristotelian** tragedy, **Divine Right** demands his destruction, yet **pathos** and **tragic waste** endure precisely because we remember the **noble** warrior whose **free will** squandered greatness.",
       hints: [
         "Use a 'While X, Shakespeare simultaneously Y' structure to hit top-band evaluation.",
         "Concede the horror of Fife (4.2), then show why soliloquies create compulsory psychological intimacy.",
@@ -1360,7 +1360,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "imagery-blood-sleep-light",
       question:
-        "In Act 2 Scene 2, Macbeth laments that he could not say *\"Amen\"* when the sleeping grooms cried *\"God bless us!\"*: *\"Wherefore could not I pronounce 'Amen'? / I had most need of blessing, and 'Amen' / Stuck in my throat.\"* Why is this detail devastating within a **1606 Protestant Jacobean** context?",
+        "In Act 2 Scene 2, Macbeth laments that he could not say *\"Amen\"* when two sleepers lodged nearby cried *\"God bless us!\"*: *\"Wherefore could not I pronounce 'Amen'? / I had most need of blessing, and 'Amen' / Stuck in my throat.\"* Why is this detail devastating within a **1606 Protestant Jacobean** context?",
       options: [
         "It satirises Macbeth's ignorance of traditional Latin church liturgy taught in medieval Scottish schools, portraying his spiritual dread as mere uneducated clerical embarrassment.",
         "It proves that King Duncan's drugged chamberlains were secretly wide awake and whispering a coded prayer to alert Inverness's guards before Macbeth could flee the bedchamber.",

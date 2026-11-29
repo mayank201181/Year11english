@@ -144,8 +144,8 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "lit-of-mice-and-men-quiz-q08",
       question:
-        "Complete Curley's wife's wistful Hollywood phrase in Section 5: `'Coulda been in the ___, an' had nice clothes'` (use Steinbeck's exact colloquial spelling or standard spelling).",
-      answer: { type: "text", accept: ["pitchers", "pictures", "movies"] },
+        "Complete Curley's wife's wistful Hollywood phrase in Section 5: `'Coulda been in the ___, an' had nice clothes'` (use Steinbeck's exact word).",
+      answer: { type: "text", accept: ["movies", "the movies", "pitchers", "pictures"] },
       traps: [
         {
           spec: { type: "text", accept: ["shows", "circus"] },
@@ -154,15 +154,15 @@ export const practice: TopicPractice = {
         },
       ],
       solution: [
-        "Curley's wife says `'Coulda been in the pitchers'` (*pictures* / movies), reflecting 1930s Golden Age Hollywood escapism during the Great Depression.",
+        "Curley's wife says `'Coulda been in the movies'` (elsewhere she says a man could `'put me in pitchers'`), reflecting 1930s Golden Age Hollywood escapism during the Great Depression.",
       ],
       commonError:
         "Confusing the travelling 'shows' she mentions earlier with Steinbeck's phonetic 'pitchers' (motion pictures), or misreading 'pitchers' as baseball players rather than 1930s cinema.",
       difficulty: "core",
       guideRef: "curleys-wife-patriarchy",
       hints: [
-        "1930s slang for motion 'pictures', spelled phonetically by Steinbeck as 'p-i-t-c-h...'.",
-        "Both 'pitchers' and 'pictures' are accepted.",
+        "A six-letter word for films, starting with 'm'.",
+        "Here Steinbeck uses the standard word, not 'pitchers'.",
       ],
       strategy: "Connect colloquial dialogue to 1930s cinema context (AO4)",
     },
@@ -765,7 +765,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "lit-of-mice-and-men-p2-q06",
           question:
-            "How did **Crooks** get his permanently crooked spine (`'Why, a ___ kicked 'im in the back'`)?",
+            "How did **Crooks** get his permanently crooked spine (`'Got a crooked back where a ___ kicked him'`)?",
           answer: { type: "text", accept: ["horse", "a horse"] },
           traps: [
             {
@@ -838,7 +838,7 @@ export const practice: TopicPractice = {
           id: "lit-of-mice-and-men-p2-q09",
           question:
             "Complete Steinbeck's hybrid genre term for *Of Mice and Men*, designed with six self-contained scenes for immediate stage adaptation: a **'play-___'**.",
-          answer: { type: "text", accept: ["novelette", "play-novelette", "novella"] },
+          answer: { type: "text", accept: ["novelette", "play-novelette"] },
           traps: [
             {
               spec: { type: "text", accept: ["novel", "script", "drama"] },
@@ -1298,7 +1298,7 @@ export const practice: TopicPractice = {
         "**Closing Clincher**: Why does Steinbeck end the entire novella not with George's grief or Slim's compassion, but with **Carlson's** question to Curley (`'Now what the hell ya suppose is eatin' them two guys?'`) (**AO1 + AO4**)? [4 marks]",
       marks: 4,
       modelAnswer:
-        "Giving the final line to Carlson delivers devastating dramatic bathos that crystallises Steinbeck's contextual critique of 1930s ranch atomisation. Earlier, Carlson embodies cold utilitarianism by shooting Candy's old dog merely because it smelled and served no practical function. Standing beside aggressive Curley over Lennie's corpse, Carlson assumes George simply dispatched a dangerous nuisance (`'You hadda, George'`) and is genuinely baffled by fraternal sorrow. Ending on his emotional incomprehension rather than Slim's rare empathy proves that Depression-era itinerant survivalism has warped human connection into an unreadable anomaly.",
+        "Giving the final line to Carlson delivers devastating dramatic bathos that crystallises Steinbeck's contextual critique of 1930s ranch atomisation. Earlier, Carlson embodies cold utilitarianism by shooting Candy's old dog merely because it smelled and served no practical function. Standing beside aggressive Curley over Lennie's corpse, Carlson cares only how it was done and whether Lennie had his gun (`'How'd you do it?'`) and is genuinely baffled by fraternal sorrow. Ending on his emotional incomprehension rather than Slim's rare empathy proves that Depression-era itinerant survivalism has warped human connection into an unreadable anomaly.",
       markScheme: [
         {
           point: "Identifies the tonal effect of bathos / jarring anti-climax shifting away from George's grief (AO1)",

@@ -143,7 +143,7 @@ export const practice: TopicPractice = {
       difficulty: "warmup",
       guideRef: "stagecraft-lighting-entrances",
       hints: [
-        "Gerald slipped this token onto Sheila's finger during the celebration in Act 1.",
+        "Gerald presented this token to Sheila during the celebration in Act 1.",
         "Returning it signals that she will not resume a marriage built on class pretence.",
       ],
       strategy: "Track symbolic stage props across all three acts",
@@ -637,7 +637,7 @@ export const practice: TopicPractice = {
             "In Act 2, Sybil Birling refers to Eva as one of *'girls of that class'* and calls Eva's use of the Birling name *'a piece of gross impertinence'*. How does Priestley use **Sybil Birling** to criticise Edwardian class attitudes? [4 marks]",
           marks: 4,
           modelAnswer:
-            "Priestley constructs Sybil as the frigid embodiment of entrenched aristocratic snobbery, using demonstrative distancing to treat working-class women as an inferior species. Although she chairs the Brumley charity committee, her philanthropy is performative status-signalling: wounded vanity overrides compassion when destitute, pregnant Eva borrows her surname. Priestley sharpens the critique through moral inversion, since penniless Eva refuses Eric's stolen fifty pounds while Sybil's own son commits theft. Finally, dramatic irony peaks at the Act 2 curtain as Sybil unknowingly demands public punishment for Eric, destroying her own unborn grandchild.",
+            "Priestley constructs Sybil as the frigid embodiment of entrenched aristocratic snobbery, using demonstrative distancing to treat working-class women as an inferior species. Although she chairs the Brumley charity committee, her philanthropy is performative status-signalling: wounded vanity overrides compassion when destitute, pregnant Eva borrows her surname. Priestley sharpens the critique through moral inversion, since penniless Eva refuses Eric's stolen fifty pounds while Sybil's own son commits theft. Finally, dramatic irony peaks at the Act 2 curtain as Sybil unknowingly demands public punishment for Eric, the father of the unborn grandchild her own refusal helped destroy.",
           markScheme: [
             {
               point: "Analyses Sybil's snobbish / dehumanising language ('that' distancing working women)",
@@ -835,7 +835,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "lit-inspector-calls-p2-q05",
           question:
-            "What colloquial slang adjective does Sheila playfully use in Act 1 to say Eric is mildly drunk (*'half ___'*), hinting early at his serious drinking problem?",
+            "What colloquial slang adjective does Sheila playfully use in Act 1 to say Eric is mildly drunk (*'You're ___'*), hinting early at his serious drinking problem?",
           answer: { type: "text", accept: ["squiffy"] },
           traps: [
             {
@@ -1012,7 +1012,7 @@ export const practice: TopicPractice = {
             "How does Priestley present **Gerald Croft** as a complex bridge between the older and younger generations across the play (from rescuing Daisy at the Palace bar to his Act 3 announcement *'Everything's all right now, Sheila. What about this ring?'*)? [4 marks]",
           marks: 4,
           modelAnswer:
-            "Priestley positions thirty-year-old Gerald ambiguously between youth and the elder Birlings. In Act 2, unlike Sybil's callousness, Gerald displays genuine emotional distress and candidly admits sheltering destitute Daisy in Morgan Terrace, though his aristocratic status as Sir George Croft's heir created asymmetric dependency before he discarded her. However, in Act 3 Gerald spearheads the detective inquiry with Colonel Roberts to expose Goole as a hoax. Expecting Sheila to resume their engagement simply because public scandal has been averted proves entrenched upper-class privilege ultimately overrides his temporary conscience.",
+            "Priestley positions thirty-year-old Gerald ambiguously between youth and the elder Birlings. In Act 2, unlike Sybil's callousness, Gerald displays genuine emotional distress and candidly admits sheltering destitute Daisy in Morgan Terrace, though his aristocratic status as Sir George Croft's heir created asymmetric dependency before he discarded her. However, in Act 3 Gerald spearheads the detective inquiry, using a police sergeant's word and an Infirmary phone call, to expose Goole as a hoax. Expecting Sheila to resume their engagement simply because public scandal has been averted proves entrenched upper-class privilege ultimately overrides his temporary conscience.",
           markScheme: [
             {
               point: "Notes Gerald's Act 2 emotional sincerity / temporary grief contrasted with elder Birlings",
@@ -1198,7 +1198,7 @@ export const practice: TopicPractice = {
       kind: "mcq",
       id: "lit-inspector-calls-ch-q01",
       question:
-        "Compare Arthur Birling's Act 1 statement (*'It's my duty to keep labour costs down'*) with Inspector Goole's Act 2 refusal of hospitality (*'No, thank you... I'm on duty'*). How does Priestley use lexical repetition across speakers here?",
+        "Compare Arthur Birling's Act 1 statement (*'It's my duty to keep labour costs down'*) with Inspector Goole's Act 1 refusal of hospitality (*'No, thank you... I'm on duty'*). How does Priestley use lexical repetition across speakers here?",
       options: [
         "Repeating the contested noun 'duty' exposes the chasm between capitalist duty to private shareholder profit and socialist moral duty to collective human welfare",
         "Repeating the noun 'duty' demonstrates that both Birling and Goole share an admirable Edwardian Protestant work ethic of civic discipline",

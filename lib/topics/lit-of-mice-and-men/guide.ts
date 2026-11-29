@@ -44,7 +44,7 @@ export const guide: TopicGuide = {
         },
       ],
       keyPoints: [
-        "Edexcel 4ET1 Paper 1 Section B awards 20 marks for AO1 and 20 marks for AO4 (closed-book, 40 marks total).",
+        "Edexcel 4ET1 Paper 1 Section C awards 20 marks for AO1 and 20 marks for AO4 (closed-book, 40 marks total).",
         "Never write detached history paragraphs on Hoover or the Wall Street Crash; bind every contextual insight to a character or quote.",
         "Steinbeck's title comes from Robert Burns's *'To a Mouse'*, foreshadowing how fragile human plans collapse under indifferent forces.",
         "The Boss's suspicion of George (`'What stake you got in this guy?'`) proves how alien fraternal care had become on 1930s ranches.",

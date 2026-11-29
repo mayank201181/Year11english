@@ -111,7 +111,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "capitalism-vs-social-responsibility",
         hints: [
           "Birling defends his decision by saying 'It's my duty to keep labour costs down.'",
-          "Recall the industrial dispute over three extra shillings and sixpence a week.",
+          "Recall the industrial dispute over two extra shillings and sixpence a week.",
         ],
         strategy: "Verify exact plot details per character",
       },
@@ -273,9 +273,9 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "lit-inspector-calls-m1-q13",
         question:
-          "When Birling tries to intimidate Goole by mentioning that Chief Constable Colonel Roberts dines with him and that he was Lord Mayor two years ago, how does Goole respond?",
+          "When Birling tries to intimidate Goole by mentioning that he plays golf with Chief Constable Colonel Roberts and that he was Lord Mayor two years ago, how does Goole respond?",
         options: [
-          "He cuts across Birling's name-dropping unimpressed, pointing out that senior connections have nothing to do with a girl's suicide",
+          "He stays dryly unimpressed ('I don't play golf'), refusing to let Birling's civic connections deflect the inquiry into a girl's suicide",
           "He apologises deferentially for disturbing the engagement dinner and offers to return the next morning with a magistrate's warrant",
           "He warns Birling that bragging about golf games with Colonel Roberts constitutes bribery and threatens to arrest him immediately",
           "He admits that Chief Constable Colonel Roberts privately ordered him to investigate Birling and Company's 1910 factory records",
@@ -295,7 +295,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "lit-inspector-calls-m1-q14",
         question:
-          "Why does Priestley repeatedly have Inspector Goole state that Eva died after swallowing disinfectant that *'burnt her inside out'*?",
+          "Why does Priestley have Inspector Goole state that Eva died after swallowing disinfectant that *'burnt her inside out'*?",
         options: [
           "To prove Goole used to work as a coroner at the Brumley Infirmary",
           "To shatter the Birlings' polite bourgeois euphemisms with visceral bodily suffering",
@@ -304,7 +304,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Against Sybil and Arthur's genteel drawing-room evasions, Goole's blunt monosyllabic refrain ('burnt her inside out') forces characters and audience to confront the physical agony caused by economic cruelty.",
+          "Against Sybil and Arthur's genteel drawing-room evasions, Goole's blunt physical phrase ('burnt her inside out') forces characters and audience to confront the physical agony caused by economic cruelty.",
         difficulty: "challenge",
         guideRef: "capitalism-vs-social-responsibility",
         hints: [
@@ -339,7 +339,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "lit-inspector-calls-m1-q16",
         question:
-          "Read Arthur Birling's Act 1 dismissal of global conflict: *'The Germans don't want war. Nobody wants war... fiddlesticks!'* What is the specific AO2 effect of Priestley's colloquial exclamation *'fiddlesticks!'* for a 1945 audience?",
+          "Read Arthur Birling's Act 1 dismissal of global conflict: *'And to that I say — fiddlesticks! The Germans don't want war. Nobody wants war...'* What is the specific AO2 effect of Priestley's colloquial exclamation *'fiddlesticks!'* for a 1945 audience?",
         options: [
           "It elevates Birling's diplomatic register, showing that provincial manufacturers studied European foreign policy closely",
           "It signals that Birling is secretly anxious about German rearmament and trying nervously to reassure Sheila",
@@ -392,7 +392,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Bragging that his port matches Lord Croft's exposes Birling's nouveau-riche insecurity beside his wife (his 'social superior') and the aristocratic Crofts, while visually reinforcing the set note 'heavily comfortable, but not cosy and homelike'. A frequent student trap is reading the port toast as warm family affection rather than competitive class performance.",
+          "Bragging that his port matches Sir George Croft's exposes Birling's nouveau-riche insecurity beside his wife (his 'social superior') and the aristocratic Crofts, while visually reinforcing the set note 'heavily comfortable, but not cosy and homelike'. A frequent student trap is reading the port toast as warm family affection rather than competitive class performance.",
         difficulty: "core",
         guideRef: "stagecraft-lighting-entrances",
         hints: [
@@ -556,7 +556,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "generational-divide-sheila-eric",
         hints: [
-          "Consider the power asymmetry between a peer's thirty-year-old heir and a homeless working woman.",
+          "Consider the power asymmetry between a wealthy knight's thirty-year-old heir and a homeless working woman.",
           "Who holds all the power over when the relationship starts and ends?",
         ],
         strategy: "Evaluate nuanced power asymmetry (AO1)",
@@ -706,7 +706,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Priestley charts Sheila's maturation through register: dropping infantile diminutives ('mummy'), using sharp imperatives and bitter irony ('So nothing really happened. So there's nothing to be sorry for'), she reinforces Goole's inquiry.",
+          "Priestley charts Sheila's maturation through register: dropping infantile diminutives ('mummy'), using sharp imperatives and bitter irony ('You were the wonderful Fairy Prince'), she reinforces Goole's inquiry.",
         difficulty: "core",
         guideRef: "generational-divide-sheila-eric",
         hints: [
@@ -807,7 +807,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "lit-inspector-calls-m2-q17",
         question:
-          "When Sheila playfully remarks in Act 1 that Eric is *'half squiffy'*, Sybil immediately scolds Sheila for using unladylike slang rather than questioning Eric's drinking. How does Priestley use this tiny exchange to prepare Act 2's irony?",
+          "When Sheila playfully remarks in Act 1 that Eric is *'squiffy'*, Sybil immediately scolds Sheila for using unladylike slang rather than questioning Eric's drinking. How does Priestley use this tiny exchange to prepare Act 2's irony?",
         options: [
           "It establishes Sybil's obsessive policing of surface etiquette alongside total maternal blindness to her own son's two-year alcoholism",
           "It shows Sybil tactfully protecting Eric in public because she has already enrolled him privately at a Brumley temperance clinic",
@@ -914,7 +914,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "generational-divide-sheila-eric",
         hints: [
-          "Recall the exact sum Eric took from the King's Cross / office cash accounts.",
+          "Recall the exact sum Eric took from his father's office accounts.",
           "Notice what horrifies Arthur more: Eva's death or balancing the company ledger?",
         ],
         strategy: "Contrast parental fixation on money with filial guilt",
@@ -923,12 +923,12 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "lit-inspector-calls-m3-q02",
         question:
-          "Read Eric's bitter accusation to his mother in Act 3: *'you killed her — and the child she'd have had too — my own child — your own grandchild.'* How does Priestley use punctuation and repetition here?",
+          "Read Eric's bitter accusation to his mother in Act 3: *'you killed her — and the child she'd have had too — my child — your own grandchild.'* How does Priestley use punctuation and repetition here?",
         options: [
           "Measured hypotactic clauses and calm repetition demonstrate that Eric has regained self-control and is forgiving his mother's error",
           "Parenthetical pauses signal that Eric is delivering a quiet dramatic aside directly to the audience that Sybil cannot hear onstage",
           "Light internal rhyme and balanced phrasing deliberately soften the accusation to lower domestic tension before Inspector Goole exits",
-          "Fractured em-dashes and the escalating possessive shift from 'my own child' to 'your own grandchild' hammer home the familial bond Sybil's class cruelty destroyed",
+          "Fractured em-dashes and the escalating possessive shift from 'my child' to 'your own grandchild' hammer home the familial bond Sybil's class cruelty destroyed",
         ],
         answerIndex: 3,
         explanation:
@@ -1064,7 +1064,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Lexical echoing is a high-tariff AO2 marker: whereas Sheila echoed her parents' slang in Act 1 ('squiffy', 'mummy'), in Act 3 she speaks Goole's exact triad, proving his moral awakening lives on inside the youth.",
+          "Lexical echoing is a high-tariff AO2 marker: whereas Sheila spoke in a childish, slangy register in Act 1 ('squiffy', 'mummy'), in Act 3 she speaks Goole's exact triad, proving his moral awakening lives on inside the youth.",
         difficulty: "challenge",
         guideRef: "generational-divide-sheila-eric",
         hints: [
@@ -1310,7 +1310,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "inspector-goole-mouthpiece-ending",
         hints: [
-          "Remember Priestley ends all three acts on stark, silent tableaux rather than noisy melodrama.",
+          "Remember Priestley ends Act 3 on a stark, silent tableau rather than noisy melodrama.",
           "How do the characters physically look at one another the moment Arthur puts the receiver down?",
         ],
         strategy: "Quote the final curtain stage direction as AO2 closure",
@@ -1413,7 +1413,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "lit-inspector-calls-m4-q04",
         question:
-          "Which brief Act 1 exclamation reveals Sheila Birling's initial materialist passivity the moment Gerald slips the engagement ring onto her finger?",
+          "Which brief Act 1 exclamation reveals Sheila Birling's initial materialist passivity the moment she slips Gerald's engagement ring onto her finger?",
         options: [
           "'I shall never marry a man who keeps secrets from me!'",
           "'Now I really feel engaged'",
@@ -1545,7 +1545,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "lit-inspector-calls-m4-q10",
         question:
-          "What central structural image does Inspector Goole invoke (*'what happened to her then may have determined what happened after'*) to demolish Arthur Birling's claim that his 1910 sacking had nothing to do with Eva's 1912 suicide?",
+          "What central structural image does Inspector Goole invoke (*'what happened to her then may have determined what happened to her afterwards'*) to demolish Arthur Birling's claim that his 1910 sacking had nothing to do with Eva's 1912 suicide?",
         options: [
           "A cumulative 'chain of events' proving that separate selfish actions interlock into systemic, collective causation",
           "A courtroom 'scales of justice' proving that Sybil Birling alone bears 100% of the legal blame for Eva's death",
@@ -1567,7 +1567,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "lit-inspector-calls-m4-q11",
         question:
-          "In Act 1, Inspector Goole remarks that *'the young ones... are more impressionable.'* How does this seemingly casual comment forecast the whole play's dramatic architecture?",
+          "In Act 2, Inspector Goole remarks that *'We often do on the young ones. They're more impressionable.'* How does this seemingly casual comment forecast the whole play's dramatic architecture?",
         options: [
           "It warns that Sheila and Eric are gullible enough to fall instantly for Gerald Croft's Act 3 hoax theory",
           "It foreshadows the ideological generational split: Sheila and Eric stay open to moral transformation, whereas their hardened parents revert to complacency in Act 3",
@@ -1971,7 +1971,7 @@ export const mcqPapers: Paper[] = [
         question:
           "How does Priestley's opening note describing Sybil Birling as *'her husband's social superior'* illuminate Arthur Birling's behaviour throughout Act 1?",
         options: [
-          "It exposes deep nouveau-riche status insecurity behind Arthur's capitalist bluster — explaining his nervous praise of the cook, matching Lord Croft's port, and craving a knighthood",
+          "It exposes deep nouveau-riche status insecurity behind Arthur's capitalist bluster — explaining his nervous praise of the cook, matching Sir George Croft's port, and craving a knighthood",
           "It proves Arthur Birling is secretly impoverished and relies on Sybil's charitable committee stipend to run Birling and Company",
           "It explains why Arthur refuses to allow Sheila to marry into the aristocratic Croft dynasty at the start of dinner",
           "It signals that Sybil openly shares socialist sympathies with working-class women while Arthur defends industrial profit",
@@ -2057,7 +2057,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "lit-inspector-calls-m5-q13",
         question:
-          "Why does the Edexcel 4ET1 stagecraft checklist **LIGHTS** urge candidates to cite brief italicised adverbials such as `[coldly]`, `[distressed]`, and `[uneasily]` alongside spoken lines?",
+          "Why does the stagecraft revision checklist **LIGHTS** urge Edexcel 4ET1 candidates to cite brief italicised adverbials such as `[coldly]`, `[distressed]`, and `[uneasily]` alongside spoken lines?",
         options: [
           "Because quoting stage directions automatically awards extra AO4 historical context marks on Paper 2 Section A essays",
           "Because examiners rely exclusively on italicised directions when checking whether candidates know the plot accurately",
@@ -2211,7 +2211,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "lit-inspector-calls-m5-q20",
         question:
-          "In Arthur Birling's Act 1 boast — *'unsinkable, absolutely unsinkable'* — what rhetorical effect does Priestley's use of **epizeuxis** (immediate emphatic repetition anchored by an intensifier) achieve?",
+          "In Arthur Birling's Act 1 boast — *'unsinkable, absolutely unsinkable'* — what rhetorical effect does Priestley's use of **diacope** (emphatic repetition of a word with an intensifier in between) achieve?",
         options: [
           "It conveys shy, hesitant uncertainty, hinting that Birling privately doubts the engineering safety of Edwardian ocean liners",
           "It mimics nautical ship-building jargon accurately to prove Arthur Birling worked as a naval architect before moving to Brumley",
@@ -2220,7 +2220,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Doubling 'unsinkable' with the absolute adverb 'absolutely' (epizeuxis + intensifier) traps Birling in zero-room-for-doubt arrogance — ensuring every 1945 spectator who remembers 15 April 1912 laughs at his blindness before distrusting his whole capitalist creed. Students often merely write 'repetition emphasizes unsinkable' without linking inflated certainty to satirical demolition of authority.",
+          "Doubling 'unsinkable' with the absolute adverb 'absolutely' (diacope + intensifier) traps Birling in zero-room-for-doubt arrogance — ensuring every 1945 spectator who remembers 15 April 1912 laughs at his blindness before distrusting his whole capitalist creed. Students often merely write 'repetition emphasizes unsinkable' without linking inflated certainty to satirical demolition of authority.",
         difficulty: "challenge",
         guideRef: "edwardian-1912-vs-1945-irony",
         hints: [
@@ -2239,7 +2239,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "lit-inspector-calls-m6-q01",
         question:
-          "How does the exam format of **Edexcel 4ET1 Paper 2 Section A** (*An Inspector Calls*) differ crucially from AQA or OxfordAQA GCSE Literature drama questions?",
+          "How does the exam format of **Edexcel 4ET1 Paper 2 Section A** (*An Inspector Calls*) work?",
         options: [
           "Edexcel prints a full two-page Act 2 extract on the question paper and restricts candidates to analysing that scene alone",
           "Edexcel allows candidates to bring an unannotated copy of Priestley's play script into the exam room as an open-book assessment",
@@ -2248,7 +2248,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "On Edexcel 4ET1 Paper 2 Section A, candidates choose one of two closed-book whole-text essay titles (30 marks: 15 AO1 + 15 AO2) with zero printed extract — making short memorised micro-quotations and Act 1–3 structural coverage essential. A common exam mistake is revising only one act or expecting a printed passage like AQA candidates receive.",
+          "On Edexcel 4ET1 Paper 2 Section A, candidates choose one of two closed-book whole-text essay titles (30 marks: 15 AO1 + 15 AO2) with zero printed extract — making short memorised micro-quotations and Act 1–3 structural coverage essential. A common exam mistake is revising only one act or expecting a printed passage on the question paper.",
         difficulty: "warmup",
         guideRef: "edwardian-1912-vs-1945-irony",
         hints: [

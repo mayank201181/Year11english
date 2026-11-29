@@ -557,7 +557,7 @@ export const practice: TopicPractice = {
           guideRef: "lexical-imagery-effects",
           marks: 4,
           question:
-            "Read this extract from an account of exploring an abandoned subterranean tunnel:\n\n*\"Rust-stained stalactites hung from the brick vault like yellow fangs, while freezing groundwatergnawed at our boot-soles and the tunnel throat narrowed ahead into pitch blackness.\"*\n\n*(Note: read 'groundwater gnawed' as two words.)* Analyse how the writer uses **language and imagery** to make the tunnel feel hostile. *(4 marks)*",
+            "Read this extract from an account of exploring an abandoned subterranean tunnel:\n\n*\"Rust-stained stalactites hung from the brick vault like yellow fangs, while freezing groundwater gnawed at our boot-soles and the tunnel throat narrowed ahead into pitch blackness.\"*\n\nAnalyse how the writer uses **language and imagery** to make the tunnel feel hostile. *(4 marks)*",
           modelAnswer:
             "The writer constructs a predatory zoomorphic extended metaphor, transforming inert masonry into the digestive tract of a living beast. Comparing mineral icicles to 'yellow fangs' via simile evokes diseased, carnivorous menace poised to snap shut overhead. Furthermore, the dynamic verb 'gnawed' grants the water relentless animalistic agency, suggesting the subterranean environment is actively consuming the explorers' protective gear, while naming the passage a 'tunnel throat' creates claustrophobic dread of being swallowed alive.",
           markScheme: [
@@ -1170,7 +1170,7 @@ export const practice: TopicPractice = {
         "Read this journalism line:\n\n*\"The glacial meltwater was **not unkind** to blistered ankles after twelve miles of scree.\"*\n\nWhat single Greek rhetorical term (7 letters, starting with **l**) names deliberate **ironic understatement** formed by negating the opposite adjective (*'not unkind'*, *'no small feat'*)?",
       answer: {
         type: "text",
-        accept: ["litotes"],
+        accept: ["litotes", "understatement", "ironic understatement"],
         display: "litotes",
       },
       traps: [
@@ -1282,7 +1282,7 @@ export const practice: TopicPractice = {
         "Opposite to *analepsis* (flashback), what technical structural noun (9 letters, starting with **p**) names a **flash-forward** in which a memoirist briefly leaps ahead to reveal future consequences (*\"Ten years would pass before I understood why she locked that drawer\"*)?",
       answer: {
         type: "text",
-        accept: ["prolepsis", "flash-forward", "flashforward", "foreshadowing"],
+        accept: ["prolepsis", "flash-forward", "flashforward"],
         display: "prolepsis",
       },
       hints: [

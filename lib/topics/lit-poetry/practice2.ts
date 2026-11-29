@@ -102,14 +102,14 @@ export const morePapers: Paper[] = [
         question:
           "Read these contrasting lines from Louis MacNeice's ***Prayer Before Birth***:\n\n> *\"bloodsucking bat or the rat or the stoat\"* ... *\"provide me / With water to dandle me\"* ... *\"tall walls wall me\"*\n\nHow do **sound patterns, contrast and imagery** convey the unborn speaker's dread alongside yearning for innocence? *(3 marks)*",
         modelAnswer:
-          "In the opening nightmare, tight internal rhyme and sharp plosive endings ('bat / rat / stoat') accelerate rhythmically into Gothic claustrophobia, evoking predatory terrors awaiting birth. Conversely, MacNeice softens phonology into gentle liquid consonants ('water / to dandle'), casting pastoral nature as a tender, cradling parent protecting vulnerability. Later, suffocating lexical repetition ('tall walls wall') mirrors institutional enclosure trapping free individuality inside coercive conformity.",
+          "In the opening nightmare, tight internal rhyme and sharp plosive endings ('bat / rat / stoat') accelerate rhythmically into Gothic claustrophobia, evoking predatory terrors awaiting birth. Conversely, MacNeice softens phonology into gentle liquid consonants ('water to dandle'), casting pastoral nature as a tender, cradling parent protecting vulnerability. Later, suffocating lexical repetition ('tall walls wall') mirrors institutional enclosure trapping free individuality inside coercive conformity.",
         markScheme: [
           {
             point: "Analyses rapid internal rhyme / plosives ('bat / rat / stoat') creating racing Gothic dread and predatory claustrophobia.",
             keywords: ["internal rhyme", "plosive", "gothic", "predator", "claustrophob", "accelerat", "nightmare"],
           },
           {
-            point: "Analyses softer liquid consonants and nurturing pastoral imagery ('water / to dandle') voicing longing for innocent care.",
+            point: "Analyses softer liquid consonants and nurturing pastoral imagery ('water to dandle') voicing longing for innocent care.",
             keywords: ["liquid", "pastoral", "nurtur", "cradl", "tender", "gentle", "nature", "soften"],
           },
           {
@@ -118,7 +118,7 @@ export const morePapers: Paper[] = [
           },
         ],
         hints: [
-          "Contrast the sharp speed of 'bat or the rat or the stoat' with the cradling softness of 'water / to dandle me'.",
+          "Contrast the sharp speed of 'bat or the rat or the stoat' with the cradling softness of 'water to dandle me'.",
           "Explain how repeating 'wall' as both noun and verb in 'tall walls wall me' physically traps the sentence.",
         ],
         commonError:
@@ -652,7 +652,7 @@ export const morePapers: Paper[] = [
         question:
           "Read this complete **Unseen Modern Poem** miniature titled ***Harbour Ferry in November***:\n\n> *Iron chains clank shut; green diesel fumes uncoil*\n> *across wet timber slick with autumn salt.*\n> *We hunch inside our collars, counting buoys*\n> *that bob like warning lanterns through the squall.*\n> *\n> *Mid-channel, engines throb beneath our boots —*\n> *then cloud-banks tear apart above the strait,*\n> *pouring pale silver over bruised grey waves.*\n> *\n> *For one hushed minute nobody checks the shore.*\n\nWrite a full Grade-9 **AO2** analysis covering **title & situation, stanza silhouette & volta, contrasting semantic fields, sound/prosody, figurative imagery, and final-line resonance**. *(6 marks)*",
         modelAnswer:
-          "Grounded by its wintry title, the poem situates commuting passengers inside dreary seasonal discomfort before orchestrating a luminous emotional volta across open water. Visually, the three-part silhouette contracts from a four-line stanza of enclosure to a three-line pivot before isolating a single closing line in white space, physically enacting hushed collective suspension. Initially, a harsh mechanical semantic field ('iron chains', 'diesel fumes') combines with percussive plosives ('clank', 'bob') and a tense semicolon caesura to trap hunched travellers beside anxious warning-lantern similes. After the line-5 em-dash pause mid-channel, dynamic weather imagery ('cloud-banks tear') yields to radiant precious-metal metaphor ('pale silver') contrasted against personified 'bruised' waves, softened by liquid sibilance. Isolating the final monosyllabic reflection captures rare shared mindfulness, proving sudden natural grace can momentarily release weary people from anxious destination-chasing.",
+          "Grounded by its wintry title, the poem situates commuting passengers inside dreary seasonal discomfort before orchestrating a luminous emotional volta across open water. Visually, the three-part silhouette contracts from a four-line stanza of enclosure to a three-line pivot before isolating a single closing line in white space, physically enacting hushed collective suspension. Initially, a harsh mechanical semantic field ('iron chains', 'diesel fumes') combines with percussive plosives ('clank', 'bob') and a tense semicolon caesura to trap hunched travellers beside anxious warning-lantern similes. After the line-5 em-dash pause mid-channel, dynamic weather imagery ('cloud-banks tear') yields to radiant precious-metal metaphor ('pale silver') contrasted against personified 'bruised' waves, softened by liquid sibilance. Isolating the final hushed reflection captures rare shared mindfulness, proving sudden natural grace can momentarily release weary people from anxious destination-chasing.",
         markScheme: [
           {
             point: "Pass 1: Uses the title and collective pronoun ('We') to frame an ordinary winter commute transforming into shared stillness.",
@@ -675,8 +675,8 @@ export const morePapers: Paper[] = [
             keywords: ["plosive", "caesura", "sibilan", "simile", "personif", "bruised", "auditory"],
           },
           {
-            point: "Pass 4: Evaluates the isolated final line's quiet monosyllabic calm ('nobody checks the shore') as collective mindfulness suspending everyday haste.",
-            keywords: ["mindfulness", "haste", "destination", "grace", "monosyllab", "calm", "collective", "momentar"],
+            point: "Pass 4: Evaluates the isolated final line's quiet calm ('nobody checks the shore') as collective mindfulness suspending everyday haste.",
+            keywords: ["mindfulness", "haste", "destination", "grace", "calm", "collective", "momentar"],
           },
         ],
         hints: [

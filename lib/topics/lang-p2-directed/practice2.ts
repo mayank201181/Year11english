@@ -462,7 +462,7 @@ export const morePapers: Paper[] = [
         question:
           "Read two Section A stimulus snippets on **coastal erosion**:\n- *Source A (1958 Postcard Archive): 'Families lined the timber promenade three deep to watch the August regatta.'*\n- *Source C (2024 Environment Briefing): '23% of cliff-top footpaths along the eastern coast have been closed due to rapid storm retreat.'*\n\nSynthesise **both sources** into a **3–4 sentence opening hook** for a **discursive essay** arguing for urgent national coastal defence investment (zero verbatim 4-word lifting, zero *Source A/C* citations).",
         modelAnswer:
-          "Postwar photographs of eastern seaside towns capture crowded timber walkways brimming with summer crowds watching sailing regattas below steady chalk cliffs. Seven decades on, environmental monitors warn that nearly a quarter of those eastern cliffside trails have been cordoned off as winter surges chew ever deeper inland. When a nation treats its receding shoreline as a parish housekeeping bill rather than strategic infrastructure, heritage disappears tide by tide. Protecting vulnerable coastal communities demands sustained national investment before maps are redrawn permanently.",
+          "Postwar photographs of eastern seaside towns capture crowded timber walkways brimming with summer crowds watching sailing regattas below steady chalk cliffs. Nearly seven decades on, environmental monitors warn that nearly a quarter of those eastern cliffside trails have been cordoned off as winter surges chew ever deeper inland. When a nation treats its receding shoreline as a parish housekeeping bill rather than strategic infrastructure, heritage disappears tide by tide. Protecting vulnerable coastal communities demands sustained national investment before maps are redrawn permanently.",
         markScheme: [
           {
             point: "Transforms the 1958 seaside heritage naturally without citing 'Source A' or copying 4-word runs",
@@ -497,7 +497,7 @@ export const morePapers: Paper[] = [
         question:
           "Rewrite this shrill, checklist-stuffed paragraph from an article opposing **ultra-processed school vending machines** into a **3–4 sentence Grade-9 sequence** featuring an **escalating tricolon**, **chiasmus**, and a **sustained medical/nutritional semantic field** (zero fake statistics or shouting):\n> *'Vending machines are evil, disgusting, and horrible! 99% of doctors hate fizzy sugar drinks because they ruin kids' brains!!'*",
         modelAnswer:
-          "Installing rows of neon sugar dispensers beside school dining halls quietly prescribes a chronic afternoon energy crash. Ultra-processed snacks spike adolescent fatigue, erode classroom concentration, and normalise preventative metabolic illness before pupils reach adulthood. If schools exist to nourish young minds rather than sedate them, we must design environments that cultivate healthy habits rather than letting addictive habits design our school environments.",
+          "Installing rows of neon sugar dispensers beside school dining halls quietly prescribes a chronic afternoon energy crash. Ultra-processed snacks spike adolescent fatigue, erode classroom concentration, and normalise preventable metabolic illness before pupils reach adulthood. If schools exist to nourish young minds rather than sedate them, we must design environments that cultivate healthy habits rather than letting addictive habits design our school environments.",
         markScheme: [
           {
             point: "Strips away fake statistics ('99% of doctors'), synonym stacking ('evil, disgusting, horrible'), and double exclamation marks",
@@ -513,7 +513,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Sustains a cohesive medical/nutritional semantic field across sentences (e.g. 'prescribes', 'chronic', 'metabolic', 'sedate', 'nourish')",
-            keywords: ["prescribes", "chronic", "metabolic", "sedate", "preventative", "addictive"],
+            keywords: ["prescribes", "chronic", "metabolic", "sedate", "preventable", "addictive"],
           },
         ],
         hints: [
@@ -666,7 +666,7 @@ export const morePapers: Paper[] = [
         ],
         hints: [
           "Revisit the brass kettle and oak workbench with deeper moral weight — what do they symbolise now after four paragraphs of argument?",
-          "Build three rhythmic clauses starting with the exact same words ('Every mended...'), drop into a 4-word sentence, and end on a direct imperative ('Vote tonight...').",
+          "Build three rhythmic clauses starting with the exact same words ('Every mended...'), drop into a 5-word sentence, and end on a direct imperative ('Vote tonight...').",
         ],
         commonError:
           "Repeating Paragraph 1 word-for-word without deepening its meaning, or tacking 'In conclusion, thank you for listening to my speech' onto the final line.",
@@ -680,7 +680,7 @@ export const morePapers: Paper[] = [
         question:
           "Write a **6-sentence formal persuasive essay extract** (no headline, no salutation) arguing that **public-service broadcasting must remain free from commercial advertising**. Synthesise:\n1. A **conceptual thesis opener**,\n2. A **steelman concession-and-rebuttal** addressing household licence-fee costs,\n3. **Negative-positive antithesis** across a **semicolon**,\n4. The **formal subjunctive**,\n5. **Hypophora**,\n6. **High-tariff academic vocabulary** spelled flawlessly (e.g. *indispensable*, *consensus*, *commodifies*, *unequivocally*, *privilege*).",
         modelAnswer:
-          "Whether a democracy preserves one shared civic forum untouched by corporate sponsorship shapes the integrity of its public life. Granted, universal licence fees strain stretched household budgets at a moment when streaming platforms compete fiercely for every spare pound. Yet dismantling public funding in favour of commercial breaks mistakes narrow consumer convenience for democratic independence. Public-service journalism is not an archaic luxury subsidised by unwilling viewers; it is an indispensable anchor of factual consensus. What happens once newsrooms answer solely to advertisers? Investigative rigour quietly retreats wherever sponsors grow uneasy. Were Parliament to surrender commercial-free broadcasting now, it would unequivocally sacrifice a civic privilege and commodify public trust beyond repair.",
+          "Whether a democracy preserves one shared civic forum untouched by corporate sponsorship shapes the integrity of its public life. Granted, universal licence fees strain stretched household budgets at a moment when streaming platforms compete fiercely for every spare pound; yet dismantling public funding in favour of commercial breaks mistakes narrow consumer convenience for democratic independence. Public-service journalism is not an archaic luxury subsidised by unwilling viewers; it is an indispensable anchor of factual consensus. What happens once newsrooms answer solely to advertisers? Investigative rigour quietly retreats wherever sponsors grow uneasy. Were Parliament to surrender commercial-free broadcasting now, it would unequivocally sacrifice a civic privilege and commodify public trust beyond repair.",
         markScheme: [
           {
             point: "Opens directly with a poised conceptual essay thesis weighing civic principle (zero headline, strapline, or letter salutation)",

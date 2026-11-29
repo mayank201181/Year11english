@@ -137,7 +137,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "power-voice-identity-poems",
         question:
-          "In ***Half-past Two***, Fanthorpe invents fused words such as *\"Gettinguptime, timeyouwereofftime, / Timetogohometime, TVtime\"*. What is the effect of these **compound neologisms**?",
+          "In ***Half-past Two***, Fanthorpe invents fused words such as *\"Gettinguptime, timeyouwereofftime, / Timetogohomenowtime, TVtime\"*. What is the effect of these **compound neologisms**?",
         options: [
           "They demonstrate that the boy has secretly mastered digital twenty-four-hour clocks and is eager to prove his rapid mathematical fluency aloud to teachers.",
           "They echo the teacher's pedantic Latin grammar drills, showing how rigid memorisation slowly crushes the boy's natural spoken vocabulary.",
@@ -158,7 +158,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "conflict-suffering-blessing-poems",
         question:
-          "In Louis MacNeice's ***Prayer Before Birth***, each stanza begins *\"I am not yet born; O hear me...\"* and cascades downward in step-like indentation before the abrupt **two-line ending**:\n\n> *\"Let them not make me a stone and let them not spill me.*\n> *Otherwise kill me.\"*\n\nHow do **imagery and stanza structure** combine at the poem's climax?",
+          "In Louis MacNeice's ***Prayer Before Birth***, which opens *\"I am not yet born; O hear me...\"* and cascades downward in step-like indentation before the abrupt **two-line ending**:\n\n> *\"Let them not make me a stone and let them not spill me.*\n> *Otherwise kill me.\"*\n\nHow do **imagery and stanza structure** combine at the poem's climax?",
         options: [
           "'Stone' symbolises steadfast moral courage in wartime while 'spill me' warns against physical injury, ending in a reassuring couplet of peaceful acceptance.",
           "Truncating the final stanza from cascading lines to two crisp statements celebrates the speaker's sudden relief at leaving childhood anxieties behind for civic society.",
@@ -192,7 +192,7 @@ export const mcqPapers: Paper[] = [
           "Listen to the dry snapping sound of 'cracks like a pod'.",
         ],
         explanation:
-          "Dharker uses **spatial form** to mirror scarcity: Stanza 1's clipped two-line drought (*\"never is enough\"*) sets up the structural contrast when Stanza 3 expands into an eleven-line torrent of *\"silver\"* and *\"liquid sun\"*.",
+          "Dharker uses **spatial form** to mirror scarcity: Stanza 1's clipped two-line drought (*\"never is enough\"*) sets up the structural contrast when Stanzas 3–4 expand into a torrent of *\"silver\"* and *\"liquid sun\"*.",
       },
       {
         id: "lit-poetry-m1-q10",
@@ -305,7 +305,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "anthology-comparative-thesis",
         question:
-          "When writing your **Edexcel 4ET1 Paper 1 Section A Part 2** Anthology Comparison essay (30 marks), which Assessment Objectives determine 100% of your mark?",
+          "When writing your **Edexcel 4ET1 Paper 1 Section B** Anthology Comparison essay (30 marks), which Assessment Objectives determine 100% of your mark?",
         options: [
           "AO1 (literal plot summary of both poems) and AO4 (detailed biographical context about each writer).",
           "AO4 (socio-historical context) weighted at twenty marks alongside AO1 (memorised textual quotations).",
@@ -389,20 +389,20 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "conflict-suffering-blessing-poems",
         question:
-          "In Louis MacNeice's ***Prayer Before Birth***, compare the **sound patterns** in Stanza 1 (*\"bloodsucking bat or the rat or the stoat\"*) with Stanza 3 (*\"water / to dandle me\"*). What contrast does MacNeice engineer?",
+          "In Louis MacNeice's ***Prayer Before Birth***, compare the **sound patterns** in Stanza 1 (*\"bloodsucking bat or the rat or the stoat\"*) with Stanza 3 (*\"water to dandle me\"*). What contrast does MacNeice engineer?",
         options: [
           "Slow, soothing vowels in Stanza 1 establish peaceful bedtime comfort, whereas harsh guttural plosives in Stanza 3 depict polluted industrial rivers threatening the unborn child.",
           "Identical trochaic anvil beats hammer steadily across both stanzas, proving the unborn speaker views wild creatures and natural landscapes as equally hostile predators.",
           "Playful nursery-rhyme repetition across both stanzas lightens the poem's tone, reassuring the audience that the child's pre-natal anxieties are merely harmless fairy-tale dreams.",
-          "Claustrophobic internal rhyme and sharp plosives ('bat / rat / stoat') accelerate Gothic dread, contrasting soft liquid consonants ('water / to dandle') that voice pastoral yearning.",
+          "Claustrophobic internal rhyme and sharp plosives ('bat / rat / stoat') accelerate Gothic dread, contrasting soft liquid consonants ('water to dandle') that voice pastoral yearning.",
         ],
         answerIndex: 3,
         hints: [
           "Say 'bat or the rat or the stoat' aloud quickly — notice the tight internal rhyme and hard 't'/'b' endings.",
-          "Now feel how the sound softens in 'water / to dandle me' (to rock gently like a baby).",
+          "Now feel how the sound softens in 'water to dandle me' (to rock gently like a baby).",
         ],
         explanation:
-          "MacNeice mirrors shifting emotions through **phonology**: brisk internal rhyme (*\"bat / rat / stoat\"*) creates racing Gothic claustrophobia, whereas soft liquid consonants (*\"water / to dandle me\"*) tenderise the speaker's plea for nurturing nature. A common trap is dismissing the rhyming animal list as playful nursery humour rather than an escalating nightmare.",
+          "MacNeice mirrors shifting emotions through **phonology**: brisk internal rhyme (*\"bat / rat / stoat\"*) creates racing Gothic claustrophobia, whereas soft liquid consonants (*\"water to dandle me\"*) tenderise the speaker's plea for nurturing nature. A common trap is dismissing the rhyming animal list as playful nursery humour rather than an escalating nightmare.",
       },
       {
         id: "lit-poetry-m1-q20",
@@ -1136,12 +1136,12 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "unseen-modern-poetry-method",
         question:
-          "On **Edexcel 4ET1 Paper 1 Section A** (roughly 1 hour 20–25 minutes recommended across the 50 marks), how should you divide your time between **Part 1 Unseen (20 marks)** and **Part 2 Anthology Comparison (30 marks)**?",
+          "On **Edexcel 4ET1 Paper 1 Sections A and B** (roughly 65–70 minutes of the 2-hour paper across these 50 marks), how should you divide your time between **Part 1 Unseen (20 marks)** and **Part 2 Anthology Comparison (30 marks)**?",
         options: [
           "Roughly 55–60 minutes on Part 1 Unseen (20 marks) and 20–25 minutes on Part 2 Anthology Comparison, because unfamiliar unseen verse needs longer decoding.",
           "Roughly 15 minutes on Part 1 Unseen (20 marks) and 65–70 minutes on Part 2 Anthology, since Unseen carries few analytical craft marks.",
           "An exact 40-minute split on Part 1 Unseen and 40 minutes on Part 2 Anthology Comparison, keeping both written essays identical in length regardless of marks.",
-          "Roughly 35 minutes on Part 1 Unseen (20 marks) and 45–50 minutes on Part 2 Anthology Comparison (30 marks), proportional to the 2:3 mark split.",
+          "Roughly 25–30 minutes on Part 1 Unseen (20 marks) and 40 minutes on Part 2 Anthology Comparison (30 marks), proportional to the 2:3 mark split.",
         ],
         answerIndex: 3,
         hints: [
@@ -1149,7 +1149,7 @@ export const mcqPapers: Paper[] = [
           "Never starve the 30-mark comparison essay at the end.",
         ],
         explanation:
-          "Matching minutes to marks (**~35 mins** for 20-mark Unseen; **~45–50 mins** for 30-mark Anthology Comparison) prevents rushing your highest-tariff Literature question.",
+          "Matching minutes to marks (**~25–30 mins** for 20-mark Unseen; **~40 mins** for 30-mark Anthology Comparison) prevents rushing your highest-tariff Literature question.",
       },
       {
         id: "lit-poetry-m3-q15",
@@ -2064,7 +2064,7 @@ export const mcqPapers: Paper[] = [
           "Note that *My Last Duchess* and *La Belle Dame* actually ARE a Grade-9 pairing — the problem is *how* the student wrote the essay!",
         ],
         explanation:
-          "Although *My Last Duchess* and *La Belle Dame sans Merci* form a superb thematic pair (**romantic entrapment & power**), spending words on **AO4 poet biography** — carrying zero marks on Paper 1 Section A — and separating poems into **block paragraphs** starves both **AO2** craft analysis and sustained **AO3** comparison. Never confuse this zero-AO4 rule with *Macbeth* or *Of Mice and Men*.",
+          "Although *My Last Duchess* and *La Belle Dame sans Merci* form a superb thematic pair (**romantic entrapment & power**), spending words on **AO4 poet biography** — carrying zero marks on Paper 1 Section B — and separating poems into **block paragraphs** starves both **AO2** craft analysis and sustained **AO3** comparison. Never confuse this zero-AO4 rule with *Macbeth* or *Of Mice and Men*.",
       },
       {
         id: "lit-poetry-m5-q18",
@@ -2141,12 +2141,12 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "unseen-modern-poetry-method",
         question:
-          "Under the **35-minute 4-Pass Unseen Poetry Protocol** for Edexcel Paper 1 Part 1 (20 marks, pure **AO2**), how should you budget your reading and writing time?",
+          "Under the **30-minute 4-Pass Unseen Poetry Protocol** for Edexcel Paper 1 Part 1 (20 marks, pure **AO2**), how should you budget your reading and writing time?",
         options: [
           "Spend 1 minute skimming only the first stanza, then 34 minutes listing individual metaphors chronologically without checking the ending.",
           "Spend 20 minutes rewriting the entire poem into plain prose line-by-line, leaving 15 minutes for one concluding paragraph on historical context.",
           "Spend 18 minutes counting syllables and rhyme patterns across every stanza, then 17 minutes comparing the unseen poem with an Anthology sonnet.",
-          "Spend roughly 7 minutes annotating across four rapid passes (situation, silhouette/volta, semantic fields, prosody/ending), then 28 minutes writing an intro and three AO2 paragraphs.",
+          "Spend roughly 7 minutes annotating across four rapid passes (situation, silhouette/volta, semantic fields, prosody/ending), then about 23 minutes writing an intro and three AO2 paragraphs.",
         ],
         answerIndex: 3,
         hints: [
@@ -2154,7 +2154,7 @@ export const mcqPapers: Paper[] = [
           "Remember: Part 1 Unseen is pure AO2 — never compare it to an Anthology poem or invent AO4 context.",
         ],
         explanation:
-          "Allocating **7 minutes** to the **4-Pass Decoding Protocol** gives you a clear grasp of the title, stanza silhouette, volta, semantic fields and ending so your **28 minutes** of writing hit Form/Structure, Imagery/Lexis and Sound/Ending cleanly. Students who skip planning often misread an ironic ending or forget form and structure entirely.",
+          "Allocating **7 minutes** to the **4-Pass Decoding Protocol** gives you a clear grasp of the title, stanza silhouette, volta, semantic fields and ending so your **23 minutes** of writing hit Form/Structure, Imagery/Lexis and Sound/Ending cleanly. Students who skip planning often misread an ironic ending or forget form and structure entirely.",
       },
       {
         id: "lit-poetry-m6-q02",

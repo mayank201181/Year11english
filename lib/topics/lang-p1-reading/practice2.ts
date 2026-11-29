@@ -281,7 +281,7 @@ export const morePapers: Paper[] = [
         question:
           "Read this feature-article reflection on an upland wind farm:\n\n*\"Each sixty-metre turbine blade slices the moorland mist with hypnotic, silver grace — a sleek cathedral of clean power turning winter gales into warmth; yet standing beneath its low rhythmic hum where curlews once nested in unbroken heather, I could not shake the uneasy sense that ecological salvation still arrives with an invoice.\"*\n\nEvaluate how effectively the writer conveys an **ambivalent perspective** toward renewable energy infrastructure. *(5 marks)*",
         modelAnswer:
-          "The writer crafts a deeply ambivalent viewpoint, balancing genuine aesthetic wonder against quiet ecological mourning. Initially, religious and artistic imagery — casting the machinery as a 'sleek cathedral' moving with 'hypnotic… grace' — concedes inspiring elegance and practical benevolence, framed in appreciative parenthetical dashes. Crucially, the semicolon fulcrum '; yet' engineers a sharp tonal pivot toward sensory intrusion: the relentless 'rhythmic hum' displaces vanished 'curlews' and wild solitude. Closing on the wry commercial metaphor of 'an invoice' deftly aligns the reader in conflicted realism, suggesting environmental progress never comes entirely free of loss.",
+          "The writer crafts a deeply ambivalent viewpoint, balancing genuine aesthetic wonder against quiet ecological mourning. Initially, religious and artistic imagery — casting the machinery as a 'sleek cathedral' moving with 'hypnotic… grace' — concedes inspiring elegance and practical benevolence, introduced by an appreciative dash. Crucially, the semicolon fulcrum '; yet' engineers a sharp tonal pivot toward sensory intrusion: the relentless 'rhythmic hum' displaces vanished 'curlews' and wild solitude. Closing on the wry commercial metaphor of 'an invoice' deftly aligns the reader in conflicted realism, suggesting environmental progress never comes entirely free of loss.",
         markScheme: [
           {
             point: "Establishes a clear thesis identifying ambivalence — holding awe/appreciation and ecological unease simultaneously.",
@@ -430,7 +430,7 @@ export const morePapers: Paper[] = [
         guideRef: "lexical-imagery-effects",
         marks: 3,
         question:
-          "Read this wilderness redwood-forest travelogue sentence:\n\n*\"Shafts of amber morning slanted between towering cedar pillars like stained-glass nave light, while damp moss hushed our boots to penitent whispers across the forest sanctuary.\"*\n\nAnalyse how the writer's **semantic field and imagery** elevate the atmosphere of the forest. *(3 marks)*",
+          "Read this wilderness cedar-forest travelogue sentence:\n\n*\"Shafts of amber morning slanted between towering cedar pillars like stained-glass nave light, while damp moss hushed our boots to penitent whispers across the forest sanctuary.\"*\n\nAnalyse how the writer's **semantic field and imagery** elevate the atmosphere of the forest. *(3 marks)*",
         modelAnswer:
           "The writer constructs a sustained ecclesiastical semantic field of sacred architecture and worship ('pillars', 'stained-glass nave', 'penitent', 'sanctuary'), transforming wilderness into a living cathedral. Comparing morning sunbeams to 'stained-glass' dignifies natural illumination with timeless spiritual awe. Zooming onto the adjective 'penitent' implies the hikers feel humbled and apologetic for intruding, as soft 'hushed' acoustics compel reverent silence.",
         markScheme: [
@@ -498,7 +498,7 @@ export const morePapers: Paper[] = [
         question:
           "Read this archaeological tomb-opening diary extract:\n\n*\"Lanterns hissed, damp limestone sweated, dust spiralled into golden columns, painted chariots emerged from three millennia of sealed darkness. Nobody dared breathe.\"*\n\nAnalyse how **syntax and sentence-length contrast** shape suspense and awe here. *(4 marks)*",
         modelAnswer:
-          "The writer pairs breathless sensory acceleration with abrupt syntactic arrest to dramatise discovery. Stripping out coordinating conjunctions, the opening sentence employs asyndetic listing across four rapid clauses, layering sound, humidity, light, and antiquity in escalating immersion. Moving from mundane lantern smoke straight up to 'three millennia' builds cumulative wonder without pause. Immediately after this expansive buildup, the blunt three-word simple sentence 'Nobody dared breathe.' halts momentum completely, enacting stunned, reverential paralysis inside the chamber.",
+          "The writer pairs breathless sensory acceleration with abrupt syntactic arrest to dramatise discovery. Stripping out coordinating conjunctions, the opening sentence employs asyndetic listing across four rapid clauses, layering sound, humidity, light, and antiquity in escalating immersion. Moving from mundane hissing lanterns straight up to 'three millennia' builds cumulative wonder without pause. Immediately after this expansive buildup, the blunt three-word simple sentence 'Nobody dared breathe.' halts momentum completely, enacting stunned, reverential paralysis inside the chamber.",
         markScheme: [
           {
             point: "Identifies asyndeton / asyndetic listing omitting conjunctions across the four rapid clauses.",

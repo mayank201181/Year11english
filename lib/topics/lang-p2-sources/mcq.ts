@@ -375,7 +375,7 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Tagging **Register & Era** alerts you to nineteenth-century courtroom/committee etiquette: guarded, formal phrasing under parliamentary questioning signals **defensive institutional caution**, not apathy. Students frequently fall into the trap of mistaking Victorian restraint for boredom or assuming official hearings lack vested interest.",
         hints: [
-          "Consider the stakes for a steamboat captain answering MPs after a fatal collision in 1861.",
+          "Consider the stakes for a steamboat captain answering MPs after a fog collision in 1861.",
           "What does the guide warn about misreading Victorian understatement or formal register?",
         ],
       },
@@ -792,12 +792,12 @@ export const mcqPapers: Paper[] = [
         options: [
           "Treat the statistic as purely objective background data that contains no persuasive craft because it avoids figurative metaphors.",
           "Dismiss Source E as unusable in Paper 2 Section A since visual factfiles do not qualify as continuous prose extracts.",
-          "Analyse the compressed time ratio ('Every 45 minutes') and imperative alarm as deliberate quantitative framing designed to manufacture rational urgency (logos) aligned with the supplier's commercial stake.",
+          "Analyse the compressed time ratio ('Every 45 minutes') and exclamatory alarm as deliberate quantitative framing designed to manufacture rational urgency (logos) aligned with the supplier's commercial stake.",
           "Assume the factfile proves every British town will possess zero benches within forty-five minutes unless municipal taxes double immediately.",
         ],
         answerIndex: 2,
         explanation:
-          "Compressing an annual total into a ticking clock (*'Every 45 minutes'*) is classic **quantitative framing**: it manufactures visceral urgency (**logos**) while serving the publisher's **vested commercial interest** (selling benches). A major student trap is assuming numerical factfiles are 'method-free' neutral truth.",
+          "Compressing an annual total into a ticking clock (*'Every 45 minutes'*) is classic **quantitative framing**: it manufactures urgency under a veneer of rational proof (**logos**) while serving the publisher's **vested commercial interest** (selling benches). A major student trap is assuming numerical factfiles are 'method-free' neutral truth.",
         hints: [
           "Look at who published the factfile AND why they converted an annual figure into 'Every 45 minutes'.",
           "Recall how the guide advises analysing statistical sources and compressed time ratios.",
@@ -1036,7 +1036,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "comparing-rhetorical-methods",
         strategy: "Contrast anecdotal micro-focus against macro-abstraction",
         question:
-          "Compare how two charity appeals open on clean water access:\n\n> **Source A:** *'Every dawn, nine-year-old Amina walks four kilometres carrying a yellow jerrycan heavier than her schoolbag.'*\n> **Source C:** *'Across sub-Saharan basins, 2.2 billion individuals lack safely managed potable infrastructure.'*\n\nWhy might Source A's opening overcome 'compassion fatigue' more effectively for general donors than Source C's?",
+          "Compare how two charity appeals open on clean water access:\n\n> **Source A:** *'Every dawn, nine-year-old Amina walks four kilometres carrying a yellow jerrycan heavier than her schoolbag.'*\n> **Source C:** *'Worldwide, 2.2 billion individuals lack safely managed potable infrastructure.'*\n\nWhy might Source A's opening overcome 'compassion fatigue' more effectively for general donors than Source C's?",
         options: [
           "Because four kilometres represents a more staggering physical scale than 2.2 billion, compelling analytical donors to respond more urgently to linear distance than population totals",
           "Because psychic numbing dulls emotional response to vast abstract billions, whereas naming one child and contrasting a concrete 'yellow jerrycan' against 'her schoolbag' individualises human cost and lost education",
@@ -1537,7 +1537,7 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Placing *\"smart\"* inside **ironic scare quotes** detaches the writer from official PR language and puts the euphemism on trial against concrete danger (*'live seventy-mile-an-hour lane'*, *'hatchback full of children'*). Misreading scare quotes as neutral citation misses the biting scepticism embedded in punctuation.",
         hints: [
-          "Why put quotation marks around a single ordinary adjective like 'smart' right next to 'obscenity' and a 70 mph live lane?",
+          "Why put quotation marks around a single ordinary adjective like 'smart' right next to 'obscenely ironic' and a 70 mph live lane?",
           "Whose word is 'smart' — the driver's own belief, or Whitehall's marketing label being mocked?",
         ],
       },

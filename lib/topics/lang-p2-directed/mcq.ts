@@ -1791,7 +1791,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "rhetorical-precision-ethos-logos-pathos",
         question:
-          "Read this closing sentence from an essay on regional regeneration:\n> *'We must build towns that sustain dignified work, not merely chase subsidies that hollow out our towns.'*\n\nWhy does **chiasmus** make a closing aphorism unusually persuasive to an audience?",
+          "Read this closing sentence from an essay on regional regeneration:\n> *'We must build towns that sustain dignified work, not chase work that hollows out our towns.'*\n\nWhy does **chiasmus** make a closing aphorism unusually persuasive to an audience?",
         options: [
           "Because reversing grammatical order conceals the writer's true opinion so neutral examiners cannot disagree",
           "Because repeating identical verbs at the very start of three consecutive clauses builds rhythmic hammering",
@@ -1800,7 +1800,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         hints: [
-          "Track the mirror cross: [towns → work/subsidies → towns] creates phonetic closure on the human ear.",
+          "Track the mirror cross: [towns → work] flips into [work → towns], which creates phonetic closure on the human ear.",
           "Distinguish chiasmus (mirror inversion) from anaphora (opening repetition).",
         ],
         explanation:
@@ -2110,7 +2110,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Because two-word minor fragments are mandatory at the end of every paragraph in OxfordAQA Paper 2B",
           "Because omitting verbs completely eliminates grammatical complexity so readers rest briefly",
-          "Because placing a stark two-word declarative directly after a thirty-word cumulative build mimics the abrupt anticlimax of broken promises",
+          "Because placing a stark two-word declarative directly after a twenty-five-word cumulative build mimics the abrupt anticlimax of broken promises",
           "Because a full stop before 'Nothing' repairs an accidental comma splice inside the opening list",
         ],
         answerIndex: 2,

@@ -42,7 +42,7 @@ export const morePapers: Paper[] = [
         guideRef: "lady-macbeth-gender-guilt",
         marks: 2,
         question:
-          "Read Lady Macbeth's brief aside outside Duncan's bedchamber in Act 2 Scene 2:\n\n> *\"Had he not resembled / My father as he slept, I had done't.\"*\n\nExplain **two** ways this confession complicates our view of Lady Macbeth and connects to **Jacobean patriarchy**. [2 marks]",
+          "Read Lady Macbeth's brief soliloquy outside Duncan's bedchamber in Act 2 Scene 2:\n\n> *\"Had he not resembled / My father as he slept, I had done't.\"*\n\nExplain **two** ways this confession complicates our view of Lady Macbeth and connects to **Jacobean patriarchy**. [2 marks]",
         modelAnswer:
           "First, this vulnerability punctures Lady Macbeth's ruthless facade, exposing an early crack in her Act 1 prayer to purge tenderness and proving genuine filial empathy survives beneath her ambition — foreshadowing her Act 5 collapse. Second, linking the sleeping monarch to her own patriarchal parent reflects Jacobean political ideology, where an anointed king stood as sacred father of the nation, making regicide feel doubly unnatural.",
         markScheme: [
@@ -482,7 +482,7 @@ export const morePapers: Paper[] = [
         question:
           "In **Act 4 Scene 3** (the England scene), Shakespeare stages **Malcolm's** deliberate loyalty test of Macduff alongside a report of English **King Edward the Confessor** healing sick subjects through prayer and holy touch.\n\nAnalyse how Shakespeare uses **Act 4 Scene 3** as a crucial **structural and ideological counterweight** to Macbeth's reign (**AO1 + AO2 + AO4**). [4 marks]",
         modelAnswer:
-          "Far from sluggish filler, Act 4 Scene 3 operates as Shakespeare's essential ethical counterweight defining righteous kingship immediately before Act 5's liberation. By feigning tyrannical vices until Macduff grieves for Scotland, Malcolm demonstrates shrewd political discernment that deliberately corrects King Duncan's fatal Act 1 naivety toward deceptive appearances. Simultaneously, the vignette of pious King Edward curing scrofula through prayer juxtaposes divinely blessed healing monarchy against Macbeth's blood-soaked usurpation — directly complimenting King James I, who revived the royal healing ceremony under Divine Right ideology. Together with Macduff's humane manhood, the scene equips spectators with a moral standard against which Macbeth's regime stands utterly condemned.",
+          "Far from sluggish filler, Act 4 Scene 3 operates as Shakespeare's essential ethical counterweight defining righteous kingship immediately before Act 5's liberation. By feigning tyrannical vices until Macduff grieves for Scotland, Malcolm demonstrates shrewd political discernment that deliberately corrects King Duncan's fatal Act 1 naivety toward deceptive appearances. Simultaneously, the vignette of pious King Edward curing scrofula through prayer juxtaposes divinely blessed healing monarchy against Macbeth's blood-soaked usurpation — directly complimenting King James I, who continued the royal healing ceremony under Divine Right ideology. Together with Macduff's humane manhood, the scene equips spectators with a moral standard against which Macbeth's regime stands utterly condemned.",
         markScheme: [
           {
             point: "Establishes Act 4 Scene 3 as a deliberate structural counterweight defining virtuous kingship before Act 5.",
@@ -497,7 +497,7 @@ export const morePapers: Paper[] = [
             keywords: ["healing", "scrofula", "prayer", "blessed", "contrast", "diseased", "benevolen"],
           },
           {
-            point: "Integrates AO4 King James I's revival of the royal touch ceremony and Divine Right kingship.",
+            point: "Integrates AO4 King James I's continuation of the royal touch ceremony and Divine Right kingship.",
             keywords: ["james i", "divine right", "ceremony", "jacobean", "compliment", "anointed"],
           },
         ],
@@ -559,7 +559,7 @@ export const morePapers: Paper[] = [
             keywords: ["ironic", "reversal", "chiasmic", "echo", "mocked", "cosmic", "structural"],
           },
           {
-            point: "Contrasts Act 2 hubristic litotes/understatement ('little water') against Act 5 olfactory hyperbole ('perfumes of Arabia') and pathetic diminutive ('little hand').",
+            point: "Contrasts Act 2 hubristic understatement/meiosis ('little water') against Act 5 olfactory hyperbole ('perfumes of Arabia') and pathetic diminutive ('little hand').",
             keywords: ["understatement", "litotes", "hyperbole", "olfactory", "diminutive", "fragil", "pathos"],
           },
           {
@@ -572,7 +572,7 @@ export const morePapers: Paper[] = [
           },
         ],
         hints: [
-          "Compare the scale of 'A little water' (understatement/litotes) with 'All the perfumes of Arabia' (hyperbole) AND zoom onto the adjective 'little' in 'little hand'.",
+          "Compare the scale of 'A little water' (understatement/meiosis) with 'All the perfumes of Arabia' (hyperbole) AND zoom onto the adjective 'little' in 'little hand'.",
           "Include AO2 stagecraft: the lit taper candle reversing 'Come, thick night' plus her prose collapse.",
         ],
         commonError:

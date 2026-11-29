@@ -662,9 +662,9 @@ export const practice: TopicPractice = {
           guideRef: "ambitious-register-proofreading",
           marks: 5,
           question:
-            "Run a **PACE Audit** on this flawed exam paragraph — rewrite it cleanly in full, fixing **five technical/stylistic errors** (comma splice, `there/their` homophone, `affect/effect`, tense drift, and weak 'very' overwriting):\n\n*\"Flawed text: Tourism has severely effected the fragile reef, boats drop heavy anchors onto there coral shelves every afternoon. Yesterday a diver swims past the bleached ridge and saw a very sad scene.\"* *(5 marks)*",
+            "Run a **PACE Audit** on this flawed exam paragraph — rewrite it cleanly in full, fixing **five technical/stylistic errors** (comma splice, `there/their` homophone, `affect/effect`, tense drift, and weak 'very' overwriting):\n\n*\"Flawed text: Tourism has severely effected the fragile reefs, boats drop heavy anchors onto there coral shelves every afternoon. Yesterday a diver swims past the bleached ridge and saw a very sad scene.\"* *(5 marks)*",
           modelAnswer:
-            "Unregulated tourism has severely affected the lagoon reef; pleasure-vessels lower iron anchors onto their delicate limestone ledges each afternoon. Yesterday a marine diver swam past the blanched ridge and witnessed a desolate, haunting graveyard.",
+            "Unregulated tourism has severely affected the lagoon reefs; pleasure-vessels lower iron anchors onto their delicate limestone ledges each afternoon. Yesterday a marine diver swam past the blanched ridge and witnessed a desolate, haunting graveyard.",
           markScheme: [
             {
               point: "Corrects homophone 'effected' to transitive verb 'affected'.",
@@ -688,7 +688,7 @@ export const practice: TopicPractice = {
             },
           ],
           hints: [
-            "Check C (`effected` → ? and `there` → ?), P (comma splice after `reef`), and A (`Yesterday a diver swims` → ?).",
+            "Check C (`effected` → ? and `there` → ?), P (comma splice after `reefs`), and A (`Yesterday a diver swims` → ?).",
             "Finally, cut `'saw a very sad scene'` and replace it with precision verbs/modifiers like *witnessed a desolate graveyard*.",
             "Avoid copying 4+ unchanged words in a row so your clean rewrite shines!",
           ],
@@ -983,7 +983,7 @@ export const practice: TopicPractice = {
           question:
             "Write **Box 3 (Micro-Object Close-Up) and Box 4 (Non-Visual Sensory Shift)** (3–4 sentences total) for a descriptive task set inside an **old public library just before closing time**. Avoid any plot drama. *(4 marks)*",
           modelAnswer:
-            "Beneath the green glass reading-lamp on Desk Seven, generations of nervous thumbnails had gouged pale crescent grooves into the dark mahogany veneer beside a brass inkwell long dried to violet crust. Overhead, radiator pipes ticked softly as evening chill settled; air thick with vanilla-sweet foxed paper and beeswax polish hushed every turning page to a dry whisper.",
+            "Beneath the green glass reading-lamp on Desk Seven, generations of nervous thumbnails had gouged pale crescent grooves into the dark mahogany veneer. Beside them, a brass inkwell had long dried to violet crust. Overhead, radiator pipes ticked softly as evening chill settled; air thick with vanilla-sweet foxed paper and beeswax polish hushed every turning page to a dry whisper.",
           markScheme: [
             {
               point: "Executes an extreme close-up zoom onto a specific tiny library object or surface flaw (lamp, inkwell, spine, date-stamp, mahogany).",
@@ -1231,7 +1231,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "ambitious-register-proofreading",
       question:
-        "In formal discursive prose using the **mandative/counterfactual subjunctive**, write the exact 4-letter verb form (NOT *'was'*) required in the blank:\n\n*\"Were society to value caretakers as generously as speculators — as if empathy ____ a traded commodity — civic life would transform overnight.\"*",
+        "In formal discursive prose using the **counterfactual (were-) subjunctive**, write the exact 4-letter verb form (NOT *'was'*) required in the blank:\n\n*\"Were society to value caretakers as generously as speculators — as if empathy ____ a traded commodity — civic life would transform overnight.\"*",
       answer: {
         type: "text",
         accept: ["were"],
