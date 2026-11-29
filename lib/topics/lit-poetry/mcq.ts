@@ -320,6 +320,111 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Edexcel 4ET1 Part 2 awards **AO2 + AO3 only** (zero marks for AO4 poet biography!): every paragraph should compare how **both** poets use form, structure and language.",
       },
+      {
+        id: "lit-poetry-m1-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "power-voice-identity-poems",
+        question:
+          "John Agard opens ***Half-caste*** with a brief framing image:\n\n> *\"Excuse me / standing on one leg / I'm half-caste\"*\n\nHow does this opening **satirical literalism** shape the poem's voice?",
+        options: [
+          "It presents a shy speaker apologising humbly for interrupting polite conversation, establishing quiet deference before pleading gently for sympathy from British audiences.",
+          "It introduces literal autobiographical realism about a childhood sports injury, grounding the performance monologue in physical vulnerability rather than racial debate.",
+          "It mocks formal Victorian sonnet etiquette by imitating courtly ballroom bows, signalling that the poem will focus playfully on European dance rather than identity.",
+          "It takes the derogatory prefix 'half-' literally to expose its absurdity through comic performance, politely disarming the listener before launching sharper critique.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Notice the ironic politeness of 'Excuse me' paired with the ridiculous physical pose of balancing on one leg.",
+          "If someone calls a mixed-heritage person 'half-caste', what happens when the speaker pretends he only possesses half a body?",
+        ],
+        explanation:
+          "Agard weaponises **satirical literalism** (*reductio ad absurdum*) right from the opening frame: mocking *\"Excuse me\"* and balancing on one leg expose how illogical the word *\"half-\"* is when applied to a whole human being. A common student trap is reading *\"Excuse me\"* at face value as shy apology or humility rather than sharp ironic performance.",
+      },
+      {
+        id: "lit-poetry-m1-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "power-voice-identity-poems",
+        question:
+          "In the central body of ***Half-caste***, John Agard invokes **Picasso**, **English weather**, and **Tchaikovsky** (*\"mix a black key / wid a white key / is a half-caste symphony?\"*). What rhetorical purpose do these **three analogies** serve?",
+        options: [
+          "They deploy reductio ad absurdum to prove that blending colours, weather and musical keys creates celebrated richness, exposing racial 'purity' as nonsensical.",
+          "They showcase the speaker's longing to abandon Caribbean heritage completely in order to prove mastery of elite European fine art, climate and classical symphonies.",
+          "They condemn European painters and Russian composers as outdated colonial figures whose mixed artistic styles should be rejected in favour of strict segregation.",
+          "They establish a chronological biography of twentieth-century arts history, providing essential AO4 context about modernist painting and Romantic orchestral music.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Does anyone dismiss Picasso's paintings or Tchaikovsky's music as inferior because they mix colours or black and white piano keys?",
+          "Connect these three celebrated examples of mixing back to the offensive label 'half-caste'.",
+        ],
+        explanation:
+          "Agard's **reductio ad absurdum** analogies turn the listener's own cultural touchstones (**Picasso**, **English weather**, **Tchaikovsky**) against prejudice: if mixing produces masterpieces in art and music, calling a mixed-heritage person *\"half\"* is self-contradictory. A frequent trap is assuming Agard is attacking European art or showing off elite taste rather than exposing racist double standards.",
+      },
+      {
+        id: "lit-poetry-m1-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "power-voice-identity-poems",
+        question:
+          "In Robert Browning's ***My Last Duchess***, the Duke points to his late wife's portrait and remarks:\n\n> *\"since none puts by / The curtain I have drawn for you, but I\"*\n\nHow do the **pronouns** and **curtain prop** expose his mindset?",
+        options: [
+          "The protective curtain demonstrates tender devotional grief, shielding a fragile Renaissance fresco from damaging sunlight while the Duke shares cherished memories politely.",
+          "The repeated first-person pronouns reveal growing diplomatic anxiety, as the Duke worries that clumsy palace servants might accidentally tear an expensive family heirloom.",
+          "Framing the line between 'none' and the emphatic final 'but I' turns the curtain into an emblem of total possession: only in death can he control who sees her smile.",
+          "Referring directly to 'for you' proves the Duke views the Count's envoy as an equal social peer and happily invites open criticism of his past marital conduct.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Look at which words bookend the clause: 'none... but I'.",
+          "While she was alive, she smiled at everyone; behind the curtain, who decides when she is unveiled?",
+        ],
+        explanation:
+          "Sandwiched between absolute negation (*\"none\"*) and emphatic self-assertion (*\"but I\"*), the **curtain prop** symbolises tyrannical **objectification**: unable to monopolise his living wife's gaze, the Duke now controls every glance at her painted likeness. Students often misread the curtain as protective care for artwork rather than an emblem of lethal possessiveness.",
+      },
+      {
+        id: "lit-poetry-m1-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "conflict-suffering-blessing-poems",
+        question:
+          "In Louis MacNeice's ***Prayer Before Birth***, compare the **sound patterns** in Stanza 1 (*\"bloodsucking bat or the rat or the stoat\"*) with Stanza 3 (*\"water / to dandle me\"*). What contrast does MacNeice engineer?",
+        options: [
+          "Slow, soothing vowels in Stanza 1 establish peaceful bedtime comfort, whereas harsh guttural plosives in Stanza 3 depict polluted industrial rivers threatening the unborn child.",
+          "Identical trochaic anvil beats hammer steadily across both stanzas, proving the unborn speaker views wild creatures and natural landscapes as equally hostile predators.",
+          "Playful nursery-rhyme repetition across both stanzas lightens the poem's tone, reassuring the audience that the child's pre-natal anxieties are merely harmless fairy-tale dreams.",
+          "Claustrophobic internal rhyme and sharp plosives ('bat / rat / stoat') accelerate Gothic dread, contrasting soft liquid consonants ('water / to dandle') that voice pastoral yearning.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Say 'bat or the rat or the stoat' aloud quickly — notice the tight internal rhyme and hard 't'/'b' endings.",
+          "Now feel how the sound softens in 'water / to dandle me' (to rock gently like a baby).",
+        ],
+        explanation:
+          "MacNeice mirrors shifting emotions through **phonology**: brisk internal rhyme (*\"bat / rat / stoat\"*) creates racing Gothic claustrophobia, whereas soft liquid consonants (*\"water / to dandle me\"*) tenderise the speaker's plea for nurturing nature. A common trap is dismissing the rhyming animal list as playful nursery humour rather than an escalating nightmare.",
+      },
+      {
+        id: "lit-poetry-m1-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "conflict-suffering-blessing-poems",
+        question:
+          "In the eleven-line Stanza 3 of Imtiaz Dharker's ***Blessing***, *\"silver crashes to the ground\"* and crowds rush forward with *\"pots, / brass, copper, aluminium\"*. How do **metaphor, sound and listing** work together here?",
+        options: [
+          "Harsh industrial metal nouns expose severe municipal pollution, warning that corroded water mains have contaminated the slum's supply with dangerous metallic residue.",
+          "Precious-metal metaphor ('silver') and crashing onomatopoeia elevate everyday water into miraculous wealth, while rapid asyndetic listing enacts frantic, ecstatic communal urgency.",
+          "Measured metallic listing slows the stanza's pace into a solemn funeral procession, mirroring the residents' disappointed realisation that the burst pipe will soon empty.",
+          "Calling water 'silver' introduces biting satirical irony, mocking greedy onlookers for valuing shiny household utensils above spiritual humility during a severe regional drought.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Track the shift from Stanza 1's parched 2 lines to Stanza 3's overflowing 11 lines.",
+          "What does turning water into 'silver' and piling up vessel nouns ('pots, brass, copper, aluminium') make the scene feel like?",
+        ],
+        explanation:
+          "Fusing precious-metal **metaphor** (*\"silver\"*), vigorous **onomatopoeia** (*\"crashes\"*) and hurried **listing** of everyday containers (*\"pots, / brass, copper, aluminium\"*) inside the swelling 11-line stanza enacts breathless communal joy at sudden abundance. A common misconception is treating the metallic diction as negative industrial imagery rather than a celebration of scarcity transformed into treasure.",
+      },
     ],
   },
   {
@@ -641,6 +746,111 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Edexcel's **AO3** descriptor demands *sustained, integrated evaluation of links and comparisons*: **woven hinge paragraphs** compare both poets' methods side by side from paragraph one.",
       },
+      {
+        id: "lit-poetry-m2-q16",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "love-memory-loss-poems",
+        question:
+          "Which tightly structured poetic **form** does Dylan Thomas use in ***Do not go gentle into that good night***, and how does it enact the speaker's grief?",
+        options: [
+          "A fourteen-line Petrarchan sonnet whose line-9 volta allows the speaker to accept his father's quiet passing with peaceful resignation.",
+          "Twelve traditional folk-ballad quatrains with shortened fourth lines that gradually drain the rhythm into ghostly silence and surrender.",
+          "A nineteen-line villanelle (five ABA tercets plus an ABAA quatrain) whose obsessive twin refrains enact relentless refusal to accept death passively.",
+          "Unrhymed free verse arranged in irregular expanding stanzas that mirror spontaneous emotional release as grief dissolves into calm acceptance.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Count the total lines (19) and notice how two command lines keep cycling back across every stanza.",
+          "The form name comes from Italian/French rustic song (*villan-*).",
+        ],
+        explanation:
+          "Thomas locks his anguish inside a 19-line **villanelle** (5 `ABA` tercets + closing `ABAA` quatrain in iambic pentameter): forcing the twin refrains (*\"Do not go gentle\"* / *\"Rage, rage\"*) to recur obsessively enacts his desperate refusal to let his father yield. Students frequently confuse the 19-line villanelle with a 14-line sonnet or assume repetition conveys calm resignation.",
+      },
+      {
+        id: "lit-poetry-m2-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "love-memory-loss-poems",
+        question:
+          "In the closing quatrain of ***Do not go gentle into that good night***, Dylan Thomas finally addresses his dying father directly:\n\n> *\"Curse, bless, me now with your fierce tears, I pray.\"*\n\nWhy does the **oxymoron** *\"Curse, bless\"* carry such intense emotional force here?",
+        options: [
+          "It exposes bitter long-standing family resentment, revealing that the speaker angrily blames his father for past cruelty even at the brink of death.",
+          "It shifts into detached religious ritual, showing the speaker reciting standard funeral blessings calmly to prepare his father's soul for tranquil sleep.",
+          "It introduces ironic comic relief at the climax, teasing his father for reacting with exaggerated melodrama to the ordinary inevitability of ageing.",
+          "It fuses opposite verbs into paradoxical urgency: even an angry 'curse' would prove vital passion, making fierce emotion itself a 'blessing' preferable to numb surrender.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Look at the adjective attached to 'tears' — 'fierce tears', not passive ones.",
+          "Why would a grieving son welcome even a 'curse' from his dying father as a 'bless[ing]'?",
+        ],
+        explanation:
+          "Colliding imperatives in the **oxymoron** *\"Curse, bless\"* — sharpened by abrupt comma caesurae — prove that any passionate sign of life (*\"fierce tears\"*) feels like a blessing compared to silent resignation. A common trap is reading *\"Curse\"* literally as family hostility instead of seeing both verbs united in desperate love.",
+      },
+      {
+        id: "lit-poetry-m2-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "love-memory-loss-poems",
+        question:
+          "William Shakespeare closes ***Sonnet 116*** with a bold **heroic couplet**:\n\n> *\"If this be error and upon me proved, / I never writ, nor no man ever loved.\"*\n\nHow does this closing couplet seal the sonnet's argument?",
+        options: [
+          "It issues an unshakeable legalistic wager: because the poem visibly exists ('writ'), staking his own authorship on love's constancy renders his claim seemingly irrefutable.",
+          "It introduces a sudden sceptical volta, confessing honestly that his preceding romantic ideals were poetic exaggerations that no mortal couple could ever sustain.",
+          "It shifts into personal autobiographical grief, mourning a specific lost lover whose betrayal proved that human devotion never survives separation or ageing.",
+          "It abandons strict iambic pentameter for fractured free verse, enacting the speaker's dawning fear that Time's sickle will eventually erase written poetry too.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Look at the logic of 'If I am wrong, then I never wrote anything' — while you are literally reading what he wrote!",
+          "Notice legal vocabulary like 'error' and 'proved' matching 'Admit impediments' in lines 1–2.",
+        ],
+        explanation:
+          "Shakespeare clinches his three quatrains with a triumphant **legalistic wager** (`GG` couplet): staking his undeniable existence as a writer (*\"I never writ\"*) makes his definition of steadfast love rhetorically watertight. Students often misread the conditional *\"If this be error\"* as genuine self-doubt rather than confident rhetorical certainty.",
+      },
+      {
+        id: "lit-poetry-m2-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "love-memory-loss-poems",
+        question:
+          "In the octave of Christina Rossetti's ***Remember***, the dying speaker pictures a moment when *\"Nor I half turn to go yet turning stay\"*. How does the **repetition and rhythm** of this line prepare the poem's **volta**?",
+        options: [
+          "The brisk imperative command demonstrates decisive emotional independence, proving the speaker is eager to leave earthly affection behind without looking back.",
+          "The comic contradiction gently mocks indecisive Victorian courtship rituals, distancing the persona from any genuine sorrow over impending mortality.",
+          "Repeating 'turn / turning' inside one balanced line enacts painful liminal hesitation between leaving and clinging, explaining why her octave first pleads so anxiously for remembrance.",
+          "Breaking completely out of iambic pentameter into jagged prose signals that the beloved has already abandoned the dying speaker before the sestet begins.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Picture the physical movement of someone half-turning toward the door yet stopping mid-turn to stay.",
+          "Why does showing her intense attachment in the octave make her line-9 sacrifice ('forget and smile') so much more moving?",
+        ],
+        explanation:
+          "Echoing *\"half turn... yet turning stay\"* physically enacts **liminal reluctance** — hovering between departure and devotion — which makes her later selfless shift across the **line-9 volta** truly costly. A frequent misconception is claiming Rossetti's speaker feels indifferent about being remembered; this line proves how deeply she longs to linger.",
+      },
+      {
+        id: "lit-poetry-m2-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "If Edexcel prints ***Do not go gentle into that good night*** (Thomas) and asks you to compare how another Anthology poem confronts **death and bereavement**, which pairing and thesis achieves **Level 5 (AO2 + AO3)**?",
+        options: [
+          "Pair with Remember by summarising Dylan Thomas's Welsh childhood first, then describing Christina Rossetti's Victorian religious life to secure maximum AO4 marks.",
+          "Pair with Remember: both lock grief inside strict traditional forms, yet Thomas's obsessive villanelle refrains command fierce defiance ('Rage, rage') whereas Rossetti's Petrarchan volta grants serene release ('forget and smile').",
+          "Pair with Blessing: argue that both poets celebrate death joyfully through expanding free-verse stanzas that transform bereavement into an ecstatic public festival of water.",
+          "Pair with Half-caste: focus solely on comparing rhyme lengths between the two poems while avoiding any analysis of bereavement, mortality, or speaker attitude.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Remember the Grade-9 formula: shared conceptual theme + formal comparison + sharp divergence in worldview.",
+          "Zero marks for Welsh or Victorian biography (AO4)!",
+        ],
+        explanation:
+          "Pairing ***Do not go gentle into that good night*** with ***Remember*** delivers textbook **Level 5 AO2 + AO3**: both poets harness strict inherited forms (**villanelle** vs **Petrarchan sonnet**) to confront mortality, yet diverge diametrically between fierce resistance (*\"Rage, rage\"*) and sacrificial release (*\"forget and smile\"*). Writing AO4 poet biographies or choosing an off-theme poem wastes critical comparison marks.",
+      },
     ],
   },
   {
@@ -961,6 +1171,1389 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "Both poets deploy **pronoun alienation** (*\"he\"*/*\"you\"* vs absent/indifferent *\"they\"*) and stark **monosyllabic cadence** to crystallise painful emotional isolation at the close.",
+      },
+      {
+        id: "lit-poetry-m3-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "In **Part 1: Unseen Modern Poetry**, why does the comment *\"The poet uses enjambment to make the poem flow smoothly and keep the reader reading on\"* fail to reach top-band **AO2**, and how should you upgrade it?",
+        options: [
+          "It fails because Edexcel examiners only reward comments on rhyme schemes; upgrade it by counting exact syllables across every couplet instead.",
+          "It is generic filler that could fit any poem; upgrade it with a local enactment verb showing how spilling a specific word across a line or stanza break mirrors emotion (e.g. yearning stretching across separation).",
+          "It fails because enjambment is strictly a feature of medieval ballads; upgrade it by calling every unpunctuated line-ending a caesura or Petrarchan volta.",
+          "It is too brief; upgrade it by adding two sentences of speculation about the poet's personal life and historical upbringing to secure AO4 credit.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Could 'makes it flow smoothly and read on' be copy-pasted onto literally any poem with enjambment?",
+          "Tie the exact word spilling across the line break to an enactment verb (*stretches, spills, fractures, mirrors*).",
+        ],
+        explanation:
+          "Examiners cap generic filler (*\"makes it flow\"*) at Band 2–3 because it ignores the text's specific meaning; top-band **AO2** ties **inter-stanzaic or line-level enjambment** directly to local psychology (such as a verb like *'reaches'* physically stretching across separation). A common trap is confusing **enjambment** with **caesura** or trying to pad vague points with AO4 biography.",
+      },
+      {
+        id: "lit-poetry-m3-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "Read these unseen modern lines titled ***Empty Choir Stalls***:\n\n> *Six winters we rehearsed our carols here,*\n> *breath pluming silver past the vaulted stone.*\n> *Tonight I lock the heavy oak alone;*\n> *dust settles where the brass music-stands shone.*\n\nWhich **structural and lexical shift** creates the poem's quiet poignancy?",
+        options: [
+          "An abrupt switch from modern free verse into rapid Caribbean performance rhythm, celebrating the speaker's playful relief that choir rehearsals have finally ended.",
+          "A bitter satirical attack on local church architects, contrasting ornate vaulted stonework against poorly maintained modern furniture inside the parish building.",
+          "Unbroken collective joy sustained across all four lines, using warm winter diction to show the choir eagerly preparing for another crowded holiday concert.",
+          "Pronoun estrangement ('we' to solitary 'I') paired with a shift from living communal warmth ('breath pluming silver') to static silence ('heavy oak alone', 'dust settles').",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Track the pronouns from line 1 ('we') to line 3 ('I... alone') — Pass 1 & 2 gold dust!",
+          "Compare the two contrasting semantic fields: living luminous breath/shone vs heavy solitary dust.",
+        ],
+        explanation:
+          "Tracking the **pronoun shift** (*\"we\"* -> *\"I... alone\"*) alongside contrasting **semantic fields** (living luminous music vs still *\"heavy oak\"* and settling *\"dust\"*) unlocks instant Grade-9 **AO2**. Students often miss subtle structural pivots like `we -> I` when they hunt solely for obvious similes.",
+      },
+      {
+        id: "lit-poetry-m3-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "Compare how **Sujata Bhatt** (*Search For My Tongue*) and **John Agard** (*Half-caste*) defend **marginalised linguistic and cultural identity**. Which **AO2 + AO3** thesis is sharpest?",
+        options: [
+          "Both poets reject English entirely in favour of strict iambic sonnets, proving that heritage dialects can survive only inside classical fourteen-line rhyme schemes.",
+          "Both champion marginalised linguistic selfhood in free verse, yet Bhatt turns inward through nocturnal Gujarati code-switching and organic growth, whereas Agard weaponises outward Creole satire aloud to dismantle prejudice.",
+          "Both speakers apologise timidly for speaking non-standard English, using humble parentheses and subdued elegiac rhymes to request tolerance from monolingual listeners.",
+          "Whereas Bhatt writes a furious comic monologue mocking British art and weather, Agard embeds untranslated phonetic script inside a quiet dream about plants blossoming.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Check who turns *inward* (dreams, Gujarati script, botanical rebirth) versus who performs *outward* (Creole direct address, Picasso/Tchaikovsky satire).",
+          "Watch out for swapped attributions between Bhatt and Agard!",
+        ],
+        explanation:
+          "Both poets deploy **free verse** to resist linguistic erasure, yet diverge starkly in register and direction: Bhatt explores private subconscious reclamation (**Gujarati code-switching** + **botanical metaphor**), whereas Agard confronts prejudice publicly through **phonetic Caribbean Creole** and **satirical analogies**. Misattributing methods between the two poets is a costly exam error.",
+      },
+      {
+        id: "lit-poetry-m3-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "power-voice-identity-poems",
+        question:
+          "At the end of John Agard's ***Half-caste***, standard punctuation stays absent as the speaker commands:\n\n> *\"come back tomorrow / wid de whole of yu eye / an de whole of yu ear / an de whole of yu mind\"*\n\nHow do **form, anaphora and diction** deliver the poem's climax?",
+        options: [
+          "Stripping standard punctuation asserts defiant Creole autonomy, while anaphoric tripling of 'de whole of yu' flips the insult—showing it is the prejudiced listener, not the speaker, who is 'half' perceptive.",
+          "Omitting commas and full stops reveals the speaker's hurried confusion, demonstrating that anger has caused him to lose control of his spoken argument at the very end.",
+          "Repeating 'eye', 'ear' and 'mind' politely praises the listener for already demonstrating open-minded empathy throughout the conversation and invites a casual social visit.",
+          "Closing with formal Standard English imperatives signals that the speaker has abandoned Caribbean Creole to assimilate into conventional British literary etiquette.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Look at the direct contrast between the poem's title ('Half-caste') and the closing threefold 'whole'!",
+          "Who is being accused of using only 'half' their mind until they return tomorrow?",
+        ],
+        explanation:
+          "By rejecting Standard English punctuation and hammering **anaphora** (*\"wid de whole of yu...\"*), Agard inverts the racist label onto the listener: bigotry itself is the true *\"halfness\"* until the addressee engages their *\"whole\"* eye, ear and mind. A classic student trap is assuming unpunctuated Creole reflects grammatical error or loss of control rather than deliberate formal resistance.",
+      },
+      {
+        id: "lit-poetry-m3-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "In the **Hinge-Method** blueprint for Anthology Part 2 (30 marks), why should your **third woven comparative paragraph** specifically evaluate **how both poems end**?",
+        options: [
+          "Because Edexcel's mark scheme awards AO2 marks exclusively for the final stanza of each poem while treating opening imagery as background plot summary.",
+          "Because saving both endings until the final paragraph allows you to list poet birth and death dates neatly as a biographical conclusion for AO4 credit.",
+          "Because endings crystallise each poet's final worldview and structural trajectory (closure vs unresolved ache, static loop vs transformed volta), maximising AO2 structure and AO3 synthesis together.",
+          "Because examiners only require comparison in your closing paragraph after you have spent the first two paragraphs analysing Poem A and Poem B completely separately.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Think about the arc of poems like *Remember*, *Hide and Seek*, *The Tyger*, *War Photographer* and *My Last Duchess* — where does their ultimate meaning land?",
+          "Recall the 3 woven paragraph pillars: (1) Form & Voice, (2) Imagery & Sound, (3) Volta & Ending.",
+        ],
+        explanation:
+          "Comparing **voltas and endings** in paragraph 3 proves mastery of whole-text **AO2 structure** (resolution, cyclical paralysis, single-word modal shifts, stark monosyllables) while sharpening **AO3** evaluation of divergent worldviews. Students who stop analysing mid-poem or save comparison only for a tacked-on conclusion miss Level 5 structural insight.",
+      },
+    ],
+  },
+  {
+    id: "lit-poetry-m4",
+    title: "MCQ Paper 4",
+    questions: [
+      {
+        id: "lit-poetry-m4-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "power-voice-identity-poems",
+        question:
+          "In the final octave of Rudyard Kipling's ***If—***, the speaker urges his son to *\"fill the unforgiving minute\"*. How does **personification** sharpen Kipling's moral counsel here?",
+        options: [
+          "It portrays time as a tender, patient mentor that forgives careless mistakes whenever young people need extra rest.",
+          "It introduces bitter nostalgic regret, revealing that the ageing father wasted his own youth in idle leisure and now envies his son.",
+          "It casts time as a strict, relentless judge that never refunds wasted seconds, reinforcing urgent self-discipline and purposeful endurance.",
+          "It mocks modern industrial factory clocks, urging the son to abandon rigid schedules in favour of spontaneous childhood wandering.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Think about the connotations of the adjective 'unforgiving' applied to a sixty-second 'minute'.",
+          "Connect this urgency to the alternating 11/10-syllable iambic momentum leading to the final reward.",
+        ],
+        explanation:
+          "Personifying a minute as *\"unforgiving\"* casts time as an exacting moral standard that demands total commitment without complacency, echoing Kipling's stoic ethic. A common trap is confusing Kipling's disciplined view of time with Fanthorpe's escape from adult clocks in *Half-past Two*.",
+      },
+      {
+        id: "lit-poetry-m4-q02",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "power-voice-identity-poems",
+        question:
+          "Across ***If—***, Rudyard Kipling pairs **four regular octaves (`ABABCDCD`)** of steady iambic pentameter with the delayed climax *\"you'll be a Man, my son!\"* What effect does this **formal regularity** produce?",
+        options: [
+          "Measured stanzaic symmetry and steady iambic cadence enact the exact emotional steadiness and self-mastery the father prescribes, rewarding patience only in the final exclamation.",
+          "Monotonous alternating rhyme schemes expose the father's tyrannical obsession with domestic power, mirroring the sinister aristocratic control of Browning's Renaissance Duke.",
+          "Irregular shifts in stanza length across the four octaves betray the father's growing anxiety that his son lacks the resilience to survive public disaster.",
+          "Breaking the final line out of rhyme into unmeasured prose demonstrates that authentic maturity requires rejecting inherited paternal traditions completely.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "How does a steady, balanced `ABABCDCD` heartbeat feel compared with erratic free verse?",
+          "Contrast benevolent paternal guidance toward self-command (*If—*) with domination of others (*My Last Duchess*).",
+        ],
+        explanation:
+          "Kipling's four symmetrical **octaves** (`ABABCDCD`) and steady **iambic pentameter** formally embody calm equanimity, delaying the triumphant paternal climax (*\"you'll be a Man, my son!\"*) until thirty lines of conditional discipline are endured. Students sometimes misread strict form as sinister tyranny rather than supportive self-mastery.",
+      },
+      {
+        id: "lit-poetry-m4-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "power-voice-identity-poems",
+        question:
+          "Sujata Bhatt builds ***Search For My Tongue*** as a **three-part free-verse journey** whose pivotal **volta** occurs while the speaker sleeps and dreams. Why is the **nocturnal dream setting** structurally vital?",
+        options: [
+          "It implies the speaker's Gujarati heritage is merely a fictional childhood fantasy that never existed outside imaginary bedtime stories.",
+          "It reveals severe insomnia caused by learning English grammar, proving that bilingual speakers suffer chronic physical exhaustion abroad.",
+          "It limits her mother tongue permanently to private unconscious silence, showing she can never reclaim confident spoken expression while awake.",
+          "It demonstrates that even when English dominates conscious daytime speech, the mother tongue survives deep in the subconscious, returning unbidden to reclaim the speaker's voice.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Where does English dominate (conscious daily life), and where does the suppressed Gujarati break free?",
+          "Follow the 3-part arc: daytime conflict -> nocturnal Gujarati script & phonetic transliteration -> confident English synthesis.",
+        ],
+        explanation:
+          "Placing the **volta** inside dreams proves that assimilation can never uproot a speaker's primal linguistic identity: beneath conscious English control, Gujarati erupts on the page before blossoming into waking bilingual synthesis. A tempting misconception is reading the dream setting as weakness or mere fantasy rather than proof of deep subconscious resilience.",
+      },
+      {
+        id: "lit-poetry-m4-q04",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "power-voice-identity-poems",
+        question:
+          "Throughout ***Half-caste***, John Agard repeatedly confronts his listener in **phonetic Caribbean Creole**: *\"Explain yuself / wha yu mean\"*. How does this **direct imperative refrain** shift the power dynamic?",
+        options: [
+          "It adopts a deferential classroom tone, respectfully requesting that a better-educated listener define formal dictionary terminology for the confused speaker.",
+          "It puts the prejudiced speaker on trial through blunt second-person imperatives, forcing the labeller — rather than the mixed-heritage persona — to defend an absurd slur.",
+          "It isolates the speaker inside private silent meditation, turning the poem into an inward soliloquy overheard accidentally by passers-by.",
+          "It imitates polite Renaissance courtly diplomacy, subtly flattering an aristocratic listener in order to negotiate a favourable social arrangement.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Normally, prejudiced people interrogate minorities about where they are from; who is demanding answers here?",
+          "Hear the assertive, spoken cadence of 'Explain yuself / wha yu mean'.",
+        ],
+        explanation:
+          "Agard flips the power hierarchy through confrontational **second-person imperatives** in proud **phonetic Caribbean Creole**: instead of defending his own identity, the speaker interrogates the racist listener and exposes the absurdity of *\"half-caste\"*. Students often mistake *\"Explain yuself\"* for genuine confusion rather than biting rhetorical challenge.",
+      },
+      {
+        id: "lit-poetry-m4-q05",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "power-voice-identity-poems",
+        question:
+          "In Robert Browning's ***My Last Duchess***, the Duke sneers that his wife ranked his gift of a *\"nine-hundred-years-old name\"* alongside anybody's casual courtesy. What does this **hyphenated compound phrase** expose?",
+        options: [
+          "Obsessive dynastic narcissism: the Duke equates marital love with aristocratic status and resents his wife's warm egalitarian joy because she values simple humanity above his lineage.",
+          "Humble historical reverence: the Duke feels unworthy of inheriting an ancient Renaissance title and admires his Duchess for reminding him to stay modest.",
+          "Financial desperation: boasting about nine centuries of ancestry conceals the Duke's secret bankruptcy as he begs the Count's envoy for urgent charitable aid.",
+          "Playful self-mockery: stretching the compound adjective into a tongue-twister shows the Duke teasing his own noble family while laughing affectionately at courtly snobbery.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Notice the sheer length and pompous weight of 'nine-hundred-years-old name' — he calls it his 'gift' to her!",
+          "Why does it enrage him that she thanked others for a sunset or cherry bough as warmly as she thanked him?",
+        ],
+        explanation:
+          "Compressing pompous pedigree into the ponderous compound *\"nine-hundred-years-old name\"* exposes the Duke's inflated **aristocratic ego**: he demands worship of his rank rather than genuine affection, condemning his Duchess for egalitarian warmth. A common trap is assuming the Duke's complaint proves his wife was unfaithful rather than simply generous and spontaneous.",
+      },
+      {
+        id: "lit-poetry-m4-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "power-voice-identity-poems",
+        question:
+          "In U.A. Fanthorpe's ***Half-past Two***, the schoolroom clock is **personified** with *\"two long legs for walking\"* while the unnamed teacher is reduced to a capitalised pronoun (*\"She\"*). What combined effect do these choices achieve?",
+        options: [
+          "They portray the teacher as a beloved mythical fairy godmother who lovingly guides the boy toward mastering adult arithmetic through lively clock games.",
+          "They ground the poem in dry objective journalism, stripping away childish imagination to document ordinary British primary-school timetabling accurately.",
+          "They filter the classroom through a small boy's bewilderment: the clock looks like a strange living creature he cannot decode, while capitalised 'She' looms as towering institutional authority.",
+          "They reveal the boy's rebellious mockery of an incompetent teacher, using satirical caricature to laugh openly at her inability to read standard clock faces.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "If a child hasn't been taught how to tell time yet, what do the moving hands on a round clockface look like?",
+          "Why capitalise 'She' without ever giving the teacher a personal human name?",
+        ],
+        explanation:
+          "Fanthorpe inhabits child consciousness through **personification** (*\"two long legs for walking\"*) — rendering clock-hands bizarrely animistic — while capitalising *\"She\"* magnifies the teacher into an intimidating, impersonal emblem of adult authority. Students often miss the irony that *\"She\"* punishes the boy using a time system *\"She hadn't taught him\"*.",
+      },
+      {
+        id: "lit-poetry-m4-q07",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "conflict-suffering-blessing-poems",
+        question:
+          "In Louis MacNeice's ***Prayer Before Birth***, the unborn child begs not to be turned into a *\"cog in a machine\"* and dreads how *\"tall walls wall me\"*. What central threat do these images expose?",
+        options: [
+          "Fear of being trapped inside a medieval haunted castle patrolled by supernatural bats and ghosts after nightfall.",
+          "Terror of industrial dehumanisation and claustrophobic institutional conformity stripping away free will and individuality.",
+          "Anxious curiosity about becoming an urban architect tasked with building modern factories and strong city defences.",
+          "Nostalgic longing for rigid mechanical efficiency to replace the chaotic unpredictability of natural childhood play.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "What is a 'cog in a machine' — an irreplaceable individual, or a tiny interchangeable piece?",
+          "Hear the claustrophobic verbal repetition in 'tall walls wall me'.",
+        ],
+        explanation:
+          "MacNeice pairs mechanistic **metaphor** (*\"cog in a machine\"*) with claustrophobic **polyptoton/repetition** (*\"tall walls wall me\"*) to dramatise the unborn child's horror of totalitarian conditioning and loss of autonomy. Confusing this social/industrial dread with the Gothic folklore imagery of Stanza 1 misses how the poem's threats widen across stanzas.",
+      },
+      {
+        id: "lit-poetry-m4-q08",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "conflict-suffering-blessing-poems",
+        question:
+          "Carol Ann Duffy opens ***War Photographer*** with the image *\"spools of suffering set out in ordered rows\"*. How do **sibilance** and **juxtaposition** operate in this line?",
+        options: [
+          "Hissing sibilance conveys the photographer's malicious glee at profiting from human tragedy, while 'ordered rows' praises tidy military discipline in combat.",
+          "Gentle lullaby sibilance reassures the audience that distant conflict has ended peacefully, reducing darkroom work to harmless clerical filing.",
+          "Abrasive plosives and chaotic free-verse syntax shatter the opening line, mimicking an active battlefield explosion tearing through the London darkroom.",
+          "Hushed sibilance evokes solemn darkroom silence while juxtaposing raw 'suffering' against 'ordered rows' — echoing both neat film rolls and war graves lined in rows.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Say 'spools of suffering set out' softly — notice the quiet, reverent 's' sounds.",
+          "What else in wartime is famously arranged in 'ordered rows' besides film spools?",
+        ],
+        explanation:
+          "Duffy layers hushed **sibilance** with oxymoronic **juxtaposition**: trying to arrange unbearable *\"suffering\"* into neat *\"ordered rows\"* visually evokes military cemeteries as well as film reels, foreshadowing the photographer's fragile darkroom containment. A common trap is reading *\"ordered rows\"* as cold emotional indifference rather than a coping ritual.",
+      },
+      {
+        id: "lit-poetry-m4-q09",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "conflict-suffering-blessing-poems",
+        question:
+          "In ***War Photographer***, Carol Ann Duffy tracks a **cyclical trajectory** (*flight -> darkroom -> Rural England -> flight back to war*) and notes his *\"hands, which did not tremble then / though seem to now\"*. What does this **delayed physical contrast** reveal?",
+        options: [
+          "That advancing old age and cold winter weather in Rural England have left the photographer physically unable to operate modern cameras safely.",
+          "That the photographer felt genuine terror only inside his darkroom because he worried his newspaper editor might reject poorly developed prints.",
+          "That professional detachment holds up under battlefield adrenaline, yet delayed trauma erupts once he is alone in safety — before the cyclical return traps him back in the air.",
+          "That visiting peaceful Rural England permanently heals his wartime memories, allowing him to board the final aeroplane with cheerful optimism.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Compare 'then' (in the war zone, doing his job) with 'now' (safe in his English darkroom).",
+          "Look at the ending: does he escape the cycle of conflict, or fly straight back above it?",
+        ],
+        explanation:
+          "Contrasting steady hands *\"then\"* against trembling hands *\"now\"* reveals delayed psychological trauma (**PTSD**) surfacing only in solitude, while the **cyclical structure** (returning to the aeroplane) shows no permanent refuge exists in apathetic *\"Rural England\"*. Students often misread the trembling hands as cowardice or simple fatigue rather than suppressed trauma.",
+      },
+      {
+        id: "lit-poetry-m4-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "conflict-suffering-blessing-poems",
+        question:
+          "In Stanza 2 of Imtiaz Dharker's ***Blessing***, the speaker invites us to *\"Imagine the drip of it\"* and calls a single splash of water *\"the voice of a kindly god\"*. How does this **metaphor** prepare the poem's climax?",
+        options: [
+          "Elevating even one scarce drip into a benevolent divine voice establishes sacred reverence early, making the burst pipe in Stanza 3 feel like miraculous communal grace.",
+          "Personifying water as a harsh, vengeful deity foreshadows the destructive flood that will punish the community's greed when the municipal pipe erupts.",
+          "Introducing playful secular sarcasm mocks villagers for mistaking leaking city plumbing for genuine religious intervention during a dry summer.",
+          "Shifting into rigid Shakespearean sonnet metre slows the stanza down, suggesting the community prefers quiet isolated prayer over practical civic water repairs.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Look at the adjective 'kindly' — contrast this gentle deity with Blake's terrifying Creator in *The Tyger*.",
+          "Notice how Stanza 2 uses a gentle 'drip' to bridge the drought of Stanza 1 and the torrent of Stanza 3.",
+        ],
+        explanation:
+          "By sanctifying even a tiny *\"drip\"* as *\"the voice of a kindly god\"*, Dharker introduces her **religious semantic field** early so the sudden torrent in Stanza 3 radiates spiritual epiphany (*\"the blessing sings\"*). A tempting trap is assuming Dharker criticises religious faith here rather than celebrating how vital water feels sacred amid scarcity.",
+      },
+      {
+        id: "lit-poetry-m4-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "conflict-suffering-blessing-poems",
+        question:
+          "Across six quatrains of ***The Tyger***, William Blake fires **fourteen unanswered rhetorical questions** and pairs opposite ideas in the **oxymoron** *\"fearful symmetry\"*. Why does Blake withhold every single answer?",
+        options: [
+          "To expose the speaker's humorous ignorance of basic eighteenth-century zoology, gently mocking naive travellers who have never visited a zoo.",
+          "To imitate a formal schoolroom catechism where the reader is expected to recite simple textbook facts about industrial blacksmithing.",
+          "To prove definitively that an evil demon, rather than the benevolent Christian Creator, forged wild predators outside divine control.",
+          "To preserve sublime theological mystery: human reason cannot fully reconcile beauty ('symmetry') with lethal terror ('fearful') in a single omnipotent Creator.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Look closely at the oxymoron 'fearful symmetry' — beauty and harmony fused with dread.",
+          "If Blake answered his questions neatly at the end, what would happen to the poem's sense of sublime awe?",
+        ],
+        explanation:
+          "Leaving all **fourteen rhetorical questions** unanswered enacts the limits of mortal comprehension before the **sublime**: *\"fearful symmetry\"* unites aesthetic perfection with terrifying ferocity in a paradox no neat doctrine can resolve. A frequent error is claiming Blake settles the theology by proving an evil force made the Tyger.",
+      },
+      {
+        id: "lit-poetry-m4-q12",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "conflict-suffering-blessing-poems",
+        question:
+          "William Blake opens ***The Tyger*** with bold **alliteration** and **light/dark contrast**:\n\n> *\"Tyger Tyger, burning bright, / In the forests of the night\"*\n\nHow does this opening image frame the predator?",
+        options: [
+          "As a literal woodland wildfire sweeping across dry timber, warning eighteenth-century readers about seasonal environmental destruction.",
+          "As a mythic, elemental blaze of supernatural energy piercing moral darkness ('forests of the night') rather than merely an ordinary zoological animal.",
+          "As a gentle domestic lantern guiding lost travellers safely home through peaceful rural meadows at twilight.",
+          "As a fragile endangered creature hiding timidly among dense shadows to escape industrial hunters wielding hammers and chains.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Notice the plosive alliteration ('burning bright') blazing directly against 'forests of the night'.",
+          "Does the Tyger sound like a literal zoo tiger or an elemental symbol of fierce creation?",
+        ],
+        explanation:
+          "Plosive **alliteration** (*\"burning bright\"*) and stark **antithesis** against *\"the forests of the night\"* elevate the Tyger into an elemental force of luminous power and mystery, preparing the fiery forge imagery of Stanza 4. Reading *\"burning bright\"* only as literal orange fur stripes misses its mythic sublime intensity.",
+      },
+      {
+        id: "lit-poetry-m4-q13",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "love-memory-loss-poems",
+        question:
+          "In Quatrain 1 of ***Sonnet 116***, Shakespeare asserts that *\"love is not love / Which alters when it alteration finds\"*. Why does he open the sonnet by defining love through **negation**?",
+        options: [
+          "To reveal a cynical disillusionment with romance, arguing in lines 1–4 that no human couple has ever achieved lasting emotional loyalty.",
+          "To clear away fickle, conditional imitations of affection first, establishing a rigorous logical standard before revealing love's positive guiding 'star' in Quatrain 2.",
+          "To mimic the mourning tone of a Petrarchan elegy, grieving a specific past lover who abandoned the speaker during a winter storm.",
+          "To introduce light satirical comedy, poking fun at overly serious Renaissance philosophers who tried to define marriage in legal contracts.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Notice the progression: Quatrain 1 tells us what love is *not* ('not love / Which alters'), then Quatrain 2 answers 'O no! it is...'",
+          "How does stripping away counterfeits make the positive metaphors in lines 5–8 feel stronger?",
+        ],
+        explanation:
+          "Defining authentic love via **negation** (reinforced by **polyptoton** *\"alters / alteration\"*) clears away fickle counterfeits so Quatrain 2's affirmative navigational metaphors (*\"ever-fixed mark\"*, guiding *\"star\"*) land with authoritative clarity. Students sometimes misread the opening negatives as cynicism instead of logical ground-clearing.",
+      },
+      {
+        id: "lit-poetry-m4-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "love-memory-loss-poems",
+        question:
+          "John Keats structures ***La Belle Dame sans Merci*** as a **frame dialogue** (an unnamed questioner in Stanzas 1–3 handing over to the knight in Stanzas 4–12) that builds toward a nightmare of *\"starved lips in the gloam\"*. How do this **frame** and **dream image** intensify the ballad?",
+        options: [
+          "The friendly questioner steps in during Stanza 10 to wake the knight gently, breaking the nightmare and restoring healthy colour to his cheeks.",
+          "The dream imagery celebrates lavish medieval banquets, showing how the generous faery lady nourished hungry kings and warriors inside her enchanted grotto.",
+          "Shifting immediately from an unnamed narrator to a dramatic monologue in rhyming heroic couplets proves the knight secretly murdered the lady out of jealousy.",
+          "Opening through an outsider's alarmed gaze establishes the knight's ghostly ruin objectively before his own voice reveals the haunted dream of 'starved lips', exposing eternal unfulfilled craving.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Why does Keats show us how sick and pale the knight looks through a stranger's eyes *first* before letting the knight recount his romance?",
+          "Look at the chilling connotations of 'starved lips in the gloam' (twilight).",
+        ],
+        explanation:
+          "The **frame dialogue** shows the fatal aftermath first through an outsider's eyes, casting tragic foreshadowing over the knight's tale until the ghostly warning of *\"starved lips in the gloam\"* reveals how obsessive idealisation drains life and leaves perpetual hunger. A common trap is confusing Keats's frame ballad with Browning's single-speaker dramatic monologue.",
+      },
+      {
+        id: "lit-poetry-m4-q15",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "love-memory-loss-poems",
+        question:
+          "Across the three `AABB` quatrains of ***Piano*** (*\"Taking me back down the vista of years\"*), D.H. Lawrence employs a rolling **anapaestic/dactylic cadence** alongside rhyming couplets. How does this **prosody** reinforce the speaker's experience?",
+        options: [
+          "The surging, waltz-like musical swell physically mimics the pull of the singing voice sweeping the reluctant adult backward down the 'vista of years' into childhood tears.",
+          "The harsh, clipped staccato beats imitate a teacher's stern wooden ruler tapping impatiently on a Victorian school desk during dull piano practice.",
+          "The loose, unrhymed conversational rhythm mirrors the speaker's calm emotional distance as he coolly evaluates his childhood from objective adult maturity.",
+          "The sudden truncation of every fourth line to two beats starves the stanza, enacting the speaker's inability to remember his mother's melody at all.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Read 'Taking me back down the vista of years' aloud — feel the rolling three-syllable musical rhythm!",
+          "Does the speaker remain cool and detached, or get swept away by 'the flood of remembrance'?",
+        ],
+        explanation:
+          "Lawrence's lush, surging **anapaestic/dactylic cadence** and swelling `AABB` **couplets** aurally recreate the irresistible tide of music pulling the speaker *\"down the vista of years\"* against his adult will. Confusing *Piano*'s swelling musical metre with Keats's truncated ballad fourth line mixes up two opposite prosodic effects.",
+      },
+      {
+        id: "lit-poetry-m4-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "love-memory-loss-poems",
+        question:
+          "In Alice Walker's ***Poem at Thirty-Nine***, the speaker recalls that *\"telling the truth / did not always mean / a beating\"* and celebrates *\"seasoning none of my life / the same way twice\"*. What portrait of her father's legacy emerges?",
+        options: [
+          "An idealised, faultless saint remembered through sentimental exaggeration, erasing every hardship or harsh reality from the speaker's upbringing.",
+          "A bitter indictment of domestic strictness, proving the adult speaker at thirty-nine refuses to imitate any of her father's practical habits.",
+          "An unsentimental, deeply affectionate inheritance: acknowledging past discipline honestly while crediting her father's warmth and culinary flair for her own creative independence.",
+          "A melancholic regret that she rejected cooking and household skills entirely in order to pursue an isolated academic career far from home.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Look at the honest realism of 'did not always mean / a beating' alongside the joyous culinary metaphor 'seasoning none of my life / the same way twice'.",
+          "How does Walker's honesty make her gratitude feel earned rather than clichéd?",
+        ],
+        explanation:
+          "Walker pairs candid realism (*\"did not always mean / a beating\"*) with vibrant **culinary metaphor** (*\"seasoning none of my life / the same way twice\"*), showing that her father's imperfectly human care nurtured truthful courage and inventive adult **autonomy**. A common trap is flattening Walker's tone into either pure uncritical nostalgia or pure resentment.",
+      },
+      {
+        id: "lit-poetry-m4-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "love-memory-loss-poems",
+        question:
+          "In Stanzas 2–5 of ***Do not go gentle into that good night***, Dylan Thomas cycles through four archetypes (*\"wise\"*, *\"good\"*, *\"wild\"*, and *\"grave\"* men — the last seeing with *\"blinding sight\"*) before addressing his father in Stanza 6. Why does Thomas structure the poem this way?",
+        options: [
+          "To argue that only famous intellectuals and adventurous poets deserve to resist mortality, whereas ordinary fathers should submit quietly to old age.",
+          "To distract his dying father with four lighthearted folk anecdotes so the final stanza can end on cheerful comic relief.",
+          "To demonstrate that wise, good, wild and grave men all wasted their lives recklessly, warning his father not to repeat their mistakes.",
+          "To build universal cumulative momentum — proving that every type of human resists dying ('blinding sight' fusing clarity with fading vision) — before narrowing with devastating intimacy onto his own father.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Watch the camera zoom across the six stanzas: universal ('men') -> four archetypes -> intimate personal ('And you, my father').",
+          "Unpack the oxymoron 'blinding sight' and the pun on 'grave' (serious / near the grave)!",
+        ],
+        explanation:
+          "Advancing through four universal archetypes (*\"wise\"*, *\"good\"*, *\"wild\"*, *\"grave\"* — heightened by the oxymoron *\"blinding sight\"*) builds relentless rhetorical precedent so the sudden zoom onto *\"my father\"* in Stanza 6 lands with heartbreaking personal urgency. Students often overlook this structural zoom from universal to intimate when analysing the villanelle.",
+      },
+      {
+        id: "lit-poetry-m4-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "love-memory-loss-poems",
+        question:
+          "Consider the twin refrains of Dylan Thomas's ***Do not go gentle into that good night*** and *\"Rage, rage against the dying of the light\"*. How do **epizeuxis** and the **light/night metaphor** create tension?",
+        options: [
+          "Calling death 'that good night' exposes sarcastic mockery of evening sleep, while repeating 'Rage, rage' condemns elderly people who lose their temper unfairly.",
+          "Doubling the imperative verb via epizeuxis ('Rage, rage') injects fierce defiance against the gentle euphemism 'that good night', framing life as precious vanishing 'light' worth fighting for.",
+          "Softening death into 'that good night' cancels out the anger of 'Rage, rage', showing the speaker gradually persuading himself to accept calm nocturnal slumber.",
+          "Treating 'light' purely as literal afternoon sunshine demonstrates that the speaker is worried solely about his father losing physical eyesight during winter evenings.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Notice the exact rhetorical device of repeating a word back-to-back with no words between: 'Rage, rage' = epizeuxis.",
+          "Why call death 'that good night' (a comforting bedtime phrase) only to command his father *not* to go gently into it?",
+        ],
+        explanation:
+          "Thomas creates dynamic tension between the soothing euphemism *\"that good night\"* (acknowledging death's natural peace) and the hammering **epizeuxis** *\"Rage, rage\"*, demanding fierce loyalty to life's fading *\"light\"*. A common trap is ignoring the tenderness inside *\"good night\"* or treating *\"light\"* only literally rather than as life's vital energy.",
+      },
+      {
+        id: "lit-poetry-m4-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "love-memory-loss-poems",
+        question:
+          "In Christina Rossetti's ***Remember***, compare how mortality is named in the octave (*\"the silent land\"*) versus the sestet (*\"darkness and corruption\"*). Why is this **lexical shift** crucial after the line-9 **volta**?",
+        options: [
+          "It marks a collapse into gothic horror, showing the speaker abandoning all religious faith and growing terrified that her beloved will betray her memory.",
+          "It introduces polite Victorian understatement in the sestet after opening the octave with blunt, graphic descriptions of physical burial.",
+          "Confronting the stark physical reality of 'darkness and corruption' — rather than hiding behind soothing euphemism — makes her sacrificial choice to spare her beloved grief genuinely heroic.",
+          "It signals that the poem has switched from a Petrarchan sonnet into a sixteen-line dramatic monologue spoken by a different mournful narrator.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Compare the soft veil of 'silent land' (line 2) with the stark honesty of 'darkness and corruption' (line 11).",
+          "Notice the order: gentle euphemism comes *first* in the octave, blunt decay comes *after* the volta!",
+        ],
+        explanation:
+          "Stripping away the octave's comforting euphemism (*\"silent land\"*) to face *\"darkness and corruption\"* directly in the sestet proves the speaker's release (*\"forget and smile\"*) is grounded in clear-eyed sacrifice rather than naive denial. Students frequently reverse the order or miss how stark sestet diction deepens Rossetti's compassion.",
+      },
+      {
+        id: "lit-poetry-m4-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "love-memory-loss-poems",
+        question:
+          "In Vernon Scannell's ***Hide and Seek***, track the **progression of second-person imperatives** from *\"Call out. Call loud\"* to *\"Don't breathe. Don't move. Stay dumb.\"* alongside the coastal sensory imagery (*\"smell like the seaside\"*, *\"salty dark\"*). What tonal shift do these craft choices enact?",
+        options: [
+          "Exhilarated playful triumph ('Call loud', nostalgic 'seaside' simile) steadily tightens into claustrophobic, breath-held tension ('Don't breathe... Stay dumb') before curdling into eerie abandonment.",
+          "Terrified panic at the very opening gradually dissolves into joyful summer seaside freedom once the hiding child steps out into a bright sunlit garden.",
+          "Warm third-person narration keeps the reader comfortably detached from the game, ensuring we laugh lightly at the boy's exaggerated fear of ordinary garden sacks.",
+          "Regular rhyming quatrains separate the boy's seaside holiday memories cleanly from his brief evening hideout, preventing any emotional overlap between joy and dread.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Compare the open, loud opening imperatives ('Call out. Call loud') with the suffocating staccato negatives mid-poem ('Don't breathe. Don't move. Stay dumb.').",
+          "Notice how 'seaside' (playful memory) darkens subtly into 'salty dark'!",
+        ],
+        explanation:
+          "Scannell manipulates **second-person imperatives** and **olfactory imagery** inside his unbroken 27-line block to turn playful excitement (*\"Call loud\"*, *\"seaside\"*) into airless tension (*\"Don't breathe. Don't move. Stay dumb.\"*) — setting up the chilling reversal when the seekers never return. A common misconception is assuming the poem's tone stays playful until the final line rather than tightening steadily throughout.",
+      },
+    ],
+  },
+  {
+    id: "lit-poetry-m5",
+    title: "MCQ Paper 5",
+    questions: [
+      {
+        id: "lit-poetry-m5-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "Why does the **Grade-9 Divergent Thesis** formula (*\"Both poets explore X, yet whereas Poet A..., Poet B...\"*) earn higher **AO3** marks than listing three unrelated differences between two Anthology poems?",
+        options: [
+          "Because Edexcel examiners automatically award fifteen marks to any introduction containing the conjunction 'whereas', regardless of textual accuracy.",
+          "Because anchoring a shared conceptual axis first makes the formal and ideological contrast purposeful, generating sustained evaluative synthesis across the whole essay.",
+          "Because listing similarities takes up extra exam time, proving to examiners that you can write longer paragraphs even without quoting poetic methods.",
+          "Because comparing divergent attitudes removes the need to analyse stanza form, metre, or figurative language under AO2.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Think about why contrasting two apples with totally different flavours is sharper than saying 'an apple is red and a train is loud'.",
+          "Strong AO3 needs BOTH shared ground and sharp divergence.",
+        ],
+        explanation:
+          "Opening with **similarity + divergence** establishes a unified conceptual lens (*e.g., both confront mortality, yet diverge between fierce resistance and serene release*) so every method comparison stays cohesive. A frequent student trap is writing disconnected contrasts (*'Poem A is about war; Poem B is about nature'*) that lack a shared evaluative axis.",
+      },
+      {
+        id: "lit-poetry-m5-q02",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "In Cluster 1 (**Voice, Identity, Authority & Control**), how does pairing ***My Last Duchess*** (Browning) with either ***Half-past Two*** (Fanthorpe) or ***If—*** (Kipling) create a perceptive **AO3** contrast on **authority**?",
+        options: [
+          "All three poems condemn abusive adult authority figures who murder innocent victims behind palace curtains using identical rhyming heroic couplets.",
+          "All three poems celebrate tyrannical dominance as a noble virtue, advising young listeners to silence anyone who disobeys aristocratic status.",
+          "Whereas Fanthorpe and Kipling depict ruthless political dictators seizing power through dramatic monologues, Browning portrays a gentle schoolteacher guiding a child.",
+          "Whereas Browning's Duke wields lethal patriarchal possession over another person, Fanthorpe exposes petty institutional adult power transcended by child wonder, and Kipling offers benevolent paternal counsel toward self-mastery.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Separate *domination over others* (Browning / Fanthorpe's 'She') from *guidance toward self-command* (Kipling).",
+          "Check how Fanthorpe's child escapes authority ('clockless land') compared with the silenced Duchess!",
+        ],
+        explanation:
+          "Mapping nuances of **authority** across Cluster 1 separates lethal patriarchal possession (*My Last Duchess*) from arbitrary institutional school rules escaped via imagination (*Half-past Two*) and conditional paternal mentorship toward self-restraint (*If—*). A common trap is lumping Kipling's stoic father into the same tyrannical category as Browning's Duke.",
+      },
+      {
+        id: "lit-poetry-m5-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "Which comparative sentence genuinely compares **poetic methods (AO2 + AO3)** between ***Remember*** (Rossetti) and ***Do not go gentle into that good night*** (Thomas), rather than merely comparing **topics**?",
+        options: [
+          "While both poems confront impending death inside strict inherited forms, Rossetti's Petrarchan line-9 volta pivots from insistent anaphora into selfless release, whereas Thomas's villanelle refrains lock grief into relentless defiance.",
+          "Both Christina Rossetti and Dylan Thomas write sad poems about dying and family love, showing that bereavement makes people feel very emotional and think carefully about their relatives.",
+          "Remember is a poem about a woman who is going to die soon, whereas Do not go gentle into that good night is about a man talking to his father who is near the end of his life.",
+          "Rossetti lived in Victorian England and felt religious devotion, whereas Thomas grew up in Wales and worried deeply about his father's failing eyesight during old age.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Look for explicit named poetic forms and structural mechanics side by side (sonnet volta vs villanelle refrains).",
+          "Reject plot paraphrase, vague emotion claims, and zero-mark AO4 poet biography!",
+        ],
+        explanation:
+          "Level 5 **AO2 + AO3** compares **how** specific structural machinery (**Petrarchan line-9 volta** + **anaphora** versus **villanelle twin refrains**) enacts opposite attitudes to mortality. A classic Band-3 mistake is comparing only storyline/topic (*'both are about dying'*) or inserting AO4 biography without analysing poetic form.",
+      },
+      {
+        id: "lit-poetry-m5-q04",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "Compare how **water imagery** operates across ***Blessing*** (Dharker) and ***Piano*** (Lawrence): Dharker's *\"liquid sun\"* / burst pipe versus Lawrence's *\"flood of remembrance\"*. Which comparative insight is sharpest?",
+        options: [
+          "Both poets deploy aquatic metaphors exclusively to warn against destructive natural disasters that wipe out impoverished urban and rural communities.",
+          "Both poets present water as cold, lifeless indifference, showing their speakers turning away from emotional feeling toward stoic masculine restraint.",
+          "Whereas Dharker's expanding free verse sanctifies torrential water as life-giving communal grace over drought, Lawrence's surging couplets cast memory's 'flood' as an overwhelming tide that drowns adult composure.",
+          "Whereas Lawrence celebrates joyful childhood swimming memories at the seaside, Dharker criticises slum children for wasting scarce municipal water supplies.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Notice the shared image (surging water/flood) moving in opposite emotional directions: communal salvation vs overwhelmed masculine stoicism.",
+          "Don't confuse *Piano*'s 'flood of remembrance' with *Hide and Seek*'s 'smell like the seaside'!",
+        ],
+        explanation:
+          "Spotting a **shared elemental motif** (water) deployed to contrasting effects — ecstatic communal **grace** in *Blessing*'s expanding stanzas versus involuntary emotional **submersion** (*\"flood of remembrance\"*) in *Piano*'s `AABB` couplets — demonstrates agile Grade-9 AO3 synthesis. Confusing *Piano* with *Hide and Seek*'s seaside imagery is a classic anthology mix-up.",
+      },
+      {
+        id: "lit-poetry-m5-q05",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "Suppose Edexcel prints ***Poem at Thirty-Nine*** (Walker) on a question about **relationships between parents and children**. How does pairing it with ***If—*** (Kipling) or ***Do not go gentle into that good night*** (Thomas) sharpen your thesis?",
+        options: [
+          "Pairing with If— proves both poems use jagged free verse to reject parental influence completely, since both speakers insist on escaping family traditions.",
+          "Pairing with Do not go gentle shows both poems celebrate peaceful acceptance of a father's passing using identical nineteen-line villanelle refrains.",
+          "Pairing with either poem works best if you write four paragraphs on Alice Walker first, followed by two short sentences mentioning Kipling or Thomas at the end.",
+          "Walker's open free verse looks backward in serene gratitude to integrate a late father's warmth, contrasting Kipling's forward-looking conditional octaves of stoic counsel or Thomas's urgent villanelle pleading against impending loss.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Compare *temporal direction* and *form*: retrospective healing free verse (Walker) vs forward-looking conditional octaves (Kipling) vs present-tense urgent villanelle (Thomas).",
+          "Always verify the exact poetic form of every companion poem!",
+        ],
+        explanation:
+          "Comparing **temporal perspective** and **form** yields rich AO2 + AO3 depth: Walker's enjambed **free verse** looks back in peaceful integration (*\"How I miss my father!\"*), contrasting Kipling's prescriptive **conditional octaves** (*If—*) or Thomas's desperate **villanelle** confronting imminent loss. Misstating poetic forms (calling *If—* free verse or *Poem at Thirty-Nine* a villanelle) immediately undermines AO2 accuracy.",
+      },
+      {
+        id: "lit-poetry-m5-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "Compare how **time** functions as an adversary or boundary in ***Sonnet 116*** (Shakespeare) versus ***Half-past Two*** (Fanthorpe). Which analytical bridge is strongest?",
+        options: [
+          "Both poets worship mechanical clocks as symbols of divine harmony, using strict rhyming tercets to urge readers to obey fixed daily schedules.",
+          "Whereas Shakespeare personifies Time as a cosmic Grim Reaper wielding a 'bending sickle' that spiritual love defies in balanced quatrains, Fanthorpe mocks institutional 'schooltime' through playful compound neologisms and child escape into a 'clockless land'.",
+          "Whereas Fanthorpe presents clock-time as a tragic force of physical ageing that steals rosy cheeks, Shakespeare depicts a bewildered schoolchild unable to read an Elizabethan sundial.",
+          "Both speakers surrender helplessly to passing hours, concluding that neither romantic love nor childhood imagination can resist the rigid tyranny of clocks.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Compare *cosmic mortality* ('Time's fool', 'bending sickle') with *institutional childhood regulation* ('schooltime', 'Gettinguptime', 'clockless land').",
+          "Watch out for swapped poems or claims that either speaker surrenders to time!",
+        ],
+        explanation:
+          "Both poems dramatise triumphing over **time**, yet at starkly different scales and registers: Shakespeare's formal **Shakespearean sonnet** defies cosmic mortality (*\"Time's fool\"*), whereas Fanthorpe's **free-verse tercets** dissolve rigid institutional *\"schooltime\"* via child neologisms and timeless wonder. Swapping each poet's imagery or claiming they surrender to time misreads both endings.",
+      },
+      {
+        id: "lit-poetry-m5-q07",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "Before drafting your **30-mark Anthology Comparison**, why does the guide recommend spending five minutes sketching a **3-row comparison grid** (**Form/Voice | Imagery/Sound | Volta/Ending**)?",
+        options: [
+          "It guarantees balanced coverage of all three AO2 strands (language, form and structure) while locking every body paragraph into woven Poem A versus Poem B comparison from the start.",
+          "It lets you list all sixteen Anthology poem titles in chronological order so examiners can verify you memorised the full Edexcel syllabus.",
+          "It replaces the need for an introduction or thesis statement, allowing you to submit bullet-pointed tables instead of analytical prose.",
+          "It ensures you reserve one full row for AO4 historical context so biography receives equal weight alongside poetic methods.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check the three required strands of AO2: Language, Form, Structure.",
+          "How do the three rows map directly onto three woven comparative paragraphs?",
+        ],
+        explanation:
+          "Planning across **Form/Voice**, **Imagery/Sound**, and **Volta/Ending** translates straight into three **woven hinge paragraphs** that hit every AO2 strand and sustain AO3 throughout. A common exam mistake is diving straight into writing without a comparative plan, which almost always collapses into a Band-3 block essay (Poem A then Poem B).",
+      },
+      {
+        id: "lit-poetry-m5-q08",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "Both ***My Last Duchess*** (Browning) and ***Prayer Before Birth*** (MacNeice) employ a **dramatic monologue**, yet create completely opposite ethical effects. Which **AO2 + AO3** explanation nails that contrast?",
+        options: [
+          "Both monologues feature elderly aristocratic rulers boasting politely to foreign diplomats, differing only because Browning writes in free verse while MacNeice writes heroic couplets.",
+          "Both monologues invite total reader sympathy for an innocent narrator who suffers silently beneath unjust courtroom persecution without speaking out.",
+          "Browning's enjambed couplets let a powerful Renaissance tyrant unwittingly convict himself to a silent envoy through dramatic irony, whereas MacNeice's cascading free-verse litany voices a powerless unborn child pleading directly for humanity against corruption.",
+          "Whereas Browning's speaker begs humbly to escape violent conditioning, MacNeice's unborn speaker commands the listener arrogantly to admire bronze sculptures.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Compare *who* speaks in each dramatic monologue: omnipotent autocrat vs utterly vulnerable unborn child!",
+          "Check who uses enjambed couplets (Browning) versus cascading free-verse anaphora (MacNeice).",
+        ],
+        explanation:
+          "Showing how the **same poetic form** (**dramatic monologue**) serves diametrically opposed voices — self-incriminating **tyranny** in Browning's enjambed couplets versus vulnerable **moral plea** in MacNeice's cascading free verse — is hallmark Level 5 comparative craft. Reversing the forms or treating both speakers as sympathetic misses Browning's devastating dramatic irony.",
+      },
+      {
+        id: "lit-poetry-m5-q09",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "Compare the **cyclical framing** of ***La Belle Dame sans Merci*** (Keats) and ***The Tyger*** (Blake). How does a subtle structural difference separate their endings?",
+        options: [
+          "Keats alters his opening refrain into a joyful victory chant celebrating romantic marriage, whereas Blake leaves his closing quatrain completely identical word-for-word to Stanza 1.",
+          "Keats repeats 'Alone and palely loitering' unchanged to trap the knight in static emotional paralysis, whereas Blake shifts one modal verb ('Could' to 'Dare') to mark deepened awe at the Creator's audacity.",
+          "Neither poem uses cyclical framing at all, since both abandon their opening stanza geometry midway through to finish in unrhymed conversational free verse.",
+          "Both poets shift from desperate terror in Stanza 1 into calm scientific certainty by their final stanza, resolving every unanswered question neatly.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Check *La Belle Dame* Stanza 1 vs Stanza 12: has anything shifted for the knight?",
+          "Now check *The Tyger* Stanza 1 vs Stanza 6: which single word changes?",
+        ],
+        explanation:
+          "Contrasting **static cyclical framing** (*La Belle Dame*: unchanging *\"Alone and palely loitering\"* enacting inescapable paralysis) against **transformed cyclical framing** (*The Tyger*: *\"Could\"* -> *\"Dare\"* enacting deepened sublime dread after confronting the *\"Lamb\"*) earns top-band AO2 + AO3 structure marks. Many students overlook Blake's single-word shift and wrongly claim Stanzas 1 and 6 are identical.",
+      },
+      {
+        id: "lit-poetry-m5-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "Compare how **free verse** functions as an expressive vehicle in ***Half-caste*** (Agard) versus ***Poem at Thirty-Nine*** (Walker).",
+        options: [
+          "Both poets choose unrhymed free verse purely to signal chaotic mental breakdown, proving neither speaker can establish a coherent cultural or personal identity.",
+          "Both poems reject free verse in favour of strict `ABBCDD` sestets, using symmetrical darkroom walls to contain painful personal memories.",
+          "Whereas Walker strips away punctuation to deliver an angry public performance attacking British art critics, Agard uses gentle culinary enjambment to mourn a late father.",
+          "Agard strips standard punctuation and harnesses phonetic Creole rhythm for confrontational oral protest against racial labelling, whereas Walker uses slender enjambed stanzas for intimate, unhurried reflection on paternal inheritance.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Notice that 'free verse' does NOT have one fixed meaning — ask how its rhythm sounds aloud in each poem!",
+          "Contrast public spoken satire (Agard) with quiet reflective ease (Walker).",
+        ],
+        explanation:
+          "Top-band AO2 + AO3 recognises that **free verse** is shaped by tone and pacing: Agard's unpunctuated **phonetic Creole** energises defiant spoken **satire**, whereas Walker's slender **enjambed** stanzas enact unhurried emotional **healing** and autonomy. Claiming free verse always means 'chaos' or 'lack of control' is a classic Band-3 overgeneralisation.",
+      },
+      {
+        id: "lit-poetry-m5-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "Compare the surgical **caesurae** in Carol Ann Duffy's *\"Belfast. Beirut. Phnom Penh.\"* (***War Photographer***) and Robert Browning's *\"This grew; I gave commands;\"* (***My Last Duchess***). Which comparative evaluation reaches Level 5?",
+        options: [
+          "Both poets deploy abrupt medial punctuation to arrest rhythmic momentum, yet Duffy's full-stop litany mimics shutter clicks mourning distant slaughter, whereas Browning's clipped semicolons expose a tyrant casually compressing murder into an administrative order.",
+          "Both poets insert frequent mid-line pauses strictly to make the lines easier to read aloud smoothly and help keep the audience entertained during dramatic recitals.",
+          "Whereas Duffy's semicolons reveal a proud photographer boasting about ordering civilian executions, Browning's full stops honour historical battlefields with biblical reverence.",
+          "Neither line contains genuine caesura because poetic pauses only occur when a sentence runs across a line ending without punctuation.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Remember: mid-line punctuation pause = **caesura** (not enjambment!).",
+          "Compare the moral position of the speaker behind each abrupt pause: grieving witness vs callous autocrat.",
+        ],
+        explanation:
+          "Evaluating the **same prosodic tool** (**medial caesura**) across contrasting moral stances — solemn elegiac shutter-clicks in *War Photographer* versus chilling autocratic parataxis in *My Last Duchess* — synthesises AO2 and AO3 seamlessly. Confusing caesura with enjambment or writing vague filler (*'easier to read smoothly'*) caps analysis at Band 2–3.",
+      },
+      {
+        id: "lit-poetry-m5-q12",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "In Cluster 1, both ***Search For My Tongue*** (Bhatt) and ***Half-past Two*** (Fanthorpe) defend **inner selfhood** against rigid outside pressures. Which comparative distinction is most accurate?",
+        options: [
+          "Both poems rely on untranslated Gujarati script and strict Shakespearean quatrains to criticise harsh English schoolteachers for forgetting detention times and punishing bilingual pupils unfairly.",
+          "Whereas Fanthorpe portrays childhood wonder dying permanently inside an empty classroom under ticking clocks, Bhatt concludes that her forgotten mother tongue has rotted completely away abroad.",
+          "Bhatt guards bilingual heritage through Gujarati code-switching and organic botanical rebirth, whereas Fanthorpe protects child wonder via compound neologisms and synaesthesia in airy tercets.",
+          "Whereas Bhatt celebrates strict institutional rules for teaching clear standard English, Fanthorpe uses aggressive Caribbean Creole imperatives to mock rigid adult clocks and classroom schedules.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Match each poem's exact signature craft: Bhatt = Gujarati code-switching + botanical metaphor; Fanthorpe = 11 tercets + compound neologisms + synaesthesia.",
+          "Check both endings: do both speakers preserve or reclaim their inner world?",
+        ],
+        explanation:
+          "Both poets celebrate resilient **inner identity** overcoming external conformity, yet deploy distinct formal and sensory strategies: Bhatt's **code-switching** and **botanical rebirth** reclaim bilingual roots, whereas Fanthorpe's **11 tercets**, **compound neologisms** and **synaesthesia** preserve childhood wonder in a *\"clockless land\"*. Misattributing devices between Cluster 1 poems is an avoidable AO2 slip.",
+      },
+      {
+        id: "lit-poetry-m5-q13",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "Why does **technique-spotting** (e.g., writing *\"Duffy uses sibilance and asyndetic parataxis, while Blake uses catalectic trochaic tetrameter\"* and immediately moving on) cap an Anthology essay at Band 2–3?",
+        options: [
+          "Because Edexcel rewards explaining *how* and *why* a method shapes emotion, tension, or meaning — naming advanced terminology without analysing effect demonstrates mere feature-labelling.",
+          "Because examiners penalise candidates who know technical poetic terms like 'sibilance' or 'trochaic tetrameter' and prefer purely informal everyday descriptions.",
+          "Because AO2 assesses only metaphors and similes, awarding zero credit for sound patterns, rhythm, or syntactic features.",
+          "Because advanced literary terms are permitted solely in Part 1 Unseen Modern Poetry and prohibited in Part 2 Anthology Comparison.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Think of terminology as the *opening key*, not the destination: what MUST always follow a named technique?",
+          "Check the guide's Exam Mistakes list: what happens to bare technique-spotting?",
+        ],
+        explanation:
+          "Technical terms like **sibilance** or **catalectic trochaic tetrameter** earn top-band AO2 credit *only* when paired with precise analysis of local emotional or thematic effect (e.g., anvil hammer-blows evoking sublime creation). Leaving terminology unexplained caps a response at Band 2–3 regardless of how impressive the jargon sounds.",
+      },
+      {
+        id: "lit-poetry-m5-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "Compare how **light and darkness** symbolise existential forces in ***The Tyger*** (Blake) versus ***Do not go gentle into that good night*** (Thomas).",
+        options: [
+          "Both poets depict daylight as a cruel, blinding force of human arrogance and celebrate total midnight darkness as the ultimate source of creative wisdom and spiritual renewal.",
+          "Blake's blazing 'burning bright' pierces dark forests to question an inscrutable Creator's dread power, whereas Thomas's fading 'light' represents fragile mortal life defended against death.",
+          "Whereas Thomas uses fiery blacksmith furnace imagery to forge ferocious nocturnal predators out of molten ore, Blake begs an ageing father not to surrender quietly to evening sleep.",
+          "Both poems rely on literal weather descriptions of overcast winter skies strictly to establish realistic Victorian urban settings without any deeper metaphorical meaning or tension.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "In Blake, what burns bright against 'the forests of the night'? In Thomas, what does 'the dying of the light' represent?",
+          "Contrast *supernatural awe* (Blake) with *mortal urgency and filial love* (Thomas).",
+        ],
+        explanation:
+          "Comparing **light/dark antithesis** across both poems highlights crisp AO3 divergence: Blake's blazing *\"burning bright\"* pierces moral darkness with terrifying **sublime** mystery, whereas Thomas's vanishing *\"light\"* personifies fragile human life worth defending fiercely against *\"that good night\"*. Swapping the poets' central metaphors or reading light purely literally misses the symbolic core.",
+      },
+      {
+        id: "lit-poetry-m5-q15",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "Compare how **second-person address (`you` / `yu`)** and **imperatives** position the reader in ***Hide and Seek*** (Scannell) versus ***Half-caste*** (Agard).",
+        options: [
+          "Both speakers issue gentle, reassuring second-person imperatives to comfort a frightened child safely home before evening falls across an empty suburban garden.",
+          "Neither poem employs direct imperatives or second-person pronouns at all, preferring detached third-person narration throughout to preserve calm objective distance.",
+          "Whereas Agard's speaker whispers timidly inside a darkened toolshed waiting to be discovered by peers, Scannell performs loud satirical Creole commands before an adult crowd.",
+          "Scannell's whispered imperatives ('Don't breathe. Don't move.') trap the reader inside claustrophobic suspense and abandonment, whereas Agard's Creole commands challenge prejudice aloud.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "How does being addressed as 'you' feel in Scannell's airless toolshed versus being challenged as 'yu' by Agard's performer?",
+          "Contrast *claustrophobic entrapment* with *assertive empowerment*!",
+        ],
+        explanation:
+          "Both poets harness **second-person imperatives** to implicate the listener immediately, yet to contrasting effects: Scannell traps *\"you\"* inside a dense 27-line block of suspense and abandonment, whereas Agard challenges *\"yu\"* aloud in unpunctuated **Caribbean Creole** to dismantle racist logic. Ignoring how `you` shifts reader complicity misses a high-yield AO2 + AO3 voice comparison.",
+      },
+      {
+        id: "lit-poetry-m5-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "Both ***War Photographer*** (Duffy) and ***Do not go gentle into that good night*** (Thomas) impose **strict, unyielding formal architectures** on overwhelming grief. Which comparative analysis is sharpest?",
+        options: [
+          "Both poems prove that rigid stanza schemes automatically express cold emotional numbness, demonstrating that neither speaker experiences genuine personal anguish or empathy.",
+          "Whereas Duffy fractures her poem into cascading step-indented free verse ending in two lines, Thomas arranges his stanzas to swell visually as torrential water erupts.",
+          "Duffy's four rigid ABBCDD sestets act as darkroom containment barely holding back war trauma, whereas Thomas's strict villanelle channels grief into twin refrains defying death.",
+          "Both poets abandon their strict opening rhyme schemes entirely in the final stanza to enact complete psychological surrender to bereavement and public apathy.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Verify exact forms: Duffy = 4 rigid `ABBCDD` sestets; Thomas = 19-line villanelle (5 `ABA` tercets + `ABAA` quatrain).",
+          "Does either poem break its strict structure at the end, or hold tight to the very last line?",
+        ],
+        explanation:
+          "Comparing how **formal constraint** enacts psychological pressure elevates AO2 + AO3: Duffy's rigid `ABBCDD` **sestets** mirror darkroom discipline containing **PTSD**, while Thomas's strict **villanelle** refrains channel relentless filial urgency against death. Claiming strict form means 'unfeeling detachment' — or misstating either poet's structure — is a frequent exam pitfall.",
+      },
+      {
+        id: "lit-poetry-m5-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "A student's Part 2 draft on ***My Last Duchess*** and ***La Belle Dame sans Merci*** spends one paragraph explaining Robert Browning's elopement to Italy, a second paragraph detailing John Keats's tuberculosis, and only compares the two poems in its final sentence. Which **two Edexcel rubric errors** fatally cap this response?",
+        options: [
+          "Wasting time on zero-mark AO4 poet biography and using a disconnected single-poem block layout instead of woven AO2 + AO3 comparison paragraphs.",
+          "Choosing two Anthology poems that share zero thematic link and forgetting to compare them against the Part 1 Unseen Modern Poem.",
+          "Failing to identify any historical dates for Victorian Ferrara and neglecting to write at least six separate paragraphs on Browning before introducing Keats.",
+          "Relying too heavily on close AO2 analysis of ballad metre and enjambment instead of summarising both poems' plots chronologically from line one.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check the two biggest traps in the guide's Known Misconceptions: AO4 biography + Block essays!",
+          "Note that *My Last Duchess* and *La Belle Dame* actually ARE a Grade-9 pairing — the problem is *how* the student wrote the essay!",
+        ],
+        explanation:
+          "Although *My Last Duchess* and *La Belle Dame sans Merci* form a superb thematic pair (**romantic entrapment & power**), spending words on **AO4 poet biography** — carrying zero marks on Paper 1 Section A — and separating poems into **block paragraphs** starves both **AO2** craft analysis and sustained **AO3** comparison. Never confuse this zero-AO4 rule with *Macbeth* or *Of Mice and Men*.",
+      },
+      {
+        id: "lit-poetry-m5-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "In a Grade-9 paragraph comparing ***Sonnet 116*** (Shakespeare) and ***My Last Duchess*** (Browning) on **permanence in love**, why does juxtaposing their **rhyming structures** unlock Level 5?",
+        options: [
+          "Because both poems reject regular rhyme completely, demonstrating that authentic spiritual devotion and jealous patriarchal tyranny share identical fragmented prose syntax.",
+          "Because Shakespeare's erratic enjambment reveals hidden jealousy toward his spouse, whereas Browning's poised `ABAB` quatrains celebrate harmonious, equal Renaissance marriage.",
+          "Because tallying matching end-rhymes alone proves advanced technical mastery without needing to connect form back to the Duke's curtain or Shakespeare's guiding star.",
+          "Because Shakespeare's poised `ABAB` quatrains mirror uncoercive constancy ('ever-fixed mark'), whereas Browning's enjambed `AABB` couplets expose a tyrant freezing his wife into art.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Recall the guide's worked example upgrading the weak *Sonnet 116* vs *My Last Duchess* comparison!",
+          "Contrast harmonious `ABAB` sonnet poise with tyrannical `AABB` couplets bursting at the seams via enjambment.",
+        ],
+        explanation:
+          "Linking **rhyme and lineation** directly to diametrically opposed ethics of **permanence** — Shakespeare's guiding celestial constant in poised `ABAB` quatrains versus Browning's Duke spilling across `AABB` couplets via **enjambment** to freeze a woman behind a curtain — epitomises Grade-9 AO2 + AO3. Merely spotting rhyme schemes without tying them to worldview stays stuck at Band 2–3.",
+      },
+      {
+        id: "lit-poetry-m5-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "Notice that ***If—*** (*\"If you can...\"*), ***Prayer Before Birth*** (*\"I am not yet born...\"*), and ***Remember*** (*\"Remember me...\"*) all rely prominently on **anaphora**. What sophisticated **AO2 + AO3** conclusion follows from comparing them?",
+        options: [
+          "Because all three poems employ recurring opening phrases, they inevitably generate the exact same desperate, panicked tone and identical irregular free-verse layout.",
+          "The same device enacts opposite effects by form and voice: stoic conditional patience in Kipling's octaves, escalating dread in MacNeice's litany, and anxious clinging inverted in Rossetti.",
+          "Anaphora functions exclusively as an oppressive rhetorical tool across the Anthology, proving that verbal repetition always signals total loss of personal autonomy.",
+          "Comparing anaphora across contrasting stanza forms violates Edexcel's AO3 rubric, because candidates may only compare poems that share identical rhyme schemes.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Never treat a poetic device as having one fixed textbook effect — always judge it in context!",
+          "Contrast Kipling's calm patience, MacNeice's urgent plea, and Rossetti's emotional shift after line 9.",
+        ],
+        explanation:
+          "Demonstrating that **anaphora** is context-dependent — generating stoic poise in *If—*, urgent liturgical dread in *Prayer Before Birth*, and anxious octave attachment later surrendered in *Remember* — proves nuanced Level 5 evaluation. A common misconception is claiming repetition always produces one generic effect like 'emphasis' or 'panic'.",
+      },
+      {
+        id: "lit-poetry-m5-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "anthology-comparative-thesis",
+        question:
+          "Suppose Edexcel prints ***Half-caste*** (Agard) and asks you to compare how two Anthology poems express **defiance or strong protest**. Which companion choice and comparative angle gives the richest **AO2 + AO3** scope?",
+        options: [
+          "Pair with Piano (Lawrence): argue that both speakers joyfully reminisce about tranquil childhood evenings beneath a mother's piano using soft rolling anapaests.",
+          "Pair with Remember (Rossetti): argue that both poems employ gentle Victorian euphemisms and Petrarchan line-9 voltas to surrender peacefully without protest.",
+          "Pair with Prayer Before Birth or Do not go gentle: contrast Agard's comic unpunctuated Creole satire against MacNeice's cascading pre-natal plea or Thomas's obsessive villanelle.",
+          "Pair with La Belle Dame sans Merci (Keats): contend that both speakers remain passively spellbound by supernatural forces without ever challenging injustice aloud.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Match the exam prompt's conceptual core ('defiance or strong protest') while keeping a sharp contrast in tone and poetic form!",
+          "Contrast Agard's comic public satire against MacNeice's tragic pre-natal protest or Thomas's fierce defiance of death.",
+        ],
+        explanation:
+          "Selecting ***Prayer Before Birth*** or ***Do not go gentle into that good night*** alongside ***Half-caste*** yields a high-yield **AO2 + AO3** bridge: shared **defiant voice** contrasted across **comic unpunctuated Creole satire** versus **cascading liturgical dread** or **tight villanelle urgency**. Choosing an off-theme companion like *Piano* or *Remember* forces strained links and caps AO3.",
+      },
+    ],
+  },
+  {
+    id: "lit-poetry-m6",
+    title: "MCQ Paper 6",
+    questions: [
+      {
+        id: "lit-poetry-m6-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "Under the **35-minute 4-Pass Unseen Poetry Protocol** for Edexcel Paper 1 Part 1 (20 marks, pure **AO2**), how should you budget your reading and writing time?",
+        options: [
+          "Spend 1 minute skimming only the first stanza, then 34 minutes listing individual metaphors chronologically without checking the ending.",
+          "Spend 20 minutes rewriting the entire poem into plain prose line-by-line, leaving 15 minutes for one concluding paragraph on historical context.",
+          "Spend 18 minutes counting syllables and rhyme patterns across every stanza, then 17 minutes comparing the unseen poem with an Anthology sonnet.",
+          "Spend roughly 7 minutes annotating across four rapid passes (situation, silhouette/volta, semantic fields, prosody/ending), then 28 minutes writing an intro and three AO2 paragraphs.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Investing a disciplined 7 minutes up front stops you misreading the poem's volta!",
+          "Remember: Part 1 Unseen is pure AO2 — never compare it to an Anthology poem or invent AO4 context.",
+        ],
+        explanation:
+          "Allocating **7 minutes** to the **4-Pass Decoding Protocol** gives you a clear grasp of the title, stanza silhouette, volta, semantic fields and ending so your **28 minutes** of writing hit Form/Structure, Imagery/Lexis and Sound/Ending cleanly. Students who skip planning often misread an ironic ending or forget form and structure entirely.",
+      },
+      {
+        id: "lit-poetry-m6-q02",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "What does the **S-M-I-L-E** revision checklist remind you to include before concluding an **Unseen Modern Poetry** response?",
+        options: [
+          "Summary of plot, Memorised poet dates, Interesting personal opinion, Lengthy quotations, and Extra biographical links.",
+          "Structure & stanza form, Meaning & speaker's attitude, Imagery, Language & sound, and Ending resonance.",
+          "Sonnet rules, Medieval ballads, Iambic scanning, Latin etymology, and Examiner bullet-point copying.",
+          "Similes only, Metaphors only, Irony only, Listing only, and Enjambment only — ignoring tone and overall structure.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Check every strand of AO2: Structure/form, Meaning, Imagery, Language/sound, and Ending.",
+          "Remember zero AO4 biography or long block quotes!",
+        ],
+        explanation:
+          "**S-M-I-L-E** (**S**tructure & form, **M**eaning/attitude, **I**magery, **L**anguage & sound, **E**nding resonance) ensures you tick off all three AO2 strands rather than writing solely about isolated word choices. A frequent trap is treating Unseen analysis as a hunt for similes and metaphors while ignoring stanza architecture and final-line shifts.",
+      },
+      {
+        id: "lit-poetry-m6-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "Read these unseen modern lines titled ***Train Platform at Dawn***:\n\n> *You check the timetable three times too fast,*\n> *fold both receipts into a paper square.*\n> *The guard's brass whistle splits the silver air;*\n> *neither of us dares name what will not last.*\n\nDuring **Pass 1**, why is reading the **title** alongside line 1 essential here?",
+        options: [
+          "Because the title proves the two speakers are railway ticket inspectors checking routine schedules rather than parting companions.",
+          "Because the title establishes a formal Victorian sonnet about industrial train engineering, ruling out any personal emotional subtext.",
+          "Because line 1 never mentions a station or departure directly — the title supplies the crucial setting of an early-morning goodbye that unlocks the nervous fidgeting ('three times too fast').",
+          "Because titles in Edexcel Unseen Poetry always summarise the poet's real-life childhood hometown for AO4 contextual marks.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Imagine reading lines 1–2 with the title covered up: would you immediately know they are parting at a station at dawn?",
+          "Connect the title's parting context to the nervous gesture of checking the timetable 'three times too fast'.",
+        ],
+        explanation:
+          "In **Pass 1**, the **title** acts as an interpretive lens: *Train Platform at Dawn* reveals that checking the timetable and folding receipts are displaced gestures of farewell anxiety before the *\"brass whistle splits the silver air\"*. Candidates who skip the title often miss the poem's literal dramatic situation altogether.",
+      },
+      {
+        id: "lit-poetry-m6-q04",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "Read these unseen modern lines titled ***Hospital Corridor***:\n\n> *Strip-lights bleach the linoleum's pale sheen;*\n> *charts clip shut behind a frosted screen.*\n> *Yet from your pocket slips a folded sleeve*\n> *smelling of basil, nutmeg, Sunday broth —*\n> *small contraband no sterile ward can clean.*\n\nUsing **Pass 3**, which **two contrasting semantic fields** drive the emotional tension?",
+        options: [
+          "A sterile clinical field ('strip-lights', 'bleach', 'linoleum', 'charts', 'sterile ward') juxtaposed against a warm domestic culinary field ('basil', 'nutmeg', 'Sunday broth').",
+          "A violent military warfare field ('bleach', 'clip', 'contraband') juxtaposed against nautical sea-voyage imagery celebrating coastal adventure.",
+          "A formal religious liturgical field ('frosted screen', 'Sunday') juxtaposed against harsh industrial blacksmithing nouns celebrating factory labour.",
+          "A single unbroken botanical field praising indoor hospital gardens for calming anxious medical staff during quiet afternoon rounds.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Sort the concrete nouns into two baskets: lines 1–2 & 5 ('strip-lights', 'bleach', 'sterile ward') versus line 4 ('basil', 'nutmeg', 'Sunday broth').",
+          "Notice the conjunction 'Yet' at line 3 pivoting straight between those two worlds!",
+        ],
+        explanation:
+          "Grouping diction into **two contrasting semantic fields** (cold clinical sterility versus comforting home cooking, pivoted by *\"Yet\"* and framed as *\"small contraband\"*) explains how tactile memory resists institutional alienation. Focusing on one isolated word without mapping the lexical clash misses the stanza's structural contrast.",
+      },
+      {
+        id: "lit-poetry-m6-q05",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "Read these unseen modern lines titled ***The Old Violin Case***:\n\n> *For forty summers resin dusted sleeves,*\n> *your bow drew amber light across the room.*\n> *Now velvet cradles silence where it grieves,*\n> *the latch clicks shut upon an empty tune.*\n\nDuring **Pass 2**, which two structural markers pinpoint the exact **volta**?",
+        options: [
+          "The shift from second-person address ('your bow') into plural third-person comedy at line 4, mocking outdated musical hobbies.",
+          "The temporal adverb 'Now' at the start of line 3 paired with the tense shift from past ('dusted', 'drew') into stark present ('cradles', 'clicks').",
+          "The sudden introduction of untranslated foreign script mid-stanza, interrupting English prose to reclaim heritage identity.",
+          "The abrupt change from fourteen-line Shakespearean quatrains into an unbroken twenty-seven-line free-verse block.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Look at the opening word of line 3 and compare the verb tenses in lines 1–2 versus lines 3–4!",
+          "Recall Pass 2 volta signals: 'But', 'Yet', 'Now', or a tense shift from past to present.",
+        ],
+        explanation:
+          "Spotting the temporal pivot *\"Now\"* alongside the **tense shift** from luminous habitual past (*\"dusted\"*, *\"drew\"*) to bereaved present (*\"cradles\"*, *\"clicks\"*) nails the poem's **volta** cleanly. Students who overlook tense shifts miss how form divides remembered vitality from present absence.",
+      },
+      {
+        id: "lit-poetry-m6-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "Suppose an unseen poem follows lush nostalgic listing with the blunt two-word sentence *\"Nothing remained.\"*. Why does writing *\"The short sentence creates drama and grabs attention\"* stay trapped in Band 2–3, and what is the **Grade-9 AO2 upgrade**?",
+        options: [
+          "Upgrade it by saying 'the short sentence makes the reader want to read on quickly to discover the next plot twist'.",
+          "Upgrade it by calling every full stop an example of inter-stanzaic enjambment that accelerates flow across the page.",
+          "Upgrade it by replacing all analysis of punctuation with three biographical sentences speculating about the poet's personal hardships.",
+          "Upgrade it by showing how the abrupt caesura and stark finality of 'Nothing remained.' violently arrest the preceding nostalgic rhythm, enacting the numb shock of bereavement.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Replace banned clichés ('grabs attention', 'creates drama') with precise enactment verbs (*arrests, fractures, halts, mimics*).",
+          "Contrast what comes *before* the short sentence (lush listing) with its stark rhythmic stop!",
+        ],
+        explanation:
+          "Generic filler like *\"creates drama and grabs attention\"* earns low marks because it never explains local meaning; a Grade-9 upgrade shows how abrupt **caesura** and stark finality physically **arrest** the earlier nostalgic momentum to enact emotional shock. Simply substituting another cliché (*'makes the reader want to read on'*) remains stuck in Band 2–3.",
+      },
+      {
+        id: "lit-poetry-m6-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "Read these unseen modern lines titled ***Flooded Allotment***:\n\n> *All night the river climbed the willow gate,*\n> *unspooling wooden stakes until the brown tide*\n> *\n> *swallowed rows of beans we staked in May,*\n> *leaving grey water where the greenhouse stood.*\n\nHow does the **inter-stanzaic enjambment** between lines 2 and 3 shape meaning?",
+        options: [
+          "It interrupts the river's movement completely with a sharp full stop, demonstrating that the sturdy wooden stakes successfully held back the autumn storm.",
+          "It merely helps the verse sound casual and smooth so the reader finishes the brief poem faster without pausing over its imagery.",
+          "By spilling the subject 'brown tide' across the white-space stanza gap straight onto the predatory verb 'swallowed', the layout physically enacts rising water breaching every boundary.",
+          "It signals a shift from a worried farmer's viewpoint into a joyful swimmer's celebration of refreshing summer rainfall.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Notice that Stanza 1 ends mid-clause ('until the brown tide') and Stanza 2 opens straight with the verb ('swallowed')!",
+          "Connect the visual spilling over the stanza gap to the literal behaviour of a flood breaching a gate.",
+        ],
+        explanation:
+          "**Inter-stanzaic enjambment** physically mirrors the poem's subject: just as the *\"brown tide\"* spills over the allotment boundary, syntax overflows the stanza break straight into the engulfing verb *\"swallowed\"*. Describing enjambment vaguely as 'making it sound smooth' misses this concrete structural enactment.",
+      },
+      {
+        id: "lit-poetry-m6-q08",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "Read these unseen modern lines titled ***Translating Mother's Letters***:\n\n> *Her fountain ink tilts right across blue airmail,*\n> *idioms my pocket lexicon cannot hold.*\n> *Between her cursive loops and my blunt English,*\n> *how much of her slips silently between the lines?*\n\nDuring **Pass 4**, what does the **final line's punctuation and double meaning** achieve?",
+        options: [
+          "Closing with an unanswered rhetorical question leaves cultural estrangement as an unresolved ache, while the idiom 'between the lines' puns on written script and unspoken intimacy lost in translation.",
+          "Closing with a confident rhyming heroic couplet resolves the speaker's linguistic struggle neatly, proving her dictionary has now captured every nuance.",
+          "Ending on a question mark signals playful quiz-show humour, inviting readers to guess which foreign language the mother originally wrote.",
+          "Placing 'blunt English' beside 'cursive loops' condemns the mother's handwriting as messy and illegible rather than exploring generational distance.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Ask Pass 4's closing check: resolution (full stop/couplet) or unresolved ache (question/dash/ambiguity)?",
+          "Look closely at the closing phrase 'between the lines' — literal ink lines on paper AND reading unspoken emotion!",
+        ],
+        explanation:
+          "Ending on an unanswered **rhetorical question** denies neat closure and leaves generational/linguistic grief hovering in the air, amplified by the poignant **double meaning** of *\"between the lines\"* (literal handwriting and implied subtext). Treating an open closing question as mere humour or simple curiosity overlooks its quiet pathos.",
+      },
+      {
+        id: "lit-poetry-m6-q09",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "During the exam, you meet one obscure regional noun or rare botanical word in line 11 of an **Unseen Modern Poem** that you do not recognise. What is the smartest Grade-9 strategy?",
+        options: [
+          "Spend ten minutes worrying over that single word and guess a random definition as the central thesis of your entire essay.",
+          "Skip the 20-mark Unseen question completely and add extra biographical paragraphs onto Part 2 Anthology Comparison instead.",
+          "Write an apology paragraph telling the examiner honestly that the unfamiliar word prevented you from understanding the rest of the poem.",
+          "Stay calm, anchor your analysis in the overall emotional trajectory (beginning -> volta -> ending), and zoom deeply onto 4–5 rich micro-quotations you fully command.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Does Edexcel require a word-for-word translation of every single line in an Unseen poem?",
+          "Check the guide's Known Misconceptions on panicking over one unfamiliar word!",
+        ],
+        explanation:
+          "Examiners reward a coherent reading of the poem's **overall emotional journey** (*beginning -> volta -> ending*) backed by 4–5 sharp zoomed micro-quotes; you never need to decode every obscure noun. Panicking over one word wastes precious minutes and derails otherwise strong AO2 analysis.",
+      },
+      {
+        id: "lit-poetry-m6-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "Read these unseen modern lines titled ***Winter Swimming***:\n\n> *Cold clamps my ribs; black pebbles bite my heels,*\n> *breath cracks in brittle blades against the pier.*\n> *Then buoyancy slides softly past my chin,*\n> *and silence swells as salt-spray stills my fear.*\n\nHow does the **phonological shift** between lines 1–2 and lines 3–4 mirror the swimmer's experience?",
+        options: [
+          "Identical harsh guttural sounds hammer through all four lines, showing that freezing shock intensifies relentlessly until the exhausted swimmer retreats back ashore.",
+          "Soft musical rhymes throughout all four lines disguise the winter cold, framing the morning swim right from line 1 as warm, effortless tropical leisure.",
+          "Harsh plosives ('Cold clamps', 'black pebbles bite', 'brittle blades') enact brutal thermal shock before hushed sibilance ('slides softly', 'silence swells') mirrors calm surrender.",
+          "Abrupt shifts from trochaic anvil metre into Caribbean Creole performance rhythm turn the quiet coastal morning into public political satire.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Listen to the consonants in lines 1–2 (`c/k/b/p`) versus the `s` sounds flooding lines 3–4 after the volta word 'Then'!",
+          "Match sound texture directly to physical sensation: sharp impact vs floating calm.",
+        ],
+        explanation:
+          "Tracking the **sonic volta** at *\"Then\"* — brutal **plosives** (*\"Cold clamps\"*, *\"black pebbles bite\"*, *\"brittle blades\"*) yielding to soothing **sibilance** (*\"slides softly\"*, *\"silence swells\"*, *\"salt-spray stills\"*) — ties sound patterns directly to bodily and emotional relief. Claiming sound stays harsh throughout ignores the pivotal word *\"Then\"*.",
+      },
+      {
+        id: "lit-poetry-m6-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "Read these unseen modern lines titled ***Photograph on the Mantle***:\n\n> *He stands beside a bike with buckled spokes,*\n> *a boy from nineteen-sixty squinting west.*\n> *Yet lifting glass to dust the faded frame,*\n> *I ask why you kept half your stories locked.*\n\nIn Pass 1–2 **pronoun tracking**, what is the exact effect of shifting from *\"He\"* (line 1) to *\"you\"* (line 4)?",
+        options: [
+          "It reveals an accidental grammatical slip by the narrator, proving that contemporary free-verse poets disregard consistent pronouns across four-line stanzas.",
+          "Shifting from detached third-person observation ('He') to intimate direct address ('you') collapses decades of distance into sudden closeness and regret.",
+          "It redirects focus completely away from the photographed boy toward accusing the reader directly of damaging a cherished heirloom on the mantle.",
+          "It distances the speaker even further from the photographed figure, confirming that dusting the glass frame has erased all lingering emotional attachment.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Compare looking at an old photo objectively ('He stands... a boy from nineteen-sixty') versus suddenly speaking directly to the person ('I ask why you...').",
+          "Recall the guide's Key Point on pronoun tracking (`he -> you`)!",
+        ],
+        explanation:
+          "The **pronoun shift** from third-person *\"He\"* (viewing the past self as a distant historical figure) to direct second-person *\"you\"* after the volta (*\"Yet\"*) collapses decades of distance into sudden, intimate confrontation. A common misreading is assuming *\"you\"* addresses the reader rather than the subject of the portrait.",
+      },
+      {
+        id: "lit-poetry-m6-q12",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "Which sequence accurately describes the **T-V-S-E** 7-minute reading routine before you write a single word on **Unseen Modern Poetry**?",
+        options: [
+          "Read the Title as a lens, mark the Volta/turn, bracket two contrasting Semantic fields, and weigh the Ending line.",
+          "Translate archaic verbs, Verify the poet's birth year, Summarise each stanza's plot, and Estimate word counts.",
+          "Tally rhyme schemes, Visualise historical battles, Select one simile only, and Explain biographical influences.",
+          "Test alternative titles, Value personal reactions over quotes, Skip punctuation marks, and Edit spelling errors.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Expand the four initials: **T**itle, **V**olta, **S**emantic fields, **E**nding.",
+          "Remember: zero historical biography and never skip punctuation!",
+        ],
+        explanation:
+          "**T-V-S-E** (**T**itle, **V**olta, **S**emantic fields, **E**nding) condenses the 4-Pass Protocol into a rapid 7-minute annotation map that prevents tunnel vision on isolated words. Guessing poet birth years or paraphrasing line-by-line wastes crucial planning time.",
+      },
+      {
+        id: "lit-poetry-m6-q13",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "Read these unseen modern lines titled ***Demolishing the Cinema***:\n\n> *Its velvet ribs lie exposed to November drizzle;*\n> *cranes peel plaster skin from the balcony's brow.*\n> *Ticket stubs, brass rails, silver screen, red plush —*\n> *fifty years of borrowed dark hauled into a skip.*\n\nHow do the **extended metaphor** and **asyndetic listing** work together?",
+        options: [
+          "Comparing the theatre to a dangerous mechanical weapon celebrates urban demolition crews for clearing an unsafe derelict hazard away swiftly.",
+          "Polysyndetic repetition of 'and' slows the crane's pace down to praise thoughtful architectural conservation of cherished local heritage landmarks.",
+          "Personifying the cinema as a flayed body ('velvet ribs', 'plaster skin') casts demolition as injury, while asyndetic listing compresses decades of memory into rubble.",
+          "Cold technical engineering jargon strips the stanza of human feeling, proving the speaker welcomes the modern flats replacing the old hall.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Cluster the anatomical nouns in lines 1–2: 'ribs', 'skin', 'brow' — what kind of extended metaphor is that?",
+          "Look at line 3: four treasured theatre items separated only by commas (no 'and') right before 'hauled into a skip'!",
+        ],
+        explanation:
+          "An **anatomical extended metaphor** (*\"velvet ribs\"*, *\"plaster skin\"*, *\"brow\"*) invests the demolished cinema with poignant bodily vulnerability, while hurried **asyndetic listing** collapses decades of shared magic (*\"borrowed dark\"*) into one discarded heap. Missing the bodily semantic field reduces vivid elegy to flat literal description.",
+      },
+      {
+        id: "lit-poetry-m6-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "Read these unseen modern lines titled ***First Bicycle Ride***:\n\n> *Pedal. Wobble. Grip.*\n> *Your hand steadies my saddle's steel rim.*\n> *\n> *Then tarmac opens wide —*\n> *spokes spinning wind past hedges, fences, lane-ends,*\n> *my shadow flying clear before I look behind.*\n\nDuring **Pass 2**, how does the shift in **stanza geometry and line rhythm** enact the child's experience?",
+        options: [
+          "Stanza 1's short, caesura-chopped fragment ('Pedal. Wobble. Grip.') mirrors jerky anxious balance, whereas Stanza 2's expanding enjambed lines visually and rhythmically accelerate into exhilarated independence.",
+          "Both stanzas maintain identical strict iambic pentameter couplets to emphasise parental restriction holding the child motionless in the driveway.",
+          "Stanza 2 abruptly contracts into clipped one-word stops to dramatise a painful fall onto the tarmac before the parent catches the handlebars.",
+          "Irregular free-verse breaks indicate accidental typographic variation unrelated to the speaker's transition from hesitation to momentum.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Compare the visual width and punctuation of line 1 ('Pedal. Wobble. Grip.') with lines 4–5!",
+          "Watch how the stanza break and 'Then' launch the bike forward once the parent lets go.",
+        ],
+        explanation:
+          "Physical **page silhouette** enacts movement: full-stop **caesurae** in the cramped two-line opening stutter like wobbling pedals, whereas Stanza 2's wider, flowing lines and swift listing (*\"hedges, fences, lane-ends\"*) stretch across the page as independent balance takes flight. Treating stanza length as accidental layout ignores prime AO2 form credit.",
+      },
+      {
+        id: "lit-poetry-m6-q15",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "On Edexcel Paper 1 Section A Part 1 (**Unseen Modern Poetry**), the question always includes bullet points directing you to comment on **language, form and structure**. What happens if a candidate writes three sharp paragraphs solely about individual metaphors and similes?",
+        options: [
+          "They still earn 20/20 automatically, because Edexcel treats metaphors as the only element that counts toward AO2.",
+          "They receive bonus AO3 comparative marks for staying focused exclusively on lexical choices throughout the essay.",
+          "Examiners automatically convert their lexical points into AO4 historical context credit to compensate for missing structure.",
+          "Their mark is held back from the top band because they neglected two-thirds of the AO2 rubric (stanza shape, volta, caesura, enjambment and ending structure).",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Check the three equal pillars inside AO2: Language + Form + Structure.",
+          "Recall the guide's Exam Mistakes: what happens when candidates ignore form and structure on Unseen Poetry?",
+        ],
+        explanation:
+          "Examiners repeatedly warn that omitting **form and structure** prevents top-band **AO2** marks even when metaphor analysis is perceptive: every Unseen response must analyse **stanza shape, volta, caesura, enjambment and ending closure** alongside imagery and lexis. Assuming 'AO2 = metaphors only' is one of the costliest Paper 1 mistakes.",
+      },
+      {
+        id: "lit-poetry-m6-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "Read these unseen modern lines titled ***Museum Fossil***:\n\n> *An ammonite coiled tight in Jurassic slate,*\n> *its spiral older than the chalk cliffs outside.*\n> *My thumb prints warm mist on the display glass,*\n> *gone in three breaths while stone outwaits our names.*\n\nWhich **antithesis of scale and tactile contrast** anchors the poem's reflection?",
+        options: [
+          "Mocking museum curators for keeping fragile ancient shells locked behind dusty glass where careless visitors smear them with fingerprints.",
+          "Contrasting geological permanence ('Jurassic slate', 'stone outwaits') against fleeting human warmth ('warm mist', 'gone in three breaths') to humble mortal transience.",
+          "Celebrating modern human immortality by suggesting that engraved visitor names will endure far longer than crumbling coastal chalk cliffs.",
+          "Using joyful domestic kitchen imagery to show that prehistoric marine fossils feel comforting and familiar rather than alien.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Compare timescales: 'Jurassic slate' / 'outwaits our names' versus 'gone in three breaths'!",
+          "Notice the fragile tactile contrast of 'warm mist' vanishing rapidly off cold glass.",
+        ],
+        explanation:
+          "Juxtaposing immense **geological durability** (*\"Jurassic slate\"*, *\"stone outwaits\"*) with ephemeral **tactile warmth** (*\"warm mist... gone in three breaths\"*) distils mortal transience into one quiet museum gesture. Reading the misted glass literally as a complaint about messy visitors misses the existential scale contrast.",
+      },
+      {
+        id: "lit-poetry-m6-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "Read these unseen modern lines titled ***Suburban Fox***:\n\n> *Under sodium lamps he trots the kerb's wet seam,*\n> *coat rusted bright against black wheelie-bins.*\n> *His amber eyes hold mine across the lane —*\n> *no flinch, no haste — before he slips through privet,*\n> *leaving me unsure which of us trespassed here.*\n\nHow do **juxtaposition, parenthetical caesura and closing ambiguity** elevate this encounter?",
+        options: [
+          "The dash-framed pause ('— no flinch, no haste —') reveals the fox freezing in cowardly panic under bright streetlights before fleeing from a brave homeowner.",
+          "Juxtaposing wild vitality ('rusted bright', 'amber eyes') against synthetic suburbia ('sodium lamps', 'wheelie-bins') prepares the dash-framed stillness and ironic final inversion questioning human ownership of nature.",
+          "Calling the coat 'rusted' proves the poem is a mechanical allegory praising modern urban recycling bins over untidy suburban hedgerows.",
+          "The closing line resolves the encounter with neat triumphant certainty, confirming that paved suburban lanes belong exclusively to human residents.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Look at the colour/texture clash: artificial 'sodium lamps' & 'black wheelie-bins' vs fiery wild 'rusted bright' & 'amber eyes'.",
+          "Now read the final line carefully: 'unsure which of us trespassed here' — who originally owned this land?",
+        ],
+        explanation:
+          "Contrasting untamed colour (*\"amber eyes\"*) with synthetic urban clutter (*\"sodium lamps\"*, *\"wheelie-bins\"*) and suspending the eye-contact inside calm **parenthetical dashes** (*\"— no flinch, no haste —\"*) builds to an unsettling **ambiguous reversal**: humans, not the fox, may be the true trespassers. Misreading *\"no flinch\"* as panic ignores the animal's poised authority.",
+      },
+      {
+        id: "lit-poetry-m6-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "Which sentence replaces banned Band-3 filler with **Grade-9 AO2 enactment verbs**?",
+        options: [
+          "The poet uses interesting punctuation and vivid words to paint a picture in the reader's head and hook the audience right to the end.",
+          "The stanza structure is very effective and flows smoothly, making the reader want to read on and feel strong emotions about the poem.",
+          "Abrupt medial caesurae fracture the speaker's rehearsed composure, while inter-stanzaic enjambment stretches longing across the stanza gap to mirror unresolved distance.",
+          "The writer includes metaphor, simile, sibilance and rhyme so that the poem sounds poetic and demonstrates advanced literary craft.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Look for active **enactment verbs** (*fracture, stretches, mirror, contains, arrests, subverts*) tied directly to psychological effect!",
+          "Eliminate classic clichés ('paints a picture', 'hooks the audience', 'flows smoothly', 'sounds poetic').",
+        ],
+        explanation:
+          "Precise **enactment verbs** (*fracture*, *stretches*, *mirror*) explain *how* structural choices physically perform human emotion on the page, directly satisfying top-band **AO2**. Vague clichés (*'paints a picture'*, *'flows smoothly'*, *'sounds poetic'*) and bare device lists earn minimal examiner credit.",
+      },
+      {
+        id: "lit-poetry-m6-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "Read these unseen modern lines titled ***Packing the Classroom***:\n\n> *Chalk dust ghosts the slate we wiped for years;*\n> *stacked chairs turn their wooden backs on June.*\n> *One uncollected ruler guards the sill —*\n> *the empty pegs still wait for winter coats*\n> *that outgrew every hook along this wall.*\n\nHow does the poet evoke understated farewell **without ever using the words 'sad' or 'goodbye'**?",
+        options: [
+          "By displacing human wistfulness onto personified classroom objects ('chairs turn their wooden backs', 'ruler guards', 'pegs still wait'), letting physical growth ('outgrew every hook') embody bittersweet departure.",
+          "By launching an angry satirical tirade blaming careless pupils for forgetting rulers and leaving messy chalk dust behind on the blackboard.",
+          "By shifting into strict medieval ballad metre with archaic diction to depict the empty schoolroom as a supernatural haunted battlefield.",
+          "By repeating loud imperative commands throughout every line to celebrate the teacher's joyful relief at leaving education forever.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Compare this technique with *Sorting the Shed* in the guide: who feels the emotion directly — the speaker, or the inanimate objects?",
+          "Unpack 'outgrew every hook' both literally (children growing taller) and metaphorically (moving beyond childhood).",
+        ],
+        explanation:
+          "Just as in *Sorting the Shed*, **personifying inanimate objects** (*\"stacked chairs turn their wooden backs\"*, *\"empty pegs still wait\"*) projects unspoken grief onto ordinary schoolroom fixtures, culminating in the dual resonance of *\"outgrew\"* (literal height and inevitable maturation). Missing displaced personification often leads students to misread the tone as cold annoyance at tidy-up mess.",
+      },
+      {
+        id: "lit-poetry-m6-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "unseen-modern-poetry-method",
+        question:
+          "During **Pass 2**, you notice an **Unseen Modern Poem** about intense private grief is printed in **strictly regular, symmetrical four-line stanzas (`ABAB`)** from start to finish. What is the sharpest **Level-5 AO2** interpretation of that **page silhouette**?",
+        options: [
+          "Conclude that because the stanzas look neat and regular, the speaker must feel genuinely cheerful, untroubled, and fully recovered from loss.",
+          "Ignore stanza symmetry altogether as an outdated convention that carries zero analytical significance in modern poetry.",
+          "Claim that regular quatrains prove the poet was unable to express real grief authentically because true sadness can only appear in messy free verse.",
+          "Analyse the tension between neat formal symmetry and raw emotional content: rigid stanza walls act as psychological containment or rehearsed stoic restraint barely holding grief in check.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Think of how Duffy's 4 rigid `ABBCDD` sestets work in *War Photographer* — does neatness mean happiness, or desperate containment?",
+          "Always test form *against* tone: sometimes form mirrors emotion, and sometimes it creates dramatic tension with emotion!",
+        ],
+        explanation:
+          "Top-band **AO2** evaluates **tension between form and feeling**: symmetrical stanzas surrounding raw bereavement often enact **psychological containment**, ritual order, or brittle stoic restraint trying to prevent collapse (just as in *War Photographer*). Assuming regular stanzas automatically equal 'happiness' — or that grief requires irregular free verse — is a classic Band-3 oversimplification.",
       },
     ],
   },

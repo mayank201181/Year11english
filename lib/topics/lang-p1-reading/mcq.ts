@@ -323,6 +323,111 @@ export const mcqPapers: Paper[] = [
         explanation:
           "When an OxfordAQA reading question restricts you to a named section (e.g. Section 1), any evidence lifted from outside that section scores **0 marks**, no—matter how accurate or perceptive.",
       },
+      {
+        id: "lang-p1-reading-m1-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "explicit-implicit-inference",
+        question:
+          "Read this memoir snippet about an apprentice tailor:\n\n*\"While the magistrate complained that the cuff sat a millimetre low, my uncle bit the inside of his cheek, lowered his chalk, and murmured, 'As you wish, sir.'\"*\n\nWhich explanation passes the **Because / Therefore** inference test rather than slipping into paraphrase?",
+        options: [
+          "The tailor bites the inside of his cheek and puts down his piece of chalk because he agrees politely with the magistrate's sewing instructions.",
+          "The magistrate states clearly that the sleeve cuff is one millimetre too low, and the uncle responds softly by saying 'As you wish, sir.'",
+          "The uncle stops using his marking chalk immediately because his cheek hurts and he prefers to let the wealthy magistrate finish measuring alone.",
+          "Biting the inside of his cheek while whispering 'As you wish, sir' betrays suppressed frustration forced beneath deferential politeness by class hierarchy.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Ask *why* someone bites the inside of their own cheek at the exact moment they speak politely to a powerful client.",
+          "Eliminate any choice that merely swaps synonyms for the literal actions or misreads restraint as genuine agreement.",
+        ],
+        explanation:
+          "Linking the involuntary physical tell ('bit the inside of his cheek') to verbal deference ('As you wish, sir') uncovers suppressed frustration and an unequal class dynamic. The common student trap is paraphrasing surface gestures ('puts down his chalk', 'responds softly') or taking polite speech at face value.",
+      },
+      {
+        id: "lang-p1-reading-m1-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "lexical-imagery-effects",
+        question:
+          "Read this journalism sentence about a rural waiting room in February:\n\n*\"Anaemic winter daylight washed across the linoleum corridor, leaving every plastic chair looking drained and provisional.\"*\n\nZooming onto the modifier **'anaemic'**, what unexpected domain does the writer borrow from and to what effect?",
+        options: [
+          "It borrows from theatrical costume design, suggesting the corridor's bright artificial lighting turns the waiting room into a dramatic stage.",
+          "It borrows from medical pathology, casting the weak winter sunlight as bloodless and sickly so the entire room feels vitality-starved.",
+          "It borrows from maritime navigation, portraying the winter light as an energetic rising tide flooding cleanly across the hospital floor.",
+          "It borrows from botanical science, hinting that pale early sunlight will gradually revive the barren winter landscape outside the building.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Think of the literal medical condition *anaemia* (lack of healthy red blood cells causing pallor and weakness).",
+          "Pair 'anaemic' with 'washed' and 'drained' to judge the corridor's emotional atmosphere.",
+        ],
+        explanation:
+          "Borrowing the clinical modifier 'anaemic' from medical pathology transfers connotations of bloodlessness, pallor, and frailty onto daylight itself, echoed by 'drained'. A common distractor trap is overlooking the medical domain or latching onto 'washed' to claim bright, cleansing energy.",
+      },
+      {
+        id: "lang-p1-reading-m1-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sentence-punctuation-craft",
+        question:
+          "Read this travelogue sentence from a bustling river port:\n\n*\"The ferry lurched off the jetty, trailing black diesel plumes, rattling brass chain-links, swallowing shouting porters and swaying bicycles onto its lower deck.\"*\n\nWhy is this classified as a **cumulative sentence**, and what effect does the structure achieve?",
+        options: [
+          "It states the main clause upfront ('The ferry lurched off the jetty') and cascades into trailing participial phrases, enacting chaotic sensory overload.",
+          "It delays its independent main clause until the very final words of the sentence, suspending the departure to create quiet, breathless anticipation.",
+          "It omits every finite main verb across the entire extract, producing a jagged fragment that halts narrative momentum right at the jetty.",
+          "It repeats the coordinating conjunction 'and' before every single phrase, slowing the departure into a tedious, exhausted ritual of defeat.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check where the independent main clause ('The ferry lurched off the jetty') sits: at the start or the very end?",
+          "Contrast right-branching cumulative accumulation with left-branching periodic suspense.",
+        ],
+        explanation:
+          "A **cumulative sentence** opens with its main clause ('The ferry lurched off the jetty') and piles on modifying phrases ('trailing… rattling… swallowing…') to immerse the reader in relentless sensory chaos. Students frequently confuse cumulative syntax with periodic syntax, which delays the main clause until the close.",
+      },
+      {
+        id: "lang-p1-reading-m1-q19",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "structural-shifts-focus",
+        question:
+          "In a coal-mining memoir, Section 2 opens with the physical grind of shovelling slack onto an icy conveyor belt, then abruptly pivots into the narrator's private dread that he will never leave the valley. What **structural shift** occurs here?",
+        options: [
+          "A transformed cyclical return revisiting a joyous childhood motif from the final section of the memoir.",
+          "A comic bathos drop deflating elevated poetic grandeur into absurd physical slapstick at the conveyor belt.",
+          "A chronological prolepsis leaping forty years ahead to summarise the town's eventual industrial regeneration.",
+          "An external-to-internal shift puncturing physical surface labour with raw private interiority and entrapment.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Track the movement from outer physical setting (shovelling coal on a belt) to inner psychological fear (private dread).",
+          "Recall the structural pair contrasting outer physical action with inner reflection.",
+        ],
+        explanation:
+          "Moving from outward physical toil directly into unspoken personal dread is an **external-to-internal shift**, showing how mundane labour triggers psychological entrapment. A tempting trap is mislabelling any sudden turn as prolepsis (which specifically leaps forward in time) or cyclical return.",
+      },
+      {
+        id: "lang-p1-reading-m1-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "evaluating-writers-viewpoint",
+        question:
+          "On OxfordAQA Paper 1 Section A (40 marks across ~60 minutes, including ~10–12 minutes of active section annotation), a candidate spends 25 minutes writing two pages on a 4-mark question. Why is this a severe exam-craft error?",
+        options: [
+          "Examiners automatically deduct penalty marks whenever a candidate writes more than one short paragraph for any low-tariff reading question.",
+          "Spending extra minutes on Section 1 guarantees top-band credit across the whole paper because early inference marks are weighted double.",
+          "Over-writing low-tariff questions breaks the ~1.25 minutes-per-mark budget and starves the high-tariff whole-text evaluation of essential planning and analysis time.",
+          "OxfordAQA candidates are expected to skip initial annotation completely and spend all 60 minutes writing equal ten-minute essays on every question.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Recall the Paper 1A Time-Per-Mark Rule: ~10 minutes active annotation plus ~1.25 minutes of writing per mark.",
+          "Consider which question at the end of Section A carries the highest proportion of the 40 marks.",
+        ],
+        explanation:
+          "With roughly 1.25 minutes of writing per mark after 10–12 minutes of annotation, a 4-mark question merits ~5 minutes; spending 25 minutes cannibalises time from the high-tariff final evaluation. The common misconception is assuming longer answers on early questions somehow earn bonus marks or compensate for a rushed ending.",
+      },
     ],
   },
 
@@ -648,6 +753,111 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Establishing a clear **two-part tonal arc** ('from brisk, sceptical detachment… to humbled, elegiac reverence') gives your entire evaluation a perceptive conceptual spine.",
       },
+      {
+        id: "lang-p1-reading-m2-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sentence-punctuation-craft",
+        question:
+          "Read this shipwreck-rescue extract:\n\n*\"For forty yards we hauled against cross-currents that tore at our drysuits, buried the bow beneath foaming walls of grey Atlantic, and spun the tiller straight out of Duncan's frozen palms. The flare fizzled.\"*\n\nWhich analytical comment evaluates **'The flare fizzled.'** at Grade-9 standard?",
+        options: [
+          "The writer uses a very short sentence for impact and dramatic effect, which builds tension and makes the reader want to read on urgently.",
+          "The writer ends with a verbless minor fragment that proves the rescuers calmly abandoned the storm and returned safely to the coastal harbour.",
+          "Following a sprawling thirty-word struggle, the abrupt three-word simple sentence severs kinetic momentum, enacting the sudden extinguishing of rescue hope.",
+          "The writer deploys gentle alliteration on the letter 'f' to create a soothing musical rhythm that reassures the crew amid the heavy Atlantic swell.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Notice *'The flare fizzled.'* contains a finite verb ('fizzled'), so it is a short simple sentence rather than a minor fragment.",
+          "Look for the analysis that pairs the 30-word buildup directly against the sudden three-word collapse of momentum.",
+        ],
+        explanation:
+          "Grade-9 syntax analysis evaluates **juxtaposition of sentence length**: contrasting the sprawling 30-word battle against the blunt three-word drop enacts crushed hope. Avoid two classic traps — empty boilerplate ('short sentence for impact') and mislabelling a short sentence containing a verb ('fizzled') as a verbless minor fragment.",
+      },
+      {
+        id: "lang-p1-reading-m2-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "structural-shifts-focus",
+        question:
+          "In a four-section biography of a deep-sea salvage diver, Section 2 ends mid-crisis as his air hose snags on a sunken hull, and Section 3 abruptly cuts back to him learning to swim in a sunlit Dorset cove aged seven. Applying the **'Why Here?'** structural test, why does the writer place the childhood memory after the snag rather than in Section 1?",
+        options: [
+          "Cutting away at peak jeopardy suspends resolution and juxtaposes childhood freedom against lethal confinement, heightening emotional stakes before returning to the wreck.",
+          "Placing the childhood scene in Section 3 proves the biographer forgot to introduce the diver's background properly at the start of the extract.",
+          "Moving back to Dorset allows the writer to showcase vivid sunlit adjectives so the extract maintains a balanced ratio of metaphors across every section.",
+          "Interrupting the diving emergency reassures the reader that the tangled air hose poses no genuine physical danger and can safely be ignored.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Ask what happens to tension when a writer pauses right at a cliffhanger and contrasts bright childhood water against dark underwater entrapment.",
+          "Keep your answer firmly on **sequence and juxtaposition**, not on counting adjectives.",
+        ],
+        explanation:
+          "Delaying the childhood analepsis until Section 3 deliberately arrests the crisis and engineers sharp structural juxtaposition between carefree open-air water and claustrophobic peril. A frequent mistake is treating delayed backstory as poor planning or slipping into language analysis about 'sunlit adjectives'.",
+      },
+      {
+        id: "lang-p1-reading-m2-q18",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "lexical-imagery-effects",
+        question:
+          "Read this travelogue sentence:\n\n*\"The overnight sleeper train was a rattling tin coffin boring blindly through the Carpathian pines.\"*\n\nIn metaphor analysis (**tenor** vs **vehicle**), what is the **vehicle** here and what exact quality does it transfer onto the train?",
+        options: [
+          "The vehicle is 'the overnight sleeper train', transferring glamorous European adventure and nostalgic comfort onto the surrounding forest.",
+          "The vehicle is 'the Carpathian pines', transferring tall botanical elegance and fresh woodland fragrance into the passenger carriages.",
+          "The vehicle is 'rattling', transferring a cheerful musical percussion that makes the long mountain rail journey sound entertaining.",
+          "The vehicle is 'a rattling tin coffin', transferring claustrophobic burial, flimsy metal enclosure, and ominous dread onto the night compartment.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Remember: **Tenor** = the literal subject being described (the train); **Vehicle** = the figurative image compared to it.",
+          "Ask what associations 'tin' and 'coffin' project onto sleeping inside a cramped carriage.",
+        ],
+        explanation:
+          "The **tenor** is the sleeper train and the **vehicle** is 'a rattling tin coffin', transferring connotations of flimsy metallic enclosure, entrapment, and living burial. Students commonly swap tenor and vehicle by naming the literal subject ('the train') as the vehicle.",
+      },
+      {
+        id: "lang-p1-reading-m2-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "evaluating-writers-viewpoint",
+        question:
+          "On a high-tariff Paper 1A evaluation question, which sentence models **Grade-9 critical judgement** using evaluative adverbs rather than clunky personal commentary?",
+        options: [
+          "I strongly think the writer does an amazing job in Section 3 because I really felt sad and could picture the abandoned village very well.",
+          "In my honest opinion, the journalist writes really brilliantly here and uses great punctuation that makes the whole article very effective indeed.",
+          "By starkly contrasting the mayor's glossy press release against the shuttered pharmacy, the journalist deftly exposes civic indifference without resorting to melodrama.",
+          "The author is clearly a talented professional writer who successfully includes three metaphors and a semicolon to impress the reader with rich vocabulary.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Top-band evaluation replaces clunky 'I think the writer does a great job' with precise **evaluative adverbs** (*starkly, deftly, wryly, poignantly*).",
+          "Look for the response that anchors judgement in a concrete contrast and a specific rhetorical effect.",
+        ],
+        explanation:
+          "Embedding evaluative adverbs ('starkly', 'deftly') directly inside method-led analysis demonstrates sophisticated critical judgement. The classic trap is writing subjective fan-review statements ('I strongly think the writer does an amazing job') or praising device counts without analysing meaning.",
+      },
+      {
+        id: "lang-p1-reading-m2-q20",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "explicit-implicit-inference",
+        question:
+          "Read this memoir extract about a wartime coastal radio operator:\n\n*\"After copying down the names of the missing trawler crew, Mr Halstead folded his spectacles squarely over the ledger, cleared his throat once, and asked if anyone had put the kettle on.\"*\n\nWhy does the writer convey Mr Halstead's reaction through **understated domestic routine** rather than dramatic weeping?",
+        options: [
+          "It implies Mr Halstead feels completely unmoved and heartless toward the missing sailors because he cares far more about drinking tea.",
+          "It implies austere emotional restraint — retreating into tidy gesture and ordinary routine ('put the kettle on') is his stoic mechanism for containing shock and grief.",
+          "It proves Mr Halstead misread the Morse-code message entirely and mistakenly assumed the trawler had anchored safely in port.",
+          "It reveals that Mr Halstead secretly disliked the trawler captain and felt quietly relieved to finish his evening shift on time.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Notice the exact precision of 'folded his spectacles squarely' and 'cleared his throat once' before changing the subject to tea.",
+          "In literary non-fiction, why do stoic characters pivot to mundane habits immediately after terrible news?",
+        ],
+        explanation:
+          "Carefully aligning his spectacles and turning to the kettle exposes **stoic emotional containment**: clinging to mundane domestic ritual holds overwhelming grief in check. A frequent student misreading takes emotional restraint literally and wrongly labels the character 'cold' or 'uncaring'.",
+      },
     ],
   },
 
@@ -972,6 +1182,1401 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "Reaching instinctively in the dark for a logbook archived years ago and listening to a 'silent radiator' (in place of ocean/foghorn) poignantly conveys bodily habit, bereavement of vocation, and quiet loneliness.",
+      },
+      {
+        id: "lang-p1-reading-m3-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "evaluating-writers-viewpoint",
+        question:
+          "Read this travelogue remark about a slow rural branch-line train:\n\n*\"The 08:14 to Aberystwyth paused for twenty minutes beside a reflective sheep, thoughtfully granting passengers ample time to age into retirement before reaching the viaduct.\"*\n\nA student writes that the traveller is *'traumatised and furious about growing old on the train'*. What tonal misreading has occurred?",
+        options: [
+          "The student overlooked solemn elegiac grief, since the writer is genuinely mourning the passing of childhood along the coastal railway.",
+          "The student read dry British irony and comic hyperbole literally, missing the wry, amused exasperation beneath 'thoughtfully granting' and 'age into retirement'.",
+          "The student failed to recognise neutral scientific reportage, since the sentence records objective timetable measurements without emotional colouring.",
+          "The student misidentified sinister Gothic dread, overlooking how 'reflective sheep' foreshadows a fatal mechanical collision on the viaduct.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Look at the mock-polite adverb 'thoughtfully' paired with the comic exaggeration 'age into retirement'.",
+          "Is the writer sincerely traumatised, or teasing railway inefficiency with tongue-in-cheek humour?",
+        ],
+        explanation:
+          "Mock-grateful phrasing ('thoughtfully granting') and exaggerated delay ('age into retirement') exemplify **dry irony and comic hyperbole**; taking British travel irony literally as fury or trauma is one of the costliest Paper 1A misreadings.",
+      },
+      {
+        id: "lang-p1-reading-m3-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "lexical-imagery-effects",
+        question:
+          "Read this quarry-blasting eyewitness sentence:\n\n*\"Detonators cracked the quarry-face, kicking jagged basalt blocks down onto the trackbed.\"*\n\nHow should a Grade-9 candidate analyse the **plosive consonants** (`/k/`, `/b/`, `/t/`, `/d/`) in *'cracked'*, *'kicking'*, and *'basalt blocks'*?",
+        options: [
+          "Claim the repeated hard consonants create a smooth, velvety auditory flow that makes the industrial quarry feel tranquil and harmonious.",
+          "Ignore the sound pattern completely because consonant sounds only carry analytical weight inside metered lyric poetry, never non-fiction prose.",
+          "Simply count and list every /k/ and /b/ letter in the sentence without connecting the percussive sounds to the explosion or rockfall.",
+          "Explain that harsh percussive plosives reinforce the violent dynamic verbs ('cracked', 'kicking'), acoustically echoing fracturing stone and abrupt impact.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Remember the golden rule for sound effects: phonetics only amplify lexical meaning already embedded in the words.",
+          "Say 'cracked… kicking… basalt blocks' aloud and link those explosive stops directly to detonating rock.",
+        ],
+        explanation:
+          "Tying percussive **plosives** (`/k/`, `/b/`, `/t/`) strictly to violent action verbs ('cracked', 'kicking') shows how sound amplifies shattering impact. Common traps include feature-spotting letter counts without meaning or falsely claiming hard stops make prose 'flow smoothly'.",
+      },
+      {
+        id: "lang-p1-reading-m3-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "structural-shifts-focus",
+        question:
+          "In Section 1 of a coastal memoir, the narrator recalls a lively August family picnic on the jetty, then inserts a sudden **prolepsis (flash-forward)**: *\"None of us guessed that by October the sea-wall would stand cracked and empty for good.\"*\n\nHow does placing this prolepsis early in Section 1 reshape the reader's experience?",
+        options: [
+          "It ruins narrative suspense through careless spoiler placement, draining all emotional significance from the family picnic before it finishes.",
+          "It charges the sunlit present-day picnic with poignant dramatic irony and elegiac foreknowledge, making carefree joy feel fragile and doomed.",
+          "It shifts the extract's chronological timeline backward into deep historical backstory, explaining why the jetty was originally constructed decades earlier.",
+          "It establishes breezy comic bathos, mocking the family's poor weather forecasting during an ordinary British seaside holiday.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Ask how knowing what happens in October alters your emotional reaction while reading about happy August laughter.",
+          "Contrast *prolepsis* (leaping forward into future loss) with *analepsis* (stepping back into backstory).",
+        ],
+        explanation:
+          "Injecting **prolepsis** right inside a bright memory overlays ordinary happiness with tragic hindsight and **poignant irony**, rendering joy fragile. A frequent trap is confusing prolepsis with analepsis (flashback) or assuming foreknowledge ruins tension rather than deepening poignancy.",
+      },
+      {
+        id: "lang-p1-reading-m3-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sentence-punctuation-craft",
+        question:
+          "Read this autobiographical school-prize sentence:\n\n*\"I shook the headmaster's hand — smiling with the rigid enthusiasm of a hostage reciting ransom terms — and accepted the leather-bound Latin dictionary.\"*\n\nWhat dual perspective do the **parenthetical dashes (`— … —`)** expose?",
+        options: [
+          "They split the compliant younger self performing politeness on stage from the wiser adult narrator wryly exposing his private misery in hindsight.",
+          "They indicate a literal spoken interruption from the school audience cheering loudly while the narrator walked across the assembly stage.",
+          "They compress an objective biographical timeline into a footnote, proving the narrator felt deep academic reverence for Latin grammar.",
+          "They strip out grammatical rhythm to suggest the adult writer has grown genuinely hostile and traumatised by receiving school awards.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Read the outer sentence alone ('I shook the headmaster's hand and accepted the Latin dictionary') versus the comic aside inside the dashes.",
+          "Notice how the dashes divide the *past acting self* from the *present narrating voice*.",
+        ],
+        explanation:
+          "The **parenthetical dashes** wedge retrospective irony right between two dutiful actions, contrasting the outward compliance of the younger self against the older memoirist's sardonic simile ('a hostage reciting ransom terms'). Misreading comic exaggeration as literal trauma misses the wry retrospective voice.",
+      },
+      {
+        id: "lang-p1-reading-m3-q20",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "evaluating-writers-viewpoint",
+        question:
+          "On a 14-mark Paper 1A question asking *\"How does the writer present their changing thoughts and feelings across the whole text?\"*, a candidate writes three incisive PETAL paragraphs analysing brilliant micro-quotes — all taken solely from **Section 1**. Why is this answer capped below the top mark band?",
+        options: [
+          "Because OxfordAQA examiners ban using PETAL paragraph structure on any question worth more than ten marks.",
+          "Because Section 1 of a Paper 1A non-fiction extract never contains any figurative imagery or notable punctuation.",
+          "Because whole-text evaluation requires tracking shifts across Opening, Middle Pivot, and Ending; clustering evidence in Section 1 ignores how viewpoint evolves.",
+          "Because top-band whole-text responses must copy out full five-line block quotations rather than using 2–5 word micro-quotes.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Look closely at the wording of the question: *'changing thoughts and feelings across the whole text'*.",
+          "Can you prove an attitude *changed* if all your evidence sits in the opening section?",
+        ],
+        explanation:
+          "Whole-text evaluation demands sampling **Beginning, Middle Pivot, and Ending** to track how perspective develops; staying trapped in Section 1 fails the rubric's whole-text requirement regardless of quote quality. Avoid the misconception that brilliant micro-analysis of one paragraph substitutes for full-arc coverage.",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // PAPER 4: MCQ Paper 4
+  // =========================================================================
+  {
+    id: "lang-p1-reading-m4",
+    title: "MCQ Paper 4",
+    questions: [
+      {
+        id: "lang-p1-reading-m4-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "explicit-implicit-inference",
+        question:
+          "Read this botanical glasshouse memoir sentence:\n\n*\"At dawn the head gardener checked three brass thermometers, misted the orchid ferns, and bolted the cast-iron hatch against the January frost.\"*\n\nWhich statement is strictly an **explicit** surface detail rather than an inference?",
+        options: [
+          "The head gardener secretly distrusted younger apprentices to protect the rare tropical plants overnight.",
+          "The glasshouse had suffered costly frost damage during a bitter winter storm the previous year.",
+          "The head gardener checked three brass thermometers, misted the orchid ferns, and bolted the cast-iron hatch at dawn.",
+          "The head gardener took quiet, obsessive pride in maintaining flawless Victorian horticultural traditions.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Explicit retrieval reports ONLY facts written literally on the page — zero deduction about motives, history, or personality.",
+          "Eliminate statements speculating about distrust, past storms, or obsessive pride.",
+        ],
+        explanation:
+          "Checking three brass thermometers, misting ferns, and bolting the cast-iron hatch at dawn are directly stated facts. A classic exam trap is choosing a plausible inference (such as obsessive pride or distrust of apprentices) when a retrieval question asks strictly for explicit surface information.",
+      },
+      {
+        id: "lang-p1-reading-m4-q02",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "explicit-implicit-inference",
+        question:
+          "Read this extract from a rural auction memoir:\n\n*\"When his father's blue Fordson tractor rolled into the ring, Owen kept both fists jammed deep in his tweed pockets, nodded once too softly for the auctioneer to catch, and spent the remaining bids studying the cobwebs along the barn rafters.\"*\n\nUsing **Quote-Cluster-Concept** inference, what do these clues expose about Owen?",
+        options: [
+          "Painful powerlessness and suppressed grief — he longs to keep his father's legacy yet lacks the means or nerve to compete, hiding his distress behind forced detachment.",
+          "Calculating commercial shrewdness — he intentionally hides his bid from rival buyers so he can purchase the tractor quietly after the auction ends.",
+          "Bored indifference toward farming heritage — he arrives at the sale unwillingly and distracts himself by inspecting the barn's structural ceiling beams.",
+          "Sudden physical exhaustion — he puts his hands in his pockets purely for warmth and looks upward because bright fluorescent lighting hurts his eyes.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Cluster all three clues: 'fists jammed deep' (suppressed tension), 'nodded once too softly' (hesitant, defeated attempt), and 'studying the cobwebs' (averting gaze from loss).",
+          "Ask what emotional state makes a son unable to watch his late father's tractor sold away.",
+        ],
+        explanation:
+          "Clustering clenched 'fists jammed deep', an unheard bid ('nodded once too softly'), and eyes fleeing to 'cobwebs' reveals quiet helplessness and suppressed bereavement. The common student trap is reading 'studying the cobwebs' literally as boredom or distraction rather than emotional avoidance.",
+      },
+      {
+        id: "lang-p1-reading-m4-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "explicit-implicit-inference",
+        question:
+          "Read this 1950s newsroom memoir extract:\n\n*\"Without rising from his leather swivel chair, the chief sub-editor tapped his watch crystal twice, slid my typed draft back across the blotter unread, and said, 'Try again when you've met a verb.'\"*\n\nWhat **power dynamic** is most sharply implied by this exchange?",
+        options: [
+          "Warm, collaborative mentorship in which the veteran journalist gently guides a novice through grammatical revision over an unhurried afternoon.",
+          "Mutual professional hostility triggered because the junior reporter had previously insulted the chief sub-editor's timekeeping in public.",
+          "Anxious insecurity on the sub-editor's part, since he taps his watch nervously to hide the fact that he cannot read the draft.",
+          "Casual, dismissive institutional dominance — remaining seated, checking his watch, and rejecting the page unread demean the trainee as unworthy of his time.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Notice the physical hierarchy ('Without rising', 'tapped his watch crystal twice') paired with returning the draft 'unread'.",
+          "Decode the sarcastic sting in 'when you've met a verb' rather than mistaking it for gentle teaching.",
+        ],
+        explanation:
+          "Refusing to stand, signalling impatience via his watch, and dismissing the page 'unread' with biting sarcasm project effortless institutional superiority and contempt. A frequent trap is softening dry workplace sarcasm into 'helpful mentorship' or misreading watch-tapping as the editor's own nervousness.",
+      },
+      {
+        id: "lang-p1-reading-m4-q04",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "explicit-implicit-inference",
+        question:
+          "Read this night-ferry bridge extract:\n\n*\"While harbour fog thickened to wet chalk, the first mate kept an unlit cigar clamped between his teeth, never once lifting his eyes from the green sweep of the radar screen.\"*\n\nWhich response demonstrates **anchored textual inference** rather than unsupported speculation?",
+        options: [
+          "Clamping an unlit cigar proves the first mate had recently promised his doctor to quit smoking after surviving a serious winter bout of bronchitis.",
+          "Biting down on an unlit cigar while locking his gaze onto the radar implies taut, silent concentration and coiled vigilance during hazardous blind navigation.",
+          "Staring continuously at the green radar screen confirms that the ferry's compass was broken and the captain had abandoned the bridge without warning.",
+          "The phrase 'kept an unlit cigar clamped between his teeth' simply tells us he held a cigar that was not burning inside his mouth while looking at the screen.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Watch out for two opposite errors: **pure paraphrase** (restating the words) and **wild speculation** (inventing medical histories or broken equipment not in the text).",
+          "Choose the deduction grounded strictly in 'clamped' and 'never once lifting his eyes'.",
+        ],
+        explanation:
+          "Deducing coiled vigilance and intense focus from jaw tension ('clamped') and unbroken visual focus ('never once lifting') anchors inference cleanly in the text. The twin Paper 1A traps are inventing unstated backstory (a doctor's promise or a missing captain) or lapsing into pure surface paraphrase.",
+      },
+      {
+        id: "lang-p1-reading-m4-q05",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "lexical-imagery-effects",
+        question:
+          "Read this boarding-school memoir extract:\n\n*\"Before the prefect delivered his verdict in the boot-room, my laces were cross-examined, my muddy boots summoned as witnesses, and my Saturday afternoon sentenced to Latin prep.\"*\n\nWhich **semantic field** frames school discipline here?",
+        options: [
+          "Courtroom trial and criminal prosecution ('verdict', 'cross-examined', 'witnesses', 'sentenced')",
+          "Military siege and trench fortification ('boot-room', 'muddy', 'Saturday', 'Latin')",
+          "Hospital surgery and clinical diagnosis ('delivered', 'laces', 'summoned', 'prep')",
+          "Theatrical comedy and festive carnival ('prefect', 'boots', 'afternoon', 'verdict')",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Cluster the four figurative terms: 'verdict', 'cross-examined', 'witnesses', and 'sentenced'.",
+          "Where do cross-examinations, witnesses, and verdicts belong?",
+        ],
+        explanation:
+          "Clustering 'verdict', 'cross-examined', 'witnesses', and 'sentenced' builds a sustained **semantic field of legal prosecution**, ironically inflating minor schoolboy mud into a pompous courtroom trial. Distractors mix non-figurative literal nouns ('Saturday', 'boots') into unrelated semantic domains.",
+      },
+      {
+        id: "lang-p1-reading-m4-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "lexical-imagery-effects",
+        question:
+          "Read this monsoon flood dispatch:\n\n*\"By midnight the swollen river shouldered through the orchard wall, unhinged the timber sluice, and pocketed three acres of topsoil.\"*\n\nWhy is compressing imagery into **implicit verb metaphors** (*'shouldered'*, *'unhinged'*, *'pocketed'*) analytically more potent than simply writing *'the river was like a burglar'*?",
+        options: [
+          "Verb metaphors reduce the word count so journalists save newspaper column inches without changing the emotional tone of the dispatch.",
+          "Avoiding the word 'like' turns the sentence into neutral, strictly literal hydrological data with zero figurative interpretation required.",
+          "Embedding predatory burglary directly inside active transitive verbs makes the flood's theft feel swift, purposeful, and brazenly effortless.",
+          "Using 'shouldered' and 'pocketed' creates a cheerful, sympathetic bond between the narrator and the rising river as an amusing trickster.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Trace the progression of the three human criminal verbs: 'shouldered' (forcing entry) → 'unhinged' (breaking locks) → 'pocketed' (stealing casually).",
+          "Notice how 'pocketed' implies casual, brazen ease when stealing 'three acres' of farmland.",
+        ],
+        explanation:
+          "Compressing burglary into active dynamic verbs ('shouldered', 'unhinged', 'pocketed') accelerates pace and endows floodwater with brazen, effortless malice — especially 'pocketed', shrinking three devastated acres into casual loot. Treating verb metaphors as merely literal or 'shorter' misses their kinetic force.",
+      },
+      {
+        id: "lang-p1-reading-m4-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "lexical-imagery-effects",
+        question:
+          "Read this essay line on a historic national archive:\n\n*\"Sixteenth-century vellum ledgers slept inside refrigerated vaults like embalmed royalty, untouched by daylight or living ink.\"*\n\nApplying the **MICRO-3 Bullseye Zoom** onto the single participle **'embalmed'**, which pair of connotations best unlocks Grade-9 depth?",
+        options: [
+          "Casual disorder and temporary neglect, suggesting librarians piled the ledgers carelessly inside damp basement corridors.",
+          "Reverent preservation fused with clinical death — the manuscripts are meticulously guarded yet hermetically sealed away from living use.",
+          "Radiant warmth and celebratory splendour, implying the archive welcomes crowds to handle the royal manuscripts freely every afternoon.",
+          "Rapid organic decay and toxic contamination, warning that the refrigerated machinery has rotted the sixteenth-century parchment.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Think of two simultaneous associations of *embalming*: (1) ceremonial preservation for honoured rulers, and (2) lifelessness / burial.",
+          "Connect both connotations to 'refrigerated vaults' and 'untouched by daylight or living ink'.",
+        ],
+        explanation:
+          "Zooming onto **'embalmed'** yields two rich, tense connotations: reverential preservation ('royalty') shadowed by sterile lifelessness ('refrigerated', 'untouched by… living ink'). The common trap is picking only one extreme — either claiming pure celebration or claiming literal rotting decay.",
+      },
+      {
+        id: "lang-p1-reading-m4-q08",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "lexical-imagery-effects",
+        question:
+          "Read this nocturnal bakery memoir sentence:\n\n*\"Soft steam sighed from the cooling-racks while yeast whispered beneath damp linen cloths in the pre-dawn hush.\"*\n\nHere, claiming the **sibilance** (`/s/` and `/sh/` in *'soft steam sighed'*, *'whispered'*, *'hush'*) conveys tender calm actually works. **Why** is this valid here when it fails in a storm extract?",
+        options: [
+          "Because /s/ sounds possess an automatic biological calming property in human speech, regardless of what nouns or verbs surround them.",
+          "Because OxfordAQA examiners reward labelling sibilance as 'soothing' in any memoir extract, reserving menacing sibilance strictly for journalism.",
+          "Because the sentence contains four consecutive words starting with the letter 's', which mathematically triggers a soft acoustic effect.",
+          "Because phonetic patterning always serves lexical context — here 'soft', 'sighed', 'whispered', and 'hush' already establish gentle warmth, which sibilance acoustically amplifies.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Test the guide's sound rule: does sound create meaning independently, or does it amplify meaning already encoded in the vocabulary?",
+          "Look at the surrounding words: 'soft', 'sighed', 'whispered', 'linen', 'hush'.",
+        ],
+        explanation:
+          "Sibilance never carries a fixed mood by itself; it works as tender hush *strictly because* it reinforces soft, intimate verbs and nouns ('sighed', 'whispered', 'linen', 'hush'). Students lose marks when they treat sound effects as mechanical formulas ('sibilance = calm') detached from lexical context.",
+      },
+      {
+        id: "lang-p1-reading-m4-q09",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "sentence-punctuation-craft",
+        question:
+          "Read this monsoon night-train travelogue sentence:\n\n*\"The sleeper carriage rattled southward, shedding brass screws, shuddering under ceiling-fan draughts, smelling of damp cardamom and oiled iron.\"*\n\nWhich grammatical label accurately identifies this sentence's architecture?",
+        options: [
+          "A verbless minor sentence designed to freeze narrative movement completely.",
+          "A left-branching periodic sentence withholding its main verb until the closing word.",
+          "A right-branching cumulative sentence opening with its main clause and layering sensory modifiers.",
+          "An interrogative antithetical sentence challenging the reader with balanced opposing questions.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Spot the main clause ('The sleeper carriage rattled southward') right at the beginning.",
+          "Notice the three trailing participial modifiers ('shedding… shuddering… smelling…') cascading after it.",
+        ],
+        explanation:
+          "Opening with an independent clause ('The sleeper carriage rattled southward') and layering trailing participial details ('shedding… shuddering… smelling…') defines a **cumulative sentence**, immersing the reader in layered sensory motion. Do not confuse this with a periodic sentence, which delays the main clause until the very end.",
+      },
+      {
+        id: "lang-p1-reading-m4-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sentence-punctuation-craft",
+        question:
+          "Read this coastal lifeboat launch account:\n\n*\"Klaxons wailed, oilskins snapped, boots drummed the concrete slipway, the winch screamed free.\"*\n\nHow does **asyndetic listing (asyndeton)** shape the reader's experience of the launch?",
+        options: [
+          "Omitting coordinating conjunctions compresses four urgent sensory actions into rapid-fire succession, mimicking split-second emergency adrenaline.",
+          "Repeating conjunctions across every clause drags the rhythm out so the rescue launch feels slow, monotonous, and reluctant.",
+          "Suspending the independent verb until the final noun creates dreamy nostalgia as the crew calmly prepares to depart.",
+          "Breaking the launch into verbless minor fragments signals total silence and paralysis along the harbour slipway.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Notice there is no 'and' joining the four short clauses — only commas.",
+          "Read it aloud at natural speed: does omitting 'and' slow down the launch or accelerate it?",
+        ],
+        explanation:
+          "Stripping out conjunctions (**asyndeton**) removes breathing pauses between four forceful dynamic verbs ('wailed', 'snapped', 'drummed', 'screamed'), propelling the reader through urgent launch-pad momentum. A common trap is confusing asyndeton with polysyndeton, which inserts repeated 'and's to slow or weigh down pace.",
+      },
+      {
+        id: "lang-p1-reading-m4-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sentence-punctuation-craft",
+        question:
+          "Read this polar radio-station diary sentence:\n\n*\"For six weeks we rationed paraffin, scraped ice off the aerial in minus forty, and listened through blizzard static for Reykjavik: the transmitter crystal had been cracked since November.\"*\n\nHow does the **colon (`:`)** operate structurally and emotionally here?",
+        options: [
+          "It introduces a technical shopping inventory of replacement spare parts that the crew ordered for the winter base.",
+          "It links two equally hopeful predictions about when spring rescue aircraft will finally land beside the station.",
+          "It marks an informal conversational interruption where a second radio operator cheerfully corrects the date.",
+          "It acts as a stark syntactic hinge pivoting six weeks of heroic endurance straight into devastating, retrospective futility.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Look at the heroic tricolon of effort *before* the colon versus the blunt technical verdict *after* the colon.",
+          "Realise that every night spent listening had been useless from the start ('cracked since November').",
+        ],
+        explanation:
+          "The **colon** serves as a ruthless reveal hinge: after an arduous tricolon of endurance ('rationed… scraped… listened'), the post-colon disclosure ('cracked since November') detonates all six weeks of labour into bleak irony and futility. Avoid reducing a dramatic reveal colon to a mere 'list introducer'.",
+      },
+      {
+        id: "lang-p1-reading-m4-q12",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "sentence-punctuation-craft",
+        question:
+          "Read this feature-article sentence from a museum conservation lab:\n\n*\"The marble emperor subdued three provinces in bronze and blood; today a graduate intern dusts his left nostril with a squirrel-hair brush.\"*\n\nWhy is the **semicolon (`;`)** central to the sentence's ironic wit?",
+        options: [
+          "It signals grammatical fragmentation, showing the journalist lost the thread of historical chronology mid-sentence.",
+          "It balances two structurally complete clauses on an equal fulcrum, sharply juxtaposing imperial terror against absurd modern domesticity.",
+          "It introduces a causal explanation proving that the emperor's military campaigns directly financed modern art conservation.",
+          "It speeds up the prose into frantic panic, warning readers that the priceless ancient sculpture is about to shatter.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Compare the grand scale of clause 1 ('subdued three provinces in bronze and blood') with the tiny comic bathos of clause 2 ('dusts his left nostril').",
+          "Notice how the semicolon holds both eras side by side with zero explanatory connective like 'however'.",
+        ],
+        explanation:
+          "Placing two poised independent clauses directly across a **semicolon** creates deadpan **ironic juxtaposition**, collapsing imperial grandeur ('bronze and blood') into bathetic indignity ('dusts his left nostril'). A common error is confusing a semicolon's poised balance with a colon's causal explanation.",
+      },
+      {
+        id: "lang-p1-reading-m4-q13",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "structural-shifts-focus",
+        question:
+          "Section 1 of a city nature essay sweeps across gleaming glass skyscrapers, snarled commuter bridges, and circling helicopters; Section 2 zooms onto a single honeybee brushing pale lime-tree pollen from its thorax on a rooftop cedar frame. What **structural effect** does this shift achieve?",
+        options: [
+          "It proves the essayist wandered off-topic by switching abruptly from urban architecture to an unrelated rural beekeeping manual.",
+          "It accelerates narrative tension into a high-stakes survival cliffhanger that makes the reader fear a sudden rooftop swarm.",
+          "It breaks chronological sequence via analepsis to recount how London bridges were originally engineered in the nineteenth century.",
+          "Narrowing from panoramic metropolitan clamour onto a minute biological ritual reveals hidden fragile vitality persisting quietly above urban noise.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Track the camera movement from vast skyscraper panorama down to a microscopic thorax on a hive frame.",
+          "Compare the mechanical noise of Section 1 with the delicate organic focus of Section 2.",
+        ],
+        explanation:
+          "Executing a **panoramic-to-micro zoom** funnels attention from impersonal glass-and-traffic scale down to delicate, self-contained natural life, creating quiet wonder through scale contrast. Avoid labelling deliberate camera shifts as 'wandering off-topic' or misidentifying spatial zoom as temporal flashback (analepsis).",
+      },
+      {
+        id: "lang-p1-reading-m4-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "structural-shifts-focus",
+        question:
+          "During your 10-minute active reading time on a 4-section watchtower fire-lookout memoir, you margin-label the extract:\n- **Sec 1:** Drowsy August heat haze\n- **Sec 2:** Sudden grey plume on northern ridge\n- **Sec 3:** Flashback to 1998 crown-fire\n- **Sec 4:** Midnight ash drifting over silent pines\n\nWhy does margin-labelling each section in 3–5 words unlock Grade-9 structural analysis?",
+        options: [
+          "Because OxfordAQA examiners inspect your printed insert after the exam and award up to four extra bonus marks for neat marginalia.",
+          "Because summarising each section in four words allows you to copy those exact bullet points straight into your final answer without paragraphs.",
+          "Because it exposes the macro-structural arc (Baseline → Inciting Shift → Analepsis → Elegiac Aftermath) at a glance so you analyse sequence rather than isolated quotes.",
+          "Because margin labels help you memorise which individual adjectives appear most frequently so you can feature-spot metaphors faster.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Look at the four-step blueprint those margin notes reveal: Equilibrium → Disruption → Past Memory → Aftermath.",
+          "Remember that examiners never mark your insert annotations — the labels exist purely to sharpen *your* macro-structural overview.",
+        ],
+        explanation:
+          "Three-word margin labels make the **whole-text structural trajectory** (Equilibrium → Inciting Clue → Analepsis → Aftermath) instantly visible, guiding Beginning-Pivot-Ending coverage. Candidates often skip active mapping and then write disconnected paragraph-by-paragraph summaries that miss how sections reframe one another.",
+      },
+      {
+        id: "lang-p1-reading-m4-q15",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "structural-shifts-focus",
+        question:
+          "Between two lengthy paragraphs describing bustling amateur astronomers adjusting tripods and joking over flasks, an eclipse expedition report isolates a standalone **one-sentence paragraph**:\n\n*\"Then the birds stopped mid-phrase, and noon turned the colour of bruised tin.\"*\n\nWhat is the structural purpose of this isolated paragraph?",
+        options: [
+          "It acts as a visual and rhythmic fulcrum separating trivial human chatter from the eerie, uncanny stillness of totality.",
+          "It serves as a casual transition filler bridging two equally light-hearted paragraphs about astronomical photography equipment.",
+          "It signals an extended historical flashback leaping backward to medieval beliefs about solar eclipses.",
+          "It reflects poor editorial formatting where an accidental line break split a single descriptive paragraph in half.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Look at the surrounding white space isolating that single line between two dense paragraphs of human chatter.",
+          "Connect that abrupt visual break to 'birds stopped mid-phrase' and noon darkening to 'bruised tin'.",
+        ],
+        explanation:
+          "A standalone **one-sentence paragraph** functions as a structural fulcrum: the surrounding white space visually enacts the sudden arrest of birdsong and light, pivoting tone from cosy chatter to primal awe. Treating a deliberate single-sentence pivot as casual filler or accidental formatting misses vital structural craft.",
+      },
+      {
+        id: "lang-p1-reading-m4-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "structural-shifts-focus",
+        question:
+          "In a biography extract about an elderly bookbinder, Section 1 shows him silently pressing a sprig of dried lavender inside a green cloth ledger without explanation; only in Section 3 does the writer reveal the ledger held his late sister's letters. Why does the writer **withhold** this explanation until Section 3?",
+        options: [
+          "To fill extra lines in the opening section with vague domestic description before the real biographical plot begins.",
+          "To plant a quiet mystery that hooks reader curiosity onto a tactile ritual first, so Section 3's revelation retroactively transforms routine into profound grief.",
+          "To confuse the reader deliberately so the extract mimics unreliable detective fiction rather than literary non-fiction.",
+          "To prove the elderly bookbinder himself had forgotten whose letters lay inside the green ledger until Section 3.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Ask how Section 3's revelation changes the emotional meaning of Section 1's quiet lavender gesture.",
+          "Avoid vague claims like 'makes the reader want to read on' — specify the exact retroactive emotional transformation.",
+        ],
+        explanation:
+          "Deliberate **withholding** turns an enigmatic sensory ritual into an emotional time-bomb: when Section 3 unveils the late sister's letters, the reader retroactively re-reads Section 1's tenderness as enduring mourning. A common trap is dismissing withheld context as padding or confusing narrative structure with character forgetfulness.",
+      },
+      {
+        id: "lang-p1-reading-m4-q17",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "evaluating-writers-viewpoint",
+        question:
+          "Read this architectural review describing a windowless modern shopping mall:\n\n*\"A breathtaking triumph of civic design for anyone whose deepest spiritual ambition is to buy socks inside an airport security queue.\"*\n\nWhich pair of precision adjectives best defines the reviewer's **tone**?",
+        options: [
+          "Acerbic and satirical",
+          "Elegiac and wistful",
+          "Reverent and humbled",
+          "Bittersweet and nostalgic",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Spot the biting irony of calling a soulless mall a 'breathtaking triumph' suitable for 'spiritual ambition' in an 'airport security queue'.",
+          "Eliminate adjectives linked to mourning ('elegiac'), awe ('reverent'), or fond longing ('nostalgic').",
+        ],
+        explanation:
+          "Mock-praising sterile architecture as a 'breathtaking triumph' for buying socks in an 'airport security queue' exemplifies sharp, biting **acerbic and satirical** disdain. Students who read 'breathtaking triumph' at face value or confuse sharp satire with wistful nostalgia misjudge the writer's entire stance.",
+      },
+      {
+        id: "lang-p1-reading-m4-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "evaluating-writers-viewpoint",
+        question:
+          "In a feature profile of a Highland rural postman, a metropolitan journalist opens by mocking the antiquated canvas mailbag and slow van, yet by Section 4 watches quietly in admiration as the postman hikes two miles over black ice at 5 a.m. to check on a housebound widow. How should you characterise this **shift in perspective**?",
+        options: [
+          "A flat, unchanging stance of smug urban condescension sustained across all four sections.",
+          "A descent from enthusiastic romanticism into bitter, cynical disillusionment with rural communities.",
+          "A purely objective news bulletin devoid of any personal attitude, bias, or emotional evolution.",
+          "An arc of transformation from flippant urban scepticism to humbled, grudging admiration and quiet respect.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Map the exact two-step trajectory: Opening attitude (mocking 'antiquated' habits) → Closing attitude (quiet admiration on black ice).",
+          "Recall the guide's Grade-9 thesis secret: literary non-fiction perspectives almost always evolve.",
+        ],
+        explanation:
+          "Tracing the shift from brisk metropolitan scepticism to humbled, **grudging admiration** captures the classic Paper 1A arc of reappraisal. A frequent Band-2 trap is flattening the whole extract into a single static label ('he likes the postman' or 'he mocks the postman') and erasing the pivot.",
+      },
+      {
+        id: "lang-p1-reading-m4-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "evaluating-writers-viewpoint",
+        question:
+          "Read this alpine cable-car memoir line:\n\n*\"While a six-year-old beside me cheerfully pressed her nose against the glass above a thousand-foot drop, I welded both damp palms onto the steel handrail and silently recalculated my pension contributions.\"*\n\nWhy does this candid **first-person vulnerability** strengthen **reader alignment**?",
+        options: [
+          "It establishes intimidating mountaineering authority, persuading the reader to admire the narrator's fearless expertise.",
+          "Confessing unheroic panic beside a fearless child makes the narrator warmly relatable and trustworthy, inviting affectionate comic solidarity.",
+          "It creates detached academic objectivity, keeping the reader at a clinical distance from the narrator's trivial financial worries.",
+          "It generates intense tragic pathos, compelling the reader to mourn the narrator's impending fatal collapse inside the cabin.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Contrast the fearless six-year-old with the adult narrator clinging to the handrail and worrying wryly about his pension.",
+          "Ask why readers warm far more quickly to a memoirist who admits petty fear than to one who boasts of heroism.",
+        ],
+        explanation:
+          "Candidly juxtaposing his own white-knuckled terror ('welded both damp palms') and absurd mental escape ('recalculated my pension') against a carefree child builds **self-deprecating authenticity and warm reader solidarity**. Taking comic confession as genuine tragedy or heroic authority misreads the tone completely.",
+      },
+      {
+        id: "lang-p1-reading-m4-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "evaluating-writers-viewpoint",
+        question:
+          "A high-tariff Paper 1A evaluation prompt states: *\"A student wrote: 'The writer presents the Arctic expedition as nothing but relentless misery from beginning to end.' To what extent do you agree?\"* In an extract where Sections 1–2 show frostbite and dread, while Section 4 ends in hushed wonder beneath the aurora borealis, what is the strongest **Grade-9 evaluative stance**?",
+        options: [
+          "Agree 100% blindly and quote only frostbite imagery from Sections 1–2 while ignoring Section 4 so your argument stays simple.",
+          "Reject the student's statement completely and claim the expedition was comfortable, joyful, and trouble-free throughout.",
+          "Offer nuanced partial agreement: validate the brutal hardship conveyed in Sections 1–2, yet challenge 'from beginning to end' by analysing the pivotal shift to reverent awe in Section 4.",
+          "Avoid taking any clear stance at all and instead list ten unrelated facts about polar weather from general geographical knowledge.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Pay close attention to the absolutes inside the prompt statement: *'nothing but'* and *'from beginning to end'*.",
+          "Grade-9 evaluation tests the statement against the **whole arc**, acknowledging what fits *and* where the text complicates it.",
+        ],
+        explanation:
+          "Challenging totalising phrases like 'nothing but' and 'from beginning to end' through **nuanced partial agreement** proves whole-text mastery: you prove genuine suffering in Sections 1–2 while tracking the tonal transformation in Section 4. Blind 100% agreement that ignores the closing shift caps candidates below the top band.",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // PAPER 5: MCQ Paper 5
+  // =========================================================================
+  {
+    id: "lang-p1-reading-m5",
+    title: "MCQ Paper 5",
+    questions: [
+      {
+        id: "lang-p1-reading-m5-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "explicit-implicit-inference",
+        question:
+          "Before reading a single word of the extract for Question 2 (*\"Read **Section 2** again. What do we learn about the harbour master?\"*), what practical habit does the guide recommend to prevent zero-mark boundary errors?",
+        options: [
+          "Highlight every adjective across Sections 1 to 4 so you can blend the best harbour-master quotes from the entire insert.",
+          "Draw a physical box around Section 2 on the insert so every retrieved fact and micro-quote comes strictly from inside that boundary.",
+          "Skip reading Section 2 initially and rely on your memory of Section 1's character introduction to save writing minutes.",
+          "Copy the entire text of Section 2 into your answer booklet first before highlighting two short phrases to explain.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Recall how strictly OxfordAQA examiners police named section boundaries on targeted reading questions.",
+          "What simple physical mark on the insert stops your eye from drifting into Section 1 or Section 3?",
+        ],
+        explanation:
+          "Drawing a physical box around the designated section locks your eye inside the credited lines, guaranteeing zero boundary-drift penalties. The classic exam mistake is lifting an accurate character trait from Section 1 when Question 2 restricts evidence strictly to Section 2.",
+      },
+      {
+        id: "lang-p1-reading-m5-q02",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "explicit-implicit-inference",
+        question:
+          "Read this wartime rationing memoir extract:\n\n*\"My grandmother warmed the butter-knife over the kettle spout so she could scrape the ration thinly enough to show the bread's pores, then pushed the fuller plate toward my brother and insisted she had already eaten in the pantry.\"*\n\nWhat two-layer **implicit inference** is most strongly supported here?",
+        options: [
+          "She prefers eating secretly in the cold pantry because she dislikes sharing noisy mealtimes with her grandchildren.",
+          "She enjoys culinary experimentation and discovers that heated knives make wartime bread taste fresher and sweeter.",
+          "She accidentally miscounted the family's food coupons and felt too embarrassed to admit the pantry cupboard was overstocked.",
+          "Quiet self-sacrifice disguises severe scarcity — she stretches tiny rations through meticulous economy and invents a gentle lie so the children go less hungry.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Look at the two clues side by side: warming the knife to scrape butter paper-thin, then giving the fuller plate away while claiming she already ate.",
+          "Ask *why* she claims to have eaten out of sight 'in the pantry' right after scraping butter so thinly.",
+        ],
+        explanation:
+          "Stretching butter with a warmed knife ('show the bread's pores') and fabricating a private meal ('already eaten in the pantry') expose tender, uncomplaining **self-sacrifice under severe hardship**. A frequent trap is taking her claim literally ('she prefers eating in the pantry') instead of reading the loving white lie.",
+      },
+      {
+        id: "lang-p1-reading-m5-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "explicit-implicit-inference",
+        question:
+          "A candidate examines the jazz-cellar memoir phrase *\"he kept his trumpet wrapped in his mother's flannel shawl inside a battered cardboard case\"* and writes:\n\n*\"This shows that he protected his instrument by covering it in his mum's cloth inside an old worn-out box.\"*\n\nWhy does this answer fail to achieve Band 4 inference?",
+        options: [
+          "It merely translates concrete nouns into synonyms ('cloth', 'old worn-out box') without deducing poverty, tenderness, or emotional reverence for his craft.",
+          "It fails to identify the exact chronological year in which flannel shawls and cardboard instrument cases were manufactured.",
+          "It misreads a humorous satirical remark as a serious memoir detail about a working-class musician.",
+          "It violates section boundaries by importing external jazz history not mentioned in the extract.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Compare the candidate's sentence against the literal extract: 'flannel shawl' → 'cloth'; 'battered cardboard case' → 'old worn-out box'.",
+          "Has the candidate uncovered *what that care reveals* about his material poverty and devotion to music?",
+        ],
+        explanation:
+          "Swapping 'flannel shawl' for 'cloth' and 'battered cardboard' for 'worn-out box' is textbook **Band-2 paraphrasing**; perceptive inference deduces material scarcity paired with reverent, tender devotion to music and maternal memory. Students often mistake clean rewording for analysis.",
+      },
+      {
+        id: "lang-p1-reading-m5-q04",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "explicit-implicit-inference",
+        question:
+          "Read this canal coal-barge biography line:\n\n*\"When the yard manager offered to fit a diesel winch, old Arthur declared that 'engines forget how heavy iron is', while quietly tucking his swollen, arthritic wrist inside his oilskin cuff.\"*\n\nWhat **competing internal conflict** is implied by Arthur's words and gesture together?",
+        options: [
+          "Pure mechanical ignorance paired with deep financial greed over the cost of buying modern diesel fuel.",
+          "Playful banter between close friends disguising Arthur's eagerness to install the diesel winch the following morning.",
+          "Stubborn vocational pride colliding with physical frailty — he defends manual craftsmanship aloud while concealing bodily pain that threatens his independence.",
+          "Bitter contempt for all industrial shipping, showing Arthur secretly plans to abandon canal work immediately.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Hold both halves in tension: his proud aphorism aloud ('engines forget how heavy iron is') versus his discreet gesture ('quietly tucking his swollen, arthritic wrist').",
+          "Why hide a swollen wrist at the exact moment he rejects labour-saving machinery?",
+        ],
+        explanation:
+          "Juxtaposing Arthur's proud defence of manual skill against hiding his 'swollen, arthritic wrist' reveals painful **tension between vocational pride and encroaching physical decline**. The common trap is analysing only his spoken philosophy and overlooking the quiet bodily clue that complicates it.",
+      },
+      {
+        id: "lang-p1-reading-m5-q05",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "lexical-imagery-effects",
+        question:
+          "Read this salt-marsh birdwatching memoir line:\n\n*\"An irritable east wind harassed the estuary reeds beneath a bruised, brooding sky.\"*\n\nWhy is **pathetic fallacy** the sharpest technical term for *'irritable'* and *'brooding sky'* here?",
+        options: [
+          "Because the sentence relies on explicit comparison using 'like' or 'as' to describe tidal mudflats.",
+          "Because it attributes human speech directly to migratory coastal birds crossing the estuary.",
+          "Because it builds an extended argument based on flawed scientific weather logic.",
+          "Because it projects human mood and agitation ('irritable', 'brooding') specifically onto weather and sky to mirror tense atmosphere.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Look at the emotional modifiers ('irritable', 'brooding') attached specifically to wind and sky.",
+          "Remember the precise difference between broader personification and weather/nature reflecting mood.",
+        ],
+        explanation:
+          "Attributing human moods ('irritable', 'brooding') specifically to wind and sky to externalise tension is **pathetic fallacy**. A persistent exam misconception is misreading 'fallacy' as meaning 'flawed logic' or confusing pathetic fallacy with similes.",
+      },
+      {
+        id: "lang-p1-reading-m5-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "lexical-imagery-effects",
+        question:
+          "Read this feature-article sentence about a village market replaced by automated kiosks:\n\n*\"Where stallholders once argued over Cox's apples, sterile rows of blue-lit scanners blinked in patient silence.\"*\n\nApplying the **Literal vs Figurative Split** to the modifier **'sterile'**, what does it transfer onto the modern supermarket?",
+        options: [
+          "Literally hygienic cleanliness, praising the supermarket chain for eliminating messy rural mud and food waste.",
+          "Literally germ-free hospital emptiness, figuratively suggesting that efficiency has scrubbed away warmth, human friction, and living community.",
+          "Literally barren agricultural soil, proving that apple orchards in the surrounding county had permanently stopped bearing fruit.",
+          "Literally dim architectural lighting, implying the blue scanner screens were too weak for shoppers to read printed barcodes.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Split the word in two: (1) literal denotation = clinically disinfected / incapable of producing life; (2) figurative transfer when contrasted with lively arguing stallholders.",
+          "Does 'sterile' here sound like praise or subtle indictment?",
+        ],
+        explanation:
+          "Splitting **'sterile'** reveals both clinical antisepsis and barrenness — contrasting sharply against lively bargaining ('argued over Cox's apples') to indict automation for sanitising away human vitality. The trap is reading 'sterile' literally as praise for cleanliness rather than sensing its cold figurative critique.",
+      },
+      {
+        id: "lang-p1-reading-m5-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "lexical-imagery-effects",
+        question:
+          "Read this winter boarding-house memoir extract:\n\n*\"Frost garrisoned the windowpanes, draughts patrolled the skirting-boards, and the strict curfew of a shilling gas-meter governed every evening.\"*\n\nHow does the sustained **semantic field** shape the narrator's portrayal of winter poverty?",
+        options: [
+          "Vocabulary of festive winter carnival ('frost', 'evening', 'shilling') makes lodgings feel cosy and playfully nostalgic.",
+          "Vocabulary of financial accounting ('shilling', 'meter', 'strict') turns the memoir into a dry economic textbook.",
+          "Vocabulary of military occupation ('garrisoned', 'patrolled', 'curfew', 'governed') frames cold and poverty as an occupying regime besieging the lodger.",
+          "Vocabulary of maritime exploration ('windowpanes', 'skirting-boards', 'draughts') casts the bedroom as an exciting sailing vessel.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Cluster the four load-bearing words: 'garrisoned', 'patrolled', 'curfew', and 'governed'.",
+          "What single coercive domain links garrisons, patrols, and curfews?",
+        ],
+        explanation:
+          "Sustaining military-occupation imagery ('garrisoned', 'patrolled', 'curfew', 'governed') transforms domestic chill and metered heating into an authoritarian siege that strips the lodger of autonomy and comfort. Focusing only on literal coins ('shilling') misses the unifying figurative domain.",
+      },
+      {
+        id: "lang-p1-reading-m5-q08",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "lexical-imagery-effects",
+        question:
+          "Read this volcanic observatory essay line:\n\n*\"From the basalt ridge we watched the slow lava-front fold over coastal pines with luminous devastation, a terrible choreography no human barrier could negotiate.\"*\n\nWhat nuanced attitude is encoded inside the paradoxical noun phrase **'luminous devastation'**?",
+        options: [
+          "Simultaneous aesthetic awe and horrified reverence — pairing radiant beauty ('luminous') with ruin ('devastation') captures sublime terror.",
+          "Cheerful scientific detachment — pairing bright colour with destruction shows the observer feels purely excited by rare geology.",
+          "Accidental lexical contradiction — the writer clumsily mixed a positive adjective with a negative noun without realising they clash.",
+          "Comic bathos — combining glowing light with ruined trees mocks tourists who misjudge volcanic safety zones.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Look at the deliberate clash between 'luminous' (radiant, glowing beauty) and 'devastation' (total ruin), echoed by 'terrible choreography'.",
+          "What classical aesthetic experience blends breathless beauty with mortal terror?",
+        ],
+        explanation:
+          "Fusing radiant light ('luminous') with total ruin ('devastation') — reinforced by 'terrible choreography' — encodes **sublime ambivalence**, where destructive power is simultaneously mesmerising and horrifying. A weak reading dismisses oxymoronic tension as a 'clumsy clash' or flattens it into pure horror.",
+      },
+      {
+        id: "lang-p1-reading-m5-q09",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "sentence-punctuation-craft",
+        question:
+          "Compare two closing lines from a deep-sea diving account:\n- **Line A:** *\"No bubbles rose.\"*\n- **Line B:** *\"Not a single bubble.\"*\n\nWhich grammatical distinction separates them accurately?",
+        options: [
+          "Both lines are minor sentences because any sentence containing fewer than five words counts as a syntactic fragment.",
+          "Line A is a short simple sentence containing a finite verb ('rose'), whereas Line B lacks any finite verb and is strictly a minor sentence (fragment).",
+          "Line A is a periodic complex sentence delaying its subject, whereas Line B is a compound sentence joined by an implied conjunction.",
+          "Line B is a full simple sentence because 'single' acts as its main verb, whereas Line A is an incomplete fragment.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Test each line for a finite main verb: can you find an action verb in 'No bubbles rose.'? What about 'Not a single bubble.'?",
+          "Never confuse 'short' with 'minor' — length alone does not make a minor sentence!",
+        ],
+        explanation:
+          "'No bubbles rose.' has a subject ('No bubbles') and finite verb ('rose'), making it a **short simple sentence**; 'Not a single bubble.' omits any verb, making it a **minor sentence (fragment)**. One of the most common grammar traps is calling any three-word sentence a 'minor fragment'.",
+      },
+      {
+        id: "lang-p1-reading-m5-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sentence-punctuation-craft",
+        question:
+          "Read this emigration-office memoir sentence:\n\n*\"They stamped the passport and they weighed the trunk and they chalked a number on the lid and they asked my grandfather to spell his village three times.\"*\n\nHow does **polysyndeton** (*'and they… and they… and they…'*) reinforce the human experience of the scene?",
+        options: [
+          "It creates brisk, joyous excitement, mirroring the grandfather's breathless anticipation of boarding a luxury liner.",
+          "It fractures the syntax into jagged silence, signalling that the narrator forgot what happened between each step.",
+          "It introduces poised antithetical balance, giving equal moral sympathy to the border clerks and the migrant family.",
+          "Repeating 'and they' stretches the bureaucratic sequence into a relentless, dehumanising conveyor-belt of impersonal scrutiny.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Combine the repeated conjunction ('and') with the anonymous third-person pronoun ('they') repeated four times.",
+          "Does the rhythm feel swift and joyful, or grinding, wearisome, and inescapable?",
+        ],
+        explanation:
+          "Pairing **polysyndeton** ('and… and… and…') with anaphoric 'they' elongates the inspection into an exhausting, mechanical processing line where anonymous officials reduce an immigrant family to numbered luggage. A common distractor confuses polysyndeton's accumulative drag with brisk celebratory pace.",
+      },
+      {
+        id: "lang-p1-reading-m5-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sentence-punctuation-craft",
+        question:
+          "Read this orchard-harvest memoir sentence:\n\n*\"After three autumns of hail-bruised Bramleys, after April frosts had blackened every blossom, after my uncle had sworn he would grub up the roots for pasture, the October boughs bent nearly to the grass with fruit.\"*\n\nHow do **anaphora** and **periodic syntax** collaborate here?",
+        options: [
+          "Stacking three 'after…' clauses of past failure delays the main clause until the very close, making the sudden abundance feel hard-won and miraculous.",
+          "Delivering the bountiful harvest right at the opening and trailing into frost complaints undercuts the uncle's joy with cynical pessimism.",
+          "Omitting all verbs from the opening clauses creates clinical detachment, presenting apple yields as neutral agricultural statistics.",
+          "Repeating 'after' accelerates the prose into panic, implying the October harvest arrived too quickly for the family to pick.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Notice three subordinate setbacks starting with 'after…' piling up *before* the delayed independent clause ('the October boughs bent… with fruit').",
+          "What emotional release occurs when the main clause finally arrives after three years of bleak setbacks?",
+        ],
+        explanation:
+          "Combining **anaphoric** 'after…' clauses with a **periodic sentence** forces the reader to endure three seasons of blight before reaching the delayed main clause ('bent nearly to the grass with fruit'), heightening emotional relief and quiet wonder. Students often miss how delay amplifies triumph just as powerfully as suspense.",
+      },
+      {
+        id: "lang-p1-reading-m5-q12",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "sentence-punctuation-craft",
+        question:
+          "Read this fleet-street printing-press memoir line:\n\n*\"Lead type clattered, ink-rollers roared, newsprint ribboned skyward — then the morning edition hit the cobbles still warm from the belly of the press.\"*\n\nWhich analytical comment best integrates **one lexical point + one syntactic/punctuation point** in the same response?",
+        options: [
+          "The writer uses onomatopoeia, alliteration, a dash, and a metaphor across one long sentence to paint a very vivid picture of a noisy printing press.",
+          "The sentence is long because newspapers take a long time to print, and the dash pauses the sentence nicely so the reader can catch their breath.",
+          "Asyndetic clauses ('clattered… roared… ribboned') accelerate industrial momentum up to the em-dash fulcrum, releasing into the visceral metaphor 'belly of the press' that recasts machinery as a living creature giving birth to news.",
+          "The writer uses three verbs separated by commas to list printing parts chronologically, proving the journalist visited the factory early in the morning.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Look for the Grade-9 synthesis that pairs **precise syntactic craft** (asyndeton + em-dash pivot) with **connotative single-word zoom** ('belly of the press').",
+          "Reject empty clichés ('paints a vivid picture'), circular syntax claims ('long because it takes a long time'), and dry summary.",
+        ],
+        explanation:
+          "Pairing **asyndeton** and the **em-dash fulcrum** with connotative zoom onto the organic metaphor **'belly of the press'** proves command of both prose architecture and figurative craft. Avoid feature-spotting lists or circular tautologies like 'the long sentence shows it took a long time'.",
+      },
+      {
+        id: "lang-p1-reading-m5-q13",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "structural-shifts-focus",
+        question:
+          "In the guide's **Z-P-C** structural tracking mnemonic for multi-section Paper 1A texts, what three macro-structural movements do **Z**, **P**, and **C** stand for?",
+        options: [
+          "Zoom (wide panorama to close-up), Pivot (tonal turn, contrast, or temporal shift), and Cycle (closing echo reframing the opening).",
+          "Zeugma (double-meaning verbs), Plosives (harsh consonant sounds), and Connotations (secondary associations of single adjectives).",
+          "Zero-mark boundaries (boxing sections), Paraphrase (avoiding synonym swaps), and Colons (unveiling explanations mid-sentence).",
+          "Zones (geographical settings), Plot (retelling events chronologically), and Climax (identifying the loudest exclamation mark).",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Recall how structure works like camera work and time management across numbered sections.",
+          "Think: camera **Z**___, tonal/timeline **P**___, and opening-to-ending **C**___.",
+        ],
+        explanation:
+          "**Z-P-C (Zoom · Pivot · Cycle)** anchors structural analysis squarely on camera distance (wide → micro), tonal or chronological turning points, and cyclical reframing between opening and ending. Do not confuse macro-structural moves with language-level terms like plosives or connotations.",
+      },
+      {
+        id: "lang-p1-reading-m5-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "structural-shifts-focus",
+        question:
+          "A student writes: *\"First the writer talks about the wide Sahara dunes, then the writer talks about a dry leather water-skin, and then the writer talks about his childhood river in Yorkshire.\"* Which revision converts this mechanical retelling into **Grade-9 structural analysis**?",
+        options: [
+          "The writer uses exciting descriptive nouns like 'dunes', 'water-skin', and 'river' to help the reader imagine three different places very clearly.",
+          "The extract has three distinct paragraphs arranged in chronological order so the audience can follow the traveller's desert journey easily.",
+          "By listing a desert, a bottle, and a river, the travelogue demonstrates broad geographical knowledge and keeps the reader wanting to read on.",
+          "Funnelling focus from vast desert expanse onto a parched water-skin triggers an abrupt analepsis to Yorkshire, juxtaposing cool home waters against acute thirst.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Replace weak narrative connectors ('then the writer talks about…') with analytical structural verbs (*funnels focus, triggers analepsis, juxtaposes*).",
+          "Eliminate vague filler ('wanting to read on', 'help the reader imagine') and pure language comments.",
+        ],
+        explanation:
+          "Using precise analytical verbs ('funnelling focus', 'triggers an abrupt analepsis', 'juxtaposing') explains *why* the writer sequences vast desert → dry flask → cool Yorkshire river to sharpen sensory thirst. Mechanical 'first… then… then…' phrasing reduces structure to plot summary.",
+      },
+      {
+        id: "lang-p1-reading-m5-q15",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "structural-shifts-focus",
+        question:
+          "An archaeological dig memoir opens in Section 1 under blinding midday sun as bored students scrape sterile white chalk, and closes in Section 4 at cool blue twilight as the team gathers silently around a newly uncovered Roman oil-lamp. How does tracking **light and atmosphere from Opening to Ending** strengthen structural analysis?",
+        options: [
+          "It proves the memoirist worked accurately from a field logbook recording exact meteorological hours across a single afternoon.",
+          "It demonstrates how shifting from harsh, glaring daylight to hushed twilight mirrors the psychological arc from cynical tedium to hushed historical reverence.",
+          "It confirms that outdoor excavations should only be conducted after sunset when lower temperatures protect fragile artefacts.",
+          "It reveals a structural continuity flaw because the lighting changes too sharply between Section 1 and Section 4 without warning.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Link the outer temporal/light progression (harsh midday glare → cool twilight) directly to the inner mood progression (boredom → silent wonder around a lamp).",
+          "Notice the subtle symbolic echo between fading daylight and uncovering an ancient *oil-lamp*.",
+        ],
+        explanation:
+          "Linking **Opening-to-Ending light shifts** (glaring noon → hushed dusk) to internal emotional transformation (tedium → silent reverence around an ancient lamp) shows holistic command of structural architecture. Treating time-of-day shifts as mere factual timetable notes misses their symbolic engineering.",
+      },
+      {
+        id: "lang-p1-reading-m5-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "structural-shifts-focus",
+        question:
+          "In a commuter-train memoir, the narrator catches the smell of damp wool and coal-smoke drifting through a tunnel window in Section 2, seamlessly pulling the narrative back thirty years to winter mornings on a steam platform with her late grandfather. Why is anchoring **analepsis** to a **sensory trigger** structurally effective?",
+        options: [
+          "It eliminates the need for punctuation marks so the memoirist can run present-tense and past-tense verbs together indiscriminately.",
+          "It distracts the reader from the dull commuter carriage by proving the author possesses a vivid sense of smell.",
+          "It makes the temporal rupture feel involuntary and psychologically authentic — showing memory ambushing the present through lived sensation rather than artificial exposition.",
+          "It warns the reader that the modern electric commuter train has caught fire inside the dark tunnel.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Compare clunky exposition (*'Now I will tell you a story from 1994'*) with an unbidden sensory trigger (damp wool and coal-smoke).",
+          "How does sensory anchoring mirror the involuntary way real grief and memory surface?",
+        ],
+        explanation:
+          "Anchoring **analepsis** to an olfactory trigger ('damp wool and coal-smoke') makes chronological rupture feel organic and involuntary, demonstrating how grief persists beneath everyday routine. Dismissing the shift as distraction or literal tunnel fire misses the structural craftsmanship.",
+      },
+      {
+        id: "lang-p1-reading-m5-q17",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "evaluating-writers-viewpoint",
+        question:
+          "Read this Icelandic sheep-shearing diary line:\n\n*\"At minus twelve, romantic London notions about rustic pastoral harmony survive roughly until the first ewe kicks the disinfectant bucket straight across your boots.\"*\n\nWhich tonal description captures the writer's viewpoint most accurately?",
+        options: [
+          "Sentimental and idealised",
+          "Furious and vengeful",
+          "Reverent and solemn",
+          "Unsentimental and wryly pragmatic",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Look at how the writer punctures 'romantic London notions about rustic pastoral harmony' with a comic splash of disinfectant at minus twelve.",
+          "Is the narrator romantically misty-eyed, genuinely raging, or dryly amused by gritty reality?",
+        ],
+        explanation:
+          "Puncturing cosy urban fantasies ('romantic London notions') with bathetic farmyard reality ('kicks the disinfectant bucket') exemplifies an **unsentimental, wryly pragmatic** viewpoint. Students often misread brisk comic toughness as 'anger' or miss the deflation of pastoral clichés.",
+      },
+      {
+        id: "lang-p1-reading-m5-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "evaluating-writers-viewpoint",
+        question:
+          "Read this Trans-Siberian rail travelogue sentence:\n\n*\"Sharing a cramped upper berth with four crates of agitated geese and a radiator locked permanently on tropical was not entirely conducive to meditative serenity.\"*\n\nHow does the **litotes** (*'not entirely conducive'*) shape the writer's tone and alignment with the reader?",
+        options: [
+          "Deliberate double-negative understatement masks chaotic physical misery behind dry, urbane composure, inviting the reader to relish the comic incongruity.",
+          "Soft polite wording proves the writer genuinely found the noisy geese and broken radiator mildly soothing and almost meditative.",
+          "Exaggerated hyperbole dramatises the train journey as a life-threatening humanitarian catastrophe demanding official protest.",
+          "Formal academic diction signals that the passage is an impartial railway engineering report rather than a personal travelogue.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Notice the huge comic gulf between 'four crates of agitated geese' + scalding radiator and the ultra-polite negative phrase 'not entirely conducive'.",
+          "Recall how **litotes** creates dry British understatement by negating the extreme opposite.",
+        ],
+        explanation:
+          "Deploying **litotes** ('not entirely conducive to meditative serenity') to describe noisy livestock and unbearable heat creates quintessential dry comedic restraint, aligning the reader through shared amusement. Taking 'not entirely' literally as mild comfort is a classic irony trap.",
+      },
+      {
+        id: "lang-p1-reading-m5-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "evaluating-writers-viewpoint",
+        question:
+          "Read this investigative feature sentence on coastal cliff erosion:\n\n*\"Who decided that a cliffside parish of six hundred years could be neatly written off inside a Whitehall spreadsheet column marked 'managed retreat'?\"*\n\nHow do the **rhetorical question** and scare-quoted euphemism **'managed retreat'** position the reader?",
+        options: [
+          "They convey genuine curiosity because the journalist lost the government press release and hopes readers will email the civil servant's name.",
+          "They endorse prudent fiscal planning, praising Whitehall officials for handling complex coastal budgets with tidy professionalism.",
+          "They channel indignant moral challenge — interrogating unaccountable bureaucracy while exposing 'managed retreat' as cold euphemism sanitising community erasure.",
+          "They soften the article into whimsical nostalgia, encouraging tourists to visit the historic parish church before summer ends.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Contrast 'a cliffside parish of six hundred years' with 'neatly written off inside a Whitehall spreadsheet column'.",
+          "Notice the scare quotes isolating 'managed retreat' as bureaucratic doublespeak.",
+        ],
+        explanation:
+          "Pairing a challenging **rhetorical question** ('Who decided…?') with scare-quoted bureaucratic jargon ('managed retreat') rallies the reader into **indignant moral outrage**, exposing how sterile policy language disguises human displacement. A common trap is reading rhetorical interrogation literally as an open request for information.",
+      },
+      {
+        id: "lang-p1-reading-m5-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "evaluating-writers-viewpoint",
+        question:
+          "On a whole-text evaluation extract where a first-time solo kayaker moves from **acute dread in Section 1**, through **grim self-mockery in Section 2**, to **quiet, hard-won exhilaration in Section 4**, a Band-3 candidate writes an essay arguing solely that *'the writer feels terrified throughout the entire extract'*. What fundamental Grade-9 criterion has the candidate missed?",
+        options: [
+          "Including at least ten technical Latin rhetorical terms in the opening introduction.",
+          "Tracking the evolving tonal arc and emotional progression across sections rather than flattening a dynamic perspective into one static label.",
+          "Quoting only from Section 1 so that the essay's central argument remains completely consistent and uncontradicted.",
+          "Writing in informal first-person diary style to match the kayaker's own autobiographical voice.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Remember the guide's Top-Band Secret: literary non-fiction viewpoints are almost never flat from line 1 to line 65.",
+          "What separates a static single-emotion summary from a perceptive whole-text evaluation?",
+        ],
+        explanation:
+          "Top-band holistic reading tracks **how attitude evolves** (dread → self-mockery → quiet exhilaration); forcing the whole extract under one static emotion ('terrified throughout') ignores the pivot and closing shift. Many Band-3 candidates cling to one simple label out of fear of 'contradicting' themselves.",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // PAPER 6: MCQ Paper 6
+  // =========================================================================
+  {
+    id: "lang-p1-reading-m6",
+    title: "MCQ Paper 6",
+    questions: [
+      {
+        id: "lang-p1-reading-m6-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "explicit-implicit-inference",
+        question:
+          "Read this backstage concert-pianist memoir sentence:\n\n*\"Ten minutes before the recital, Elena dipped her wrists into warm water, counted slowly to thirty with her eyes shut, and refused to glance at the crimson programme stacked beside the mirror.\"*\n\nWhich deduction best captures what is **implicitly** revealed by Elena's ritual?",
+        options: [
+          "She dipped her wrists into warm water for ten minutes because the concert hall lacked heating.",
+          "She felt deep artistic disdain for the crimson colour printed on the recital programme.",
+          "She had forgotten the order of the musical pieces and tried to count thirty bars from memory.",
+          "She channelled intense pre-performance nerves through disciplined sensory ritual while deliberately shutting out reminders of public scrutiny.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Look at the combination of warming her wrists, closing her eyes to count slowly, and refusing to look at the programme.",
+          "Eliminate surface paraphrase or literal speculation about the colour crimson.",
+        ],
+        explanation:
+          "Combining deliberate grounding rituals ('warm water', 'counted slowly… eyes shut') with avoiding the printed programme reveals **disciplined self-regulation against intense performance anxiety**. A common trap is paraphrasing surface steps or inventing literal explanations about cold rooms or dislike of red.",
+      },
+      {
+        id: "lang-p1-reading-m6-q02",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "explicit-implicit-inference",
+        question:
+          "Read this family orchard memoir sentence:\n\n*\"My grandfather pruned every apple tree by touch without once consulting the glossy agricultural leaflet my older brother had laminated and pinned to the shed door.\"*\n\nWhat unspoken **generational dynamic** does this detail imply?",
+        options: [
+          "The grandfather cannot read printed English and therefore depends entirely on his grandson's modern agricultural leaflets.",
+          "Quiet pride in embodied traditional craft resists modern textbook authority — neither man argues aloud, yet the ignored laminated leaflet signals subtle generational friction.",
+          "The older brother laminated the leaflet purely as a waterproof decorative poster to brighten the dark wooden shed.",
+          "Both men share complete mutual agreement that orchard pruning should follow step-by-step diagrams rather than instinct.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Contrast 'pruned… by touch' with 'glossy agricultural leaflet… laminated and pinned' — and notice 'without once consulting'.",
+          "What silent clash of values sits between weathered tactile wisdom and laminated modern instruction?",
+        ],
+        explanation:
+          "Ignoring the carefully 'laminated and pinned' leaflet while pruning 'by touch' reveals silent **generational friction between embodied traditional wisdom and modern textbook expertise**. Students often miss subtle interpersonal tension when no character raises their voice.",
+      },
+      {
+        id: "lang-p1-reading-m6-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "explicit-implicit-inference",
+        question:
+          "Which candidate sentence demonstrates **seamless grammatical embedding of a 2–5 word micro-quotation** on OxfordAQA Paper 1 Section A?",
+        options: [
+          "The narrator is very scared in this part of the extract. 'The lighthouse stairs spiralled downward into echoing damp stone where sea-spray hissed through every arrow-slit.' This quote proves it.",
+          "In line 14 the writer writes a really long quote about the stairs spiralling downward into echoing stone and sea-spray hissing which shows claustrophobia.",
+          "Describing how the stairs 'spiralled downward' into 'echoing damp stone' conveys disorienting descent and claustrophobic isolation beneath the waves.",
+          "The writer uses 'The lighthouse stairs spiralled downward into echoing damp stone where sea-spray hissed through every arrow-slit' as a good example of imagery.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Read each sentence aloud as one continuous grammatical clause — check whether the quotation fits smoothly without clunky 'This quote proves it' scaffolding.",
+          "Count how many words sit inside the quotation marks (aim for 2–5 load-bearing words).",
+        ],
+        explanation:
+          "Weaving two crisp micro-quotes ('spiralled downward', 'echoing damp stone') straight inside your own analytical syntax saves exam time and focuses zoom directly on key words. Dropping unembedded 20-word block quotes followed by 'This quote proves it' wastes minutes and obscures which word is being analysed.",
+      },
+      {
+        id: "lang-p1-reading-m6-q04",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "explicit-implicit-inference",
+        question:
+          "Read this hospital waiting-room memoir snippet:\n\n*\"'Nothing to fuss over — I'm right as rain,' my uncle boomed cheerfully, while methodically shredding his empty paper coffee-cup into twenty identical narrow strips along the seam.\"*\n\nWhy is the **dissonance between speech and physical action** vital for top-band inference?",
+        options: [
+          "His booming reassurance masks acute inner turmoil; the compulsive, repetitive shredding of the cup betrays suppressed panic contradicting his performed cheerfulness.",
+          "Shredding the empty coffee-cup neatly proves he is an unusually tidy hospital visitor preparing paper strips for the recycling bin.",
+          "His cheerful tone confirms he feels completely relaxed about the medical diagnosis and merely enjoys keeping his fingers occupied while chatting.",
+          "Because his spoken quote is cheerful while his fingers move, the writer creates an accidental contradiction that weakens the memoir's realism.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Contrast what he *says* ('right as rain', 'boomed cheerfully') against what his *hands* involuntarily do ('methodically shredding… into twenty identical narrow strips').",
+          "When speech and body language clash in literary non-fiction, which one usually tells the deeper emotional truth?",
+        ],
+        explanation:
+          "Juxtaposing loud verbal bravado ('boomed cheerfully') against compulsive physical destruction ('methodically shredding… twenty identical narrow strips') exposes **performative reassurance masking covert terror**. Taking spoken dialogue at face value without reading contradictory micro-gestures traps candidates in Band 2.",
+      },
+      {
+        id: "lang-p1-reading-m6-q05",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "lexical-imagery-effects",
+        question:
+          "Read this coastal rescue sentence:\n\n*\"The searchlight beam sliced across the black swell like a surgeon's lamp hunting an artery.\"*\n\nWhich analytical sentence avoids **banned empty clichés** and delivers genuine connotative micro-zoom?",
+        options: [
+          "The simile 'like a surgeon's lamp' paints a really vivid picture in the reader's head and helps the reader imagine how bright the light is.",
+          "Using the dramatic verb 'sliced' makes the searchlight stand out effectively on the page and hooks the reader into the rescue scene.",
+          "Pairing the razor-sharp verb 'sliced' with the clinical simile 'surgeon's lamp' frames the searchlight as urgent life-or-death intervention piercing hostile darkness.",
+          "The writer includes both a strong verb and a clever simile to create great imagery and show that the night sea is very dark and scary.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Ban all zero-mark filler: *'paints a vivid picture'*, *'helps the reader imagine'*, *'makes it stand out'*, *'hooks the reader'*.",
+          "Select the option that unpacks specific connotations of 'sliced' and 'surgeon's lamp' (precision, urgency, life-saving stakes).",
+        ],
+        explanation:
+          "Unpacking how 'sliced' and 'surgeon's lamp' fuse clinical precision with urgent life-saving intervention earns top-band AO2 marks. Distractors rely on empty boilerplate ('paints a vivid picture', 'makes it stand out', 'hooks the reader') that OxfordAQA examiners award zero credit.",
+      },
+      {
+        id: "lang-p1-reading-m6-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "lexical-imagery-effects",
+        question:
+          "Read this travel essay line on budget air travel:\n\n*\"Barcoded at dawn, we were shunted into Perspex holding-pens before being decanted down a corrugated chute into Row 29.\"*\n\nHow does the writer's **semantic field** critique modern passenger transit?",
+        options: [
+          "Blending retail freight ('barcoded'), railway cattle-yards ('shunted', 'holding-pens'), and industrial liquid-bottling ('decanted', 'chute') dehumanises passengers into passive cargo.",
+          "Borrowing futuristic aviation terminology celebrates how smoothly and swiftly modern airport terminals process large international crowds.",
+          "Using tactile adjectives like 'Perspex' and 'corrugated' creates warm, nostalgic fondness for family summer flights abroad.",
+          "Focusing on 'Row 29' and 'dawn' establishes objective timetable journalism completely free of satirical viewpoint.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Look closely at the passive verbs inflicted on 'we': *barcoded, shunted, decanted* alongside *holding-pens* and *chute*.",
+          "Are the travellers treated as autonomous human guests or processed industrial stock?",
+        ],
+        explanation:
+          "Passive verbs drawn from freight and livestock handling ('barcoded', 'shunted', 'holding-pens', 'decanted') strip travellers of individual agency, satirising budget aviation as **dehumanising mass processing**. Notice how passive voice ('we were shunted') reinforces helplessness alongside the lexical field.",
+      },
+      {
+        id: "lang-p1-reading-m6-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "lexical-imagery-effects",
+        question:
+          "Read this wildfire firefighter's diary line:\n\n*\"Wind-driven embers vaulted the dirt firebreak, ambushed the dry gorse behind us, and outflanked our pump-crew before dawn.\"*\n\nHow do the **dynamic verbs** (*'vaulted'*, *'ambushed'*, *'outflanked'*) reshape the relationship between crew and fire?",
+        options: [
+          "They portray the blaze as an accidental, slow-spreading domestic spark that firefighters easily extinguished before sunrise.",
+          "They employ playful Olympic gymnastics metaphors to make the hillside inferno sound thrilling and lighthearted.",
+          "They strip the fire of grammatical agency, placing the heroic pump-crew as the active grammatical subject in total tactical command.",
+          "They endow the fire with cunning military agency and tactical intelligence, casting it as an active guerrilla adversary cornering the passive crew.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Identify the shared conceptual domain of 'ambushed' and 'outflanked' (military tactics), and check who performs every active verb.",
+          "Notice that 'embers' is the subject driving all three verbs, while 'our pump-crew' is demoted to the direct object.",
+        ],
+        explanation:
+          "Military-tactical verbs ('vaulted', 'ambushed', 'outflanked') grant inanimate 'embers' calculating hostile intelligence and full grammatical agency, reducing human firefighters to trapped targets. Missing the tactical domain or misreading who holds grammatical agency weakens verb analysis.",
+      },
+      {
+        id: "lang-p1-reading-m6-q08",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "lexical-imagery-effects",
+        question:
+          "Read this feature journalism sentence about a former Welsh coalfield:\n\n*\"When the colliery wound down its final cage, the whole valley lost its deepest seam of purpose and settled into quiet subsidence.\"*\n\nLike the guide's analysis of *'flatlined'*, why is the noun **'subsidence'** a particularly rich Grade-9 zoom word?",
+        options: [
+          "Because 'subsidence' is an unusually long three-syllable word that demonstrates the journalist's formal academic vocabulary.",
+          "Because it functions as a poignant double-meaning pun — fusing literal geological sinking above empty mine shafts with civic and emotional collapse across the valley.",
+          "Because 'subsidence' refers solely to peaceful river tides gently lowering after a heavy mountain storm.",
+          "Because pairing 'quiet' with 'subsidence' signals cheerful economic recovery as former miners move into calmer industries.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Unpack two distinct layers of *subsidence* in a mining valley: (1) literal ground caving in over abandoned tunnels, and (2) metaphorical sinking of community morale.",
+          "Notice how 'seam of purpose' prepares the same geology-to-identity pun immediately beforehand.",
+        ],
+        explanation:
+          "Zooming onto **'subsidence'** (echoing 'seam of purpose') unlocks a resonant double meaning: literal geological sinking above hollowed-out mine shafts fused with slow communal depression and decline. Stopping at 'a formal academic word' misses the brilliant semantic pun.",
+      },
+      {
+        id: "lang-p1-reading-m6-q09",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "sentence-punctuation-craft",
+        question:
+          "Read this cultural essay line about a historic reading room:\n\n*\"Outside the bronze doors, notifications clamoured for instant outrage; inside the vaulted gallery, five centuries of ink waited without impatience.\"*\n\nWhich syntactic-punctuation pairing sharpens the contrast here?",
+        options: [
+          "Balanced antithesis hinged across a semicolon, contrasting feverish digital urgency against serene historical permanence.",
+          "Breathless asyndetic listing accelerating the tempo into modern smartphone panic inside the library.",
+          "A verbless minor fragment abruptly cutting off the sentence before any contrast can develop.",
+          "A colon reveal introducing an itemised catalogue of rare sixteenth-century manuscripts.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Spot the `;` fulcrum separating parallel spatial openings: *'Outside the bronze doors…; inside the vaulted gallery…'*.",
+          "Notice the exact opposition: 'clamoured for instant outrage' vs 'waited without impatience'.",
+        ],
+        explanation:
+          "Parallel spatial framing ('Outside…; inside…') poised across a **semicolon** creates crisp **syntactic antithesis**, contrasting neurotic digital clamour with timeless literary calm. Avoid confusing semicolon antithesis with asyndetic listing or colon catalogues.",
+      },
+      {
+        id: "lang-p1-reading-m6-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sentence-punctuation-craft",
+        question:
+          "Read this refugee border-crossing memoir sentence:\n\n*\"We left the orchard we had grafted; we left the limestone wall we had whitewashed; we left the graves whose names no border map would ever print.\"*\n\nHow do **anaphora** and the **escalating tricolon** work together here?",
+        options: [
+          "Repeating 'We left' creates brisk comic rhythm, turning exile into a lively travelogue packing list.",
+          "Linking three clauses with semicolons proves the family departed calmly because they disliked maintaining limestone walls.",
+          "Repeating 'We left' across three semicolon-balanced clauses builds solemn, tolling rhythm that escalates from physical livelihood to ancestral erasure.",
+          "Omitting all main verbs turns the sentence into fragmented panic, preventing the reader from understanding what was abandoned.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Trace the emotional ascent across the three nouns: grafted orchard (labour/sustenance) → whitewashed wall (home/care) → unmapped graves (ancestral memory).",
+          "Hear the slow, measured toll created by repeating 'We left…' across semicolons.",
+        ],
+        explanation:
+          "Anaphoric **'We left…'** across a semicolon-balanced **tricolon** produces a solemn, elegiac cadence whose emotional weight deepens step by step from physical labour ('orchard') and home ('wall') to irreplaceable ancestral identity ('graves'). Missing that escalating progression leaves analysis flat.",
+      },
+      {
+        id: "lang-p1-reading-m6-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sentence-punctuation-craft",
+        question:
+          "Read this travelogue sentence from a mountainous road trip:\n\n*\"Our driver assured us the cliffside track was 'practically a motorway' — provided one commuted inside a mountain goat fitted with shock absorbers — and floored the wheezing minibus.\"*\n\nHow do the **parenthetical dashes (`— … —`)** and **scare quotes** work together?",
+        options: [
+          "They establish solemn technical precision, proving the travel writer verified road surfaces with official highway engineers.",
+          "Scare quotes mock the driver's absurd understatement, while the parenthetical dashes splice in a wry, spontaneous comedic aside exposing the passengers' peril.",
+          "They pause the narrative to deliver an elegiac childhood flashback about mountain goats in the Alps.",
+          "They signal genuine gratitude toward the driver for selecting a smooth, modern mountain highway.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Look at how scare quotes distance the narrator from the driver's claim `'practically a motorway'`.",
+          "Then read the dashed interruption aloud — what comic inner commentary cuts right across the driver's optimism?",
+        ],
+        explanation:
+          "Scare quotes flag `'practically a motorway'` as laughably optimistic, while the **parenthetical dashes** inject an immediate sardonic inner aside ('mountain goat fitted with shock absorbers'), turning perilous travel into dry comedy. Taking either device seriously misses the narrator's sceptical voice.",
+      },
+      {
+        id: "lang-p1-reading-m6-q12",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "sentence-punctuation-craft",
+        question:
+          "Read this reflective sentence from a mountaineering essay:\n\n*\"We ascend the ridge convinced we possess the mountain; we descend knowing the mountain possesses our silence.\"*\n\nHow does combining **chiasmus** (*possess the mountain → the mountain possesses*) with a **semicolon** shape the writer's philosophy?",
+        options: [
+          "It creates breathless action-movie pacing, illustrating how fast climbers slip down icy alpine slopes.",
+          "It introduces a sarcastic complaint about how noisy fellow hikers spoil mountain summits.",
+          "It reveals careless lexical repetition where the essayist ran out of synonyms for 'mountain' and 'possess'.",
+          "Mirroring the word order across the semicolon fulcrum enacts a philosophical inversion, transforming human hubris on the ascent into humbled reverence on the descent.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Spot the AB → BA reversal across the semicolon: *we possess the mountain* ↔ *the mountain possesses our silence*.",
+          "Connect that grammatical inversion directly to the contrast between 'ascend… convinced' (pride) and 'descend knowing' (humility).",
+        ],
+        explanation:
+          "Mirror-reversing subject and object (**chiasmus**) across a poised **semicolon** enacts the exact philosophical humbling described: human ownership ('we possess') is inverted into nature's quiet sovereignty ('the mountain possesses'). Dismissing deliberate rhetorical symmetry as 'careless repetition' is a classic misreading.",
+      },
+      {
+        id: "lang-p1-reading-m6-q13",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "structural-shifts-focus",
+        question:
+          "An emigrant memoir opens in Section 1 with the narrator gripping his Dublin brass house-key inside a damp palm as the liner pulls away, and ends in Section 4 twenty years later as he gently places that same tarnished key into a glass jar on a sunlit Brooklyn windowsill. What structural design frames this memoir?",
+        options: [
+          "An in medias res crisis opening that leaves the emigrant's ocean crossing permanently unresolved at the close.",
+          "Strictly linear chronological reportage that avoids recurring symbolic motifs between opening and closing sections.",
+          "A transformed cyclical frame revisiting the opening brass-key motif to chart the emotional shift from exile to acceptance.",
+          "Abrupt comic bathos deliberately undercutting serious themes of emigration with slapstick domestic clumsiness.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Track the exact same object from Section 1 (clutched tightly in a damp palm) to Section 4 (placed gently in a sunlit jar).",
+          "Notice how returning to the opening motif with relaxed emotional agency marks internal change.",
+        ],
+        explanation:
+          "Reprising Section 1's brass key at the close — shifting from white-knuckled clinging to peaceful release in a sunlit jar — constructs a **transformed cyclical frame** that charts quiet assimilation without erasing memory. Do not mistake cyclical resonance for unresolved cliffhangers or flat chronological summary.",
+      },
+      {
+        id: "lang-p1-reading-m6-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "structural-shifts-focus",
+        question:
+          "In a rural veterinarian's memoir, Sections 1 and 2 recount slapstick mud-chases after runaway piglets, whereas Section 3 pivots abruptly to kneeling wordlessly beside an elderly farmer's dying sheepdog in a dim barn. Why is this **tonal pivot** structurally devastating?",
+        options: [
+          "Establishing warm comic lightness in Sections 1–2 lowers the reader's emotional guard, making Section 3's abrupt silence and quiet mortality hit with far sharper poignancy.",
+          "Mixing humorous anecdotes with sad veterinary duties reveals poor structural editing because memoirs should maintain one uniform mood throughout.",
+          "The shift illustrates bathos, dropping suddenly from tragic solemnity into slapstick farce inside the barn.",
+          "Placing the sheepdog scene in Section 3 proves the writer prefers working with dogs rather than pigs.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Notice the direction of the shift: **comedy → solemn grief** (the exact reverse of bathos, which drops from grandeur to comedy!).",
+          "Ask how earlier laughter amplifies sudden hush and mortality when the tone pivots.",
+        ],
+        explanation:
+          "Pivoting from brisk comedy in Sections 1–2 into hushed mortality in Section 3 leverages **structural juxtaposition**: lowered defences sharpen grief and reveal the full emotional breadth of veterinary duty. Be careful not to call a comedy-to-tragedy turn 'bathos', which moves in the opposite direction (sublime → absurd).",
+      },
+      {
+        id: "lang-p1-reading-m6-q15",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "structural-shifts-focus",
+        question:
+          "A long-form investigative journalist opens Section 1 with an extreme close-up of a single night-shift baker's flour-scarred knuckles kneading dough at 2 a.m., then pans outward in Section 2 to global wheat shortages, shipping bottlenecks, and supermarket pricing. Why reverse the usual panoramic opening into a **micro-to-macro structural zoom-out**?",
+        options: [
+          "Because opening with global trade figures is legally forbidden in British newspaper feature journalism.",
+          "Because zooming outward hides the journalist's lack of statistical evidence about grain markets.",
+          "Because focusing first on flour-scarred knuckles creates a light-hearted recipe introduction unrelated to economics.",
+          "Anchoring the reader first in tangible human labour generates immediate empathy, ensuring Section 2's abstract economic scale remains grounded in real lived cost.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Compare starting with dry shipping statistics versus starting with one tired baker's hands at 2 a.m.",
+          "Ask how that opening human vignette alters the way you read Section 2's economic data.",
+        ],
+        explanation:
+          "Opening with an intimate human **micro-vignette** before zooming out to global supply chains (**micro-to-macro shift**) humanises abstract economics, aligning reader sympathy with real workers before systemic analysis begins. Assuming structure must always move wide-to-narrow misses this classic long-form journalism move.",
+      },
+      {
+        id: "lang-p1-reading-m6-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "structural-shifts-focus",
+        question:
+          "On a 4-section eyewitness account of a desert locust swarm, which paragraph exemplifies **genuine macro-structural evaluation** rather than disguised plot summary or isolated language analysis?",
+        options: [
+          "In Section 1 the sky is clear and farmers harvest barley. In Section 2 a dark cloud arrives on the horizon. In Section 3 millions of locusts strip the fields. In Section 4 everything is quiet again.",
+          "Opening with tranquil harvest rhythm in Section 1 establishes fragile prosperity that amplifies the dread of Section 2's approaching shadow; pacing then accelerates into suffocating chaos in Section 3 before Section 4's eerie stillness circles back to the same fields, now stripped bare.",
+          "The metaphor 'bronze hailstorm' uses strong visual imagery and harsh plosive consonants to make the locust swarm sound very loud, dangerous, and vivid in the reader's mind.",
+          "The writer uses exciting structural devices like beginnings, middles, and endings throughout the four sections to keep the audience hooked and eager to read on.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Eliminate pure chronological retelling ('In Section 1… In Section 2…'), isolated word analysis ('metaphor + plosives'), and empty clichés ('hooked and eager to read on').",
+          "Look for tracking of **sequence, pacing shifts, contrast, and transformed cyclical return** across sections.",
+        ],
+        explanation:
+          "Tracking how tranquil baseline sets up approaching dread, accelerates pacing into chaos, and closes in transformed cyclical emptiness demonstrates true **macro-structural mastery**. The three classic pitfalls on Paper 1A are chronological plot summary, disguised language analysis, and generic 'keeps us hooked' waffle.",
+      },
+      {
+        id: "lang-p1-reading-m6-q17",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "evaluating-writers-viewpoint",
+        question:
+          "Read this closing passage about a decommissioned steam ferry:\n\n*\"Her brass engine-room telegraph will ring no more full-asterns, yet every rust-flecked rivet still smells faintly of salt spray and fifty summers of schoolchildren's laughter.\"*\n\nWhich single tonal adjective captures this blended affection and quiet loss most precisely?",
+        options: [
+          "Scathing",
+          "Bittersweet",
+          "Acerbic",
+          "Indignant",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Notice the two intertwined threads hinged on 'yet': finality ('will ring no more') and warm, living memory ('fifty summers of schoolchildren's laughter').",
+          "Eliminate angry or bitingly critical words ('scathing', 'acerbic', 'indignant').",
+        ],
+        explanation:
+          "Pairing quiet finality ('ring no more') with warm sensory memory ('fifty summers of schoolchildren's laughter') creates a tender, **bittersweet** tone. Choosing critical anger words like 'scathing', 'acerbic', or 'indignant' completely misreads affectionate mourning.",
+      },
+      {
+        id: "lang-p1-reading-m6-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "evaluating-writers-viewpoint",
+        question:
+          "Read this investigative journalism line on river pollution:\n\n*\"The water utility's glossy annual brochure prints fourteen photographs of otters; the Environment Agency log records four hundred hours of raw sewage discharge past the exact same weir.\"*\n\nHow does the writer achieve a **quietly condemnatory** tone without a single exclamation mark or angry insult?",
+        options: [
+          "By appealing to sentimental fairy-tale nostalgia about playful woodland animals along British riverbanks.",
+          "By maintaining strictly neutral neutrality, suggesting both the glossy brochure and the sewage record deserve equal admiration.",
+          "By letting stark factual juxtaposition across a semicolon expose corporate greenwashing — 'fourteen photographs' collides deadpan against 'four hundred hours of raw sewage'.",
+          "By exaggerating numerical data through playful comic hyperbole to entertain readers rather than criticise the water company.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Look at the cold numerical collision poised across the semicolon: `14 photographs of otters` vs `400 hours of raw sewage` at the *exact same weir*.",
+          "Notice how restraint makes the hypocrisy speak louder than shouting.",
+        ],
+        explanation:
+          "Poising manicured corporate PR ('fourteen photographs of otters') directly against documented pollution ('four hundred hours of raw sewage') across a **semicolon** lets bare facts execute **quietly condemnatory irony**. Students often fail to spot condemnation unless a writer uses aggressive adjectives or exclamation marks.",
+      },
+      {
+        id: "lang-p1-reading-m6-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "evaluating-writers-viewpoint",
+        question:
+          "Read this retrospective apprenticeship memoir reflection:\n\n*\"At sixteen I mistook Mr Patel's silence for stubbornness; only thirty years later did I realise how much quiet grace it takes not to humiliate a boy convinced he already knows everything.\"*\n\nHow does **retrospective distance** elevate the writer's viewpoint here?",
+        options: [
+          "The mature adult narrator humbly critiques his younger self's arrogance, reframing past misjudgement into poignant gratitude and self-awareness.",
+          "The writer doubles down on his teenage opinion, arguing that Mr Patel's silence remained unreasonably stubborn thirty years later.",
+          "The adult narrator boasts about how knowledgeable and confident he already was at the age of sixteen.",
+          "The sentence demonstrates unreliable memory loss, proving the narrator cannot accurately recall what Mr Patel said.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Compare the sixteen-year-old's snap judgement ('mistook… for stubbornness') against the adult's humbled insight ('how much quiet grace it takes').",
+          "Notice the gentle self-critique in 'a boy convinced he already knows everything'.",
+        ],
+        explanation:
+          "Looking back across thirty years, the adult voice gently indicts teenage hubris ('convinced he already knows everything') and elevates Mr Patel's restraint to 'quiet grace' — a textbook showcase of **retrospective distance and mature self-critique**. Missing the split between past ignorance and present wisdom flattens the memoir's emotional depth.",
+      },
+      {
+        id: "lang-p1-reading-m6-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "evaluating-writers-viewpoint",
+        question:
+          "Read a candidate's paragraph for a 14-mark whole-text evaluation on a glacier expedition:\n\n*\"In Section 2 the writer conveys rising claustrophobia through the micro-quote 'ice-walls pressed inward'. Using the dynamic verb 'pressed', which carries connotations of suffocating weight and deliberate confinement, the writer shows the crevasse closing in on the climbers.\"*\n\nUsing the **PETAL** blueprint, what missing final ingredient would elevate this strong paragraph from Band 3 to **Grade 9 / Level 4**?",
+        options: [
+          "Expanding the surgical three-word micro-quotation 'ice-walls pressed inward' into a full thirty-word verbatim block sentence copied from the extract.",
+          "Adding the evaluative closing sentence 'This paints a vivid picture in the reader's head and successfully makes them want to read on eagerly.'",
+          "Removing technical grammatical terminology like 'dynamic verb' so the analytical prose reads in a looser, more conversational personal register.",
+          "Integrating syntactic or structural craft and a conceptual Link showing how this dread aligns the reader and evolves across later sections.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Audit the paragraph letter by letter against **P-E-T-A-L**: it has a Point, micro-Evidence, lexical Technique, and connotative Analysis.",
+          "What does **L (Link)** — plus structural awareness — add on a *whole-text* evaluation question?",
+        ],
+        explanation:
+          "The paragraph nails micro-evidence and lexical zoom, yet stops short of **L (Link to evolving perspective / reader alignment)** and wider structural/syntactic craft — the exact bridge needed for Level 4 whole-text evaluation. Adding longer block quotes or banned clichés ('paints a vivid picture') would actually lower the grade.",
       },
     ],
   },
