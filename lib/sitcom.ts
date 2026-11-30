@@ -29,7 +29,7 @@ export const SITCOM_EPISODES: SitcomEpisode[] = [
     "topicShort": "Paper 1B Writing",
     "title": "Five Twists And Zero Marks",
     "logline": "Vanishree plans a chaotic five-plot-twist helicopter heist for Paper 1B until Quill and Ms Lim replace melodrama with 5-lens camera zooms, cyclical motifs, semicolons, and discursive steelmanning.",
-    "durationSec": 387,
+    "durationSec": 388,
     "src": "/videos/lang-p1-composition.mp4",
     "poster": "/videos/posters/lang-p1-composition.jpg"
   },
@@ -89,7 +89,7 @@ export const SITCOM_EPISODES: SitcomEpisode[] = [
     "topicShort": "Poetry & Unseen",
     "title": "Sixteen Poems Walk Into An Exam",
     "logline": "Vanishree tries to memorise poet biographies and write two separate mini-essays for her Anthology mock until Quill reveals the zero-context Hinge Method and the four-pass Unseen Poetry engine.",
-    "durationSec": 391,
+    "durationSec": 397,
     "src": "/videos/lit-poetry.mp4",
     "poster": "/videos/posters/lit-poetry.jpg"
   }
