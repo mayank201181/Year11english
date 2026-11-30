@@ -24,7 +24,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "Distinguish the core purpose of a *descriptive* task (panning a sensory camera across space/atmosphere) from an action thriller.",
-          "What happens to sensory depth when a candidate tries to cram high-speed plot events into 45 minutes?",
+          "What happens to sensory depth when a candidate tries to cram high-speed plot events into 60 minutes?",
         ],
         explanation:
           "Pure description thrives on **slowed time and spatial camera control**; sliding into action-thriller plot collapses sensory texture into flat narrative summary.",
@@ -97,7 +97,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "cyclical-nonlinear-structure",
         question:
-          "Why do senior IGCSE examiners strongly advise **against** ending a 45-minute narrative with *\"…and then my alarm clock rang and I realised it had all been a dream\"*?",
+          "Why do senior IGCSE examiners strongly advise **against** ending a 60-minute narrative with *\"…and then my alarm clock rang and I realised it had all been a dream\"*?",
         options: [
           "It retroactively erases every emotional stake built across the story, substituting the oldest cliché in school fiction for genuine psychological resolution.",
           "Mentioning domestic objects such as alarm clocks breaks historical plausibility because OxfordAQA Paper 1B narratives must be set in the nineteenth century.",
@@ -118,7 +118,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "cyclical-nonlinear-structure",
         question:
-          "Under the **Rule of One** for a 45-minute (500–650 word) narrative composition, which story plan has the tightest **Grade-9 scope**?",
+          "Under the **Rule of One** for a 60-minute (500–650 word) narrative composition, which story plan has the tightest **Grade-9 scope**?",
         options: [
           "Three childhood friends grow up over forty years across London, Tokyo, and New York before reuniting at a wedding.",
           "A violinist waits ten minutes in the wings holding her grandfather's rosined bow, flashes back briefly to their final lesson, and steps onto the stage.",
@@ -307,19 +307,19 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "ambitious-register-proofreading",
         question:
-          "Given ~45 minutes for OxfordAQA Paper 1 Section B, which time allocation best protects structure, quality, and SPaG accuracy?",
+          "Given ~60 minutes for OxfordAQA Paper 1 Section B, which time allocation best protects structure, quality, and SPaG accuracy?",
         options: [
-          "0 minutes planning + 45 minutes frantic non-stop writing right up to 'pens down'",
-          "25 minutes planning a mind-map + 20 minutes rushing two paragraphs",
-          "5 minutes 5-box planning + 35 minutes deliberate drafting (450–650 words) + 5 minutes PACE proofreading audit",
-          "40 minutes writing in rough pencil + 5 minutes erasing everything",
+          "0 minutes planning + 60 minutes frantic non-stop writing right up to 'pens down'",
+          "35 minutes planning a mind-map + 25 minutes rushing two paragraphs",
+          "10 minutes 5-box planning + 45 minutes deliberate drafting (450–650 words) + 5 minutes PACE proofreading audit",
+          "55 minutes writing in rough pencil + 5 minutes erasing everything",
         ],
         answerIndex: 2,
         hints: [
           "Balance upfront structural design, calm paragraph craft, and a dedicated SPaG error hunt at the close.",
         ],
         explanation:
-          "**5 min plan + 35 min draft + 5 min PACE audit** guarantees both cohesive architecture (cyclical ending planned upfront) and top-band technical accuracy.",
+          "**10 min plan + 45 min draft + 5 min PACE audit** guarantees both cohesive architecture (cyclical ending planned upfront) and top-band technical accuracy.",
       },
       {
         id: "lang-p1-composition-m1-q16",
@@ -357,7 +357,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         hints: [
-          "Think about what happens to a 45-minute narrative when a writer starts drafting with no idea how the scene will resolve.",
+          "Think about what happens to a 60-minute narrative when a writer starts drafting with no idea how the scene will resolve.",
           "How does locking your destination early shape the motif you plant in Paragraph 1 and the flashback in Paragraph 2?",
         ],
         explanation:
@@ -776,7 +776,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "cyclical-nonlinear-structure",
         question:
-          "Why does top-band Paper 1B narrative planning follow the **Rule of 2 Characters Max** (the narrator plus at most one other figure) inside a 45-minute story?",
+          "Why does top-band Paper 1B narrative planning follow the **Rule of 2 Characters Max** (the narrator plus at most one other figure) inside a 60-minute story?",
         options: [
           "OxfordAQA's narrative rubric deducts technical-accuracy marks whenever more than two proper nouns appear inside a single composition.",
           "Restricting the cast to two people guarantees you never need to use paragraph breaks or speech marks anywhere in the narrative.",
@@ -1163,7 +1163,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "ambitious-register-proofreading",
         question:
-          "Roughly what **word-count sweet spot** allows a Year 11 candidate in 45 minutes to achieve full structural development AND leave 5 minutes for error-free SPaG polishing?",
+          "Roughly what **word-count sweet spot** allows a Year 11 candidate in 60 minutes to achieve full structural development AND leave 5 minutes for error-free SPaG polishing?",
         options: [
           "120–180 words (half a page)",
           "450–650 words (roughly 2.5 to 3.5 neat exam pages)",

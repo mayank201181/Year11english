@@ -204,20 +204,20 @@ export const practice: TopicPractice = {
       id: "lang-p1-composition-quiz-q09",
       kind: "short",
       commonError:
-        "Planning to spend all 45 minutes writing and leaving no proofreading time; reserve the final 5 minutes for PACE.",
+        "Planning to spend all 60 minutes writing and leaving no proofreading time; reserve the final 5 minutes for PACE.",
       traps: [
         {
           spec: { type: "number", value: 10 },
-          feedback: "Too long — the PACE audit takes the final 5 minutes, leaving 40 for planning and writing.",
+          feedback: "Too long — the PACE audit takes the final 5 minutes, leaving 55 for planning and writing.",
         },
       ],
       difficulty: "warmup",
       guideRef: "ambitious-register-proofreading",
       question:
-        "How many minutes at the end of your 45-minute Section B slot should always be reserved for the **PACE** proofreading audit? Give the number.",
+        "How many minutes at the end of your 60-minute Section B slot should always be reserved for the **PACE** proofreading audit? Give the number.",
       answer: { type: "number", value: 5, display: "5" },
       hints: [
-        "`5 min` Plan + `35 min` Draft + `___ min` PACE Audit = 45 minutes.",
+        "`10 min` Plan + `45 min` Draft + `___ min` PACE Audit = 60 minutes.",
       ],
       solution: [
         "Reserve **5** full minutes at the close to hunt down comma splices, tense drift, and homophone slips.",

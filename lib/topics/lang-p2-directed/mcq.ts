@@ -1157,12 +1157,12 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "stylistic-polish-spag-marks",
         question:
-          "With **45 minutes** remaining for Paper 2 Section B (40 marks), which time split protects both **macro-structural cohesion** and **top-band SPaG accuracy**?",
+          "With **60 minutes** remaining for Paper 2 Section B (40 marks), which time split protects both **macro-structural cohesion** and **top-band SPaG accuracy**?",
         options: [
-          "0 minutes planning, 45 minutes non-stop writing until the invigilator calls time mid-sentence",
-          "25 minutes drawing an elaborate mind-map, 20 minutes rushing two paragraphs, 0 minutes checking",
+          "0 minutes planning, 60 minutes non-stop writing until the invigilator calls time mid-sentence",
+          "35 minutes drawing an elaborate mind-map, 25 minutes rushing two paragraphs, 0 minutes checking",
           "15 minutes copying out Section A extracts onto rough paper before choosing a question",
-          "5 minutes FAP-R & 5-stage spine planning, 36 minutes crafted drafting, and 4 minutes dedicated comma-splice, apostrophe, and sign-off audit",
+          "6 minutes FAP-R & 5-stage spine planning, 50 minutes crafted drafting, and 4 minutes dedicated comma-splice, apostrophe, and sign-off audit",
         ],
         answerIndex: 3,
         hints: [
@@ -1170,7 +1170,7 @@ export const mcqPapers: Paper[] = [
           "Balance upfront architectural planning with a ring-fenced final technical audit.",
         ],
         explanation:
-          "Investing **5 minutes** on your FAP-R 5-stage blueprint and ring-fencing **4 final minutes** to eliminate comma splices, apostrophe slips, and sign-off mismatches maximises all 40 marks.",
+          "Investing **6 minutes** on your FAP-R 5-stage blueprint and ring-fencing **4 final minutes** to eliminate comma splices, apostrophe slips, and sign-off mismatches maximises all 40 marks.",
       },
       {
         id: "lang-p2-directed-m3-q16",
@@ -1499,7 +1499,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Attaching a famous university name and a two-decimal percentage ('94.6% of Oxford physicists confirmed') to make your point sound scientific",
           "Grounding the claim in a modest, realistic everyday scene — such as a night-shift cleaner waiting twenty minutes in rain for a thinned bus service",
-          "Claiming to have personally interviewed every member of Parliament before writing your forty-five-minute exam script",
+          "Claiming to have personally interviewed every member of Parliament before writing your sixty-minute exam script",
           "Avoiding all concrete examples whatsoever so every paragraph consists purely of abstract philosophical definitions",
         ],
         answerIndex: 1,
@@ -2297,7 +2297,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "adapting-form-audience-purpose",
         question:
-          "How should **subheadings** be handled inside a 45-minute Paper 2B broadsheet feature article?",
+          "How should **subheadings** be handled inside a 60-minute Paper 2B broadsheet feature article?",
         options: [
           "Place a bolded subheading above every single sentence so the page looks heavily formatted",
           "Deploy 2–3 crisp, thematic subheadings to mark major argumentative shifts — never inside formal letters or discursive essays",

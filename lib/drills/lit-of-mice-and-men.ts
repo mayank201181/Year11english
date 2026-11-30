@@ -821,10 +821,10 @@ const CONTEXT_BANK: readonly BankItem[] = [
     explain: "Invoking **lynching** proves white racial accusation overrode Crooks's 1905 civil code in 1930s America.",
   },
   {
-    q: "Which pulp genre magazine (`___ Magazine`) do ranch hands read in Section 3 to escape monotonous barley labour into cowboy myth?",
-    accept: ["Western", "Western Magazine"],
-    hint: "Cowboy frontier genre (`___ Magazine`).",
-    explain: "Whit's pride over ***Western* Magazine** exposes how starved anonymous labourers were for romantic identity.",
+    q: "Which genre of pulp magazine (`___` magazines) do ranch hands read in Section 3 to escape monotonous barley labour into cowboy myth?",
+    accept: ["Western", "Westerns", "Western magazines", "Western magazine"],
+    hint: "Cowboy frontier genre (`___` magazines).",
+    explain: "Whit's pride over a letter printed in one of the **Western pulp magazines** exposes how starved anonymous labourers were for romantic identity.",
   },
   {
     q: "Is Edexcel 4ET1 Paper 1 Section C (Modern Prose) an **open-book** or **closed-book** examination? (Type `open` or `closed`.)",

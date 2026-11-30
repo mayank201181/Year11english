@@ -378,7 +378,7 @@ Many candidates analyse only metaphors (language) and forget **dramatic form and
 1. **Cyclical framing (1.2 -> 5.9)**:
    - Opens with traitor **Macdonwald** beheaded and Thane of Cawdor executed (*\"Nothing in his life / Became him like the leaving it\"*, 1.4); closes with **Macbeth** beheaded by Macduff and Malcolm crowning his loyal Thanes as Scotland's first **Earls** (historical transition toward English-style governance).
 2. **Shared & fractured half-lines (stichomythia in 2.2)**:
-   - Immediately after Duncan's murder, Macbeth and Lady Macbeth complete each other's **split iambic pentameter** lines rapid-fire:\n     *MACBETH: I have done the deed. Didst thou not hear a noise?*\n     *LADY MACBETH: I heard the owl scream and the crickets cry.*\n   - Sharing ten-syllable verse lines creates breathless conspiratorial urgency and shared heartbeat panic.
+   - Immediately after Duncan's murder, Macbeth and Lady Macbeth complete each other's **split iambic pentameter** lines rapid-fire:\n     *LADY MACBETH: Did not you speak?* / *MACBETH: When?* / *LADY MACBETH: Now.* / *MACBETH: As I descended?*\n   - Sharing ten-syllable verse lines creates breathless conspiratorial urgency and shared heartbeat panic.
 3. **Bathos & threshold comedy — The Porter Scene (2.3)**:
    - Right after the hammering at the south entry (2.2), a drunken **Porter** ambles onstage in **prose**, imagining himself gatekeeper of **Hell** (*\"porter of hell-gate\"*) welcoming an *\"equivocator\"*. Far from mere comic relief, the dramatic irony is razor-sharp: Inverness castle *has* literally become Hell through regicide.
 4. **Prophetic peripeteia — Birnam Wood & Caesarean birth (5.4–5.8)**:

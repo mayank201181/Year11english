@@ -2,7 +2,7 @@ import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
   hook:
-    "Here is a trade secret from senior IGCSE markers: when a candidate writes a 45-minute story about a bank heist, an alien invasion, and waking up in hospital, examiners sigh by line ten. When a candidate writes 520 razor-sharp words about waiting at a rain-swept ferry terminal holding an unopened letter — with one semicolon contrast, one colon reveal, and a transformed cyclical ending — examiners reach straight for the top-band highlighter.",
+    "Here is a trade secret from senior IGCSE markers: when a candidate writes a 60-minute story about a bank heist, an alien invasion, and waking up in hospital, examiners sigh by line ten. When a candidate writes 520 razor-sharp words about waiting at a rain-swept ferry terminal holding an unopened letter — with one semicolon contrast, one colon reveal, and a transformed cyclical ending — examiners reach straight for the top-band highlighter.",
   didYouKnow: [
     "Ernest Hemingway is said (the story is probably a legend) to have won a bet by writing an entire emotionally devastating story in **six words** (*'For sale: baby shoes, never worn.'*) — notice the **colon hinge** and **implicit inference** doing 100% of the work!",
     "The human **olfactory bulb** (sense of smell) connects directly to the brain's amygdala and hippocampus (emotion and memory) without passing through the thalamus first — which is why one precise smell detail (*scorched toast, damp wool, chlorine*) triggers stronger reader immersion than five visual adjectives.",

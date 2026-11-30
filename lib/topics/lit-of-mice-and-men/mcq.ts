@@ -190,7 +190,7 @@ export const mcqPapers: Paper[] = [
         "id": "lit-of-mice-and-men-m1-q10",
         "question": "In Section 3, what transforms George and Lennie's ten-acre farm dream from a comforting bedtime chant into an achievable financial plan?",
         "options": [
-          "Whit discovers a cheap government homestead grant advertised in *Western Magazine*",
+          "Whit discovers a cheap government homestead grant advertised in a pulp Western magazine",
           "George wins three hundred dollars playing euchre against Carlson on Friday night",
           "Candy offers his **$350** life savings (mostly compensation for losing his hand) toward the **$600** purchase price",
           "Crooks offers to pay half the mortgage using money saved from repairing ranch harnesses"
@@ -228,7 +228,7 @@ export const mcqPapers: Paper[] = [
       {
         "kind": "mcq",
         "id": "lit-of-mice-and-men-m1-q12",
-        "question": "Why does **Whit** enthusiastically show Slim a letter printed in a cheap pulp *Western Magazine* in Section 3?",
+        "question": "Why does **Whit** enthusiastically show Slim a letter printed in a cheap pulp Western magazine in Section 3?",
         "options": [
           "Seeing a former ranch mate's name (Bill Tenner) in print offers starved bindle-stiffs a fleeting sense of significance and escapism",
           "The printed letter publicly exposes illegal wage-fixing and union blacklisting across Salinas Valley barley ranches",
@@ -2422,7 +2422,7 @@ export const mcqPapers: Paper[] = [
         "options": [
           "It recalls five 1930s AO4 lenses — Bindle-stiffs, Jim Crow, Hollywood escapism, Disability/age disposability and the American Dream",
           "It lists the five physical settings of Steinbeck's play-novelette in exact chronological order from Weed to the Salinas River pool",
-          "It summarises the five Edexcel Assessment Objectives (AO1 through AO5) weighted equally at eight marks each on Paper 1 Section B",
+          "It summarises the five Edexcel Assessment Objectives (AO1 through AO5) weighted equally at eight marks each on Paper 1 Section C",
           "It encodes the first initials of the five main ranch characters who survive Curley's armed posse at the close of Section 6"
         ],
         "answerIndex": 0,

@@ -91,7 +91,7 @@ export const TOPIC_META: TopicMeta[] = [
       {
         id: "cyclical-nonlinear-structure",
         heading: "Cyclical framing, motifs & tight narrative arcs",
-        covers: "Avoiding rushed 5-plot-twist stories: in medias res openings, recurring object motifs, flashback/foreshadowing and transformed cyclical endings in a single 45-minute scene.",
+        covers: "Avoiding rushed 5-plot-twist stories: in medias res openings, recurring object motifs, flashback/foreshadowing and transformed cyclical endings in a single 60-minute scene.",
       },
       {
         id: "syntax-rhythm-punctuation",
@@ -191,7 +191,7 @@ export const TOPIC_META: TopicMeta[] = [
     icon: "🌾",
     courseYear: 10,
     courseOrder: 3,
-    curriculum: "Edexcel 4ET1 Paper 1 Section B — Modern Prose essay (AO1 textual knowledge & interpretation + AO4 integrated context)",
+    curriculum: "Edexcel 4ET1 Paper 1 Section C — Modern Prose essay (AO1 textual knowledge & interpretation + AO4 integrated context)",
     sections: [
       {
         id: "depression-dust-bowl-context",
@@ -299,7 +299,7 @@ export const TOPIC_META: TopicMeta[] = [
     icon: "📜",
     courseYear: 11,
     courseOrder: 6,
-    curriculum: "Edexcel 4ET1 Paper 1 Section A — Part 1 Unseen Modern Poetry (20 marks) & Part 2 Anthology Comparison (30 marks)",
+    curriculum: "Edexcel 4ET1 Paper 1 — Section A Unseen Modern Poetry (20 marks) & Section B Anthology Comparison (30 marks)",
     sections: [
       {
         id: "power-voice-identity-poems",

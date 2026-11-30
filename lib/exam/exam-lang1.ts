@@ -401,7 +401,7 @@ export const paper: ExamPaper = {
       "topicId": "lang-p1-composition",
       "guideRef": "cyclical-nonlinear-structure",
       "difficulty": "core",
-      "question": "Why do OxfordAQA 9270 examiners advise against planning a 45-minute narrative around a bank heist, car chase, plane crash, amnesia twist, and *\"it was all a dream\"*?",
+      "question": "Why do OxfordAQA 9270 examiners advise against planning a 60-minute narrative around a bank heist, car chase, plane crash, amnesia twist, and *\"it was all a dream\"*?",
       "options": [
         "OxfordAQA's Paper 1 Section B mark scheme disqualifies thrillers and crime plots in favour of realistic domestic memoirs written strictly in third person.",
         "Cramming multiple melodramatic events forces rushed summary ('and then…') instead of controlled characterisation, atmosphere and linguistic craft.",
@@ -409,9 +409,9 @@ export const paper: ExamPaper = {
         "High-action plots leave insufficient space for the mandatory five-paragraph discursive conclusion that OxfordAQA expects at the end of every narrative."
       ],
       "answerIndex": 1,
-      "explanation": "In 45 minutes (~450–650 words), a single small human moment explored in psychological and sensory depth earns far higher writing (AO2) marks than breathlessly summarising a blockbuster plot; *'it was all a dream'* also destroys narrative stakes.",
+      "explanation": "In about an hour (~450–650 words), a single small human moment explored in psychological and sensory depth earns far higher writing (AO2) marks than breathlessly summarising a blockbuster plot; *'it was all a dream'* also destroys narrative stakes.",
       "hints": [
-        "Think about depth of craft versus breathless plot summary in a 45-minute exam window.",
+        "Think about depth of craft versus breathless plot summary in a 60-minute exam window.",
         "What happens to description when five huge events are squeezed into two pages?"
       ]
     },
@@ -531,7 +531,7 @@ export const paper: ExamPaper = {
       "commonError": "Confusing 'motif' (a recurring concrete element) with 'moral' or 'monologue'.",
       "hints": [
         "Five-letter word starting with 'm' — related to 'motive' and musical recurring patterns.",
-        "Threading one recurring object through a 45-minute narrative gives instant structural cohesion."
+        "Threading one recurring object through a 60-minute narrative gives instant structural cohesion."
       ]
     },
     {

@@ -1240,7 +1240,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Repeating 'millions' three times alongside the archetypal ordinary names 'Eva Smiths and John Smiths' transforms one offstage victim into the entire British working class — making the play an urgent appeal to 1945 society rather than a narrow Brumley crime story. A common closed-book trap is paraphrasing loosely ('thousands of workers') instead of recalling Priestley's exact polysyndetic expansion.",
+          "Repeating 'millions' three times alongside the archetypal ordinary names 'Eva Smiths and John Smiths' transforms one offstage victim into the entire British working class — making the play an urgent appeal to 1945 society rather than a narrow Brumley crime story. A common exam trap is paraphrasing loosely ('thousands of workers') instead of recalling Priestley's exact polysyndetic expansion.",
         difficulty: "warmup",
         guideRef: "inspector-goole-mouthpiece-ending",
         hints: [
@@ -2242,20 +2242,20 @@ export const mcqPapers: Paper[] = [
           "How does the exam format of **Edexcel 4ET1 Paper 2 Section A** (*An Inspector Calls*) work?",
         options: [
           "Edexcel prints a full two-page Act 2 extract on the question paper and restricts candidates to analysing that scene alone",
-          "Edexcel allows candidates to bring an unannotated copy of Priestley's play script into the exam room as an open-book assessment",
+          "Edexcel bans every copy of Priestley's play from the exam room, so the essay must be written entirely from memory as a closed-book paper",
           "Edexcel replaces the essay with fifteen short-answer historical context questions worth two marks each on Edwardian Britain",
-          "Edexcel is a closed-book whole-text essay with no printed extract, requiring memorised micro-quotations across Acts 1, 2, and 3",
+          "Edexcel sets an open-book whole-text essay with no printed extract, rewarding crisp micro-quotations drawn from Acts 1, 2, and 3",
         ],
         answerIndex: 3,
         explanation:
-          "On Edexcel 4ET1 Paper 2 Section A, candidates choose one of two closed-book whole-text essay titles (30 marks: 15 AO1 + 15 AO2) with zero printed extract — making short memorised micro-quotations and Act 1–3 structural coverage essential. A common exam mistake is revising only one act or expecting a printed passage on the question paper.",
+          "On Edexcel 4ET1 Paper 2 Section A, candidates choose one of two whole-text essay titles (30 marks: 15 AO1 + 15 AO2) with zero printed extract. Paper 2 is open book (a clean copy of the play is allowed), but there is no time to hunt for lines — so short, well-known micro-quotations and Act 1–3 structural coverage remain essential. A common exam mistake is revising only one act, expecting a printed passage on the question paper, or assuming the paper is closed book (only Paper 1 is).",
         difficulty: "warmup",
         guideRef: "edwardian-1912-vs-1945-irony",
         hints: [
           "Recall why the guide emphasizes learning crisp 3–6 word micro-quotations across all three acts.",
-          "Check whether Edexcel 4ET1 Paper 2 Section A gives you a printed scene or requires whole-text recall.",
+          "Check whether Edexcel 4ET1 Paper 2 Section A gives you a printed scene or a whole-text question, and whether a clean copy of the play is allowed.",
         ],
-        strategy: "Prepare specifically for Edexcel 4ET1 closed-book format",
+        strategy: "Prepare specifically for the Edexcel 4ET1 Paper 2 open-book, no-extract format",
       },
       {
         kind: "mcq",
@@ -2468,7 +2468,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Moving from the childish diminutive 'mummy' to the mature, forceful 'Mother' — paired with repeated panicked imperatives ('stop — stop!') fractured by em-dashes — charts Sheila's accelerated coming-of-age and inversion of parent-child wisdom. Zooming onto single-word register shifts ('mummy' → 'Mother') is classic Grade-9 closed-book AO2.",
+          "Moving from the childish diminutive 'mummy' to the mature, forceful 'Mother' — paired with repeated panicked imperatives ('stop — stop!') fractured by em-dashes — charts Sheila's accelerated coming-of-age and inversion of parent-child wisdom. Zooming onto single-word register shifts ('mummy' → 'Mother') is classic Grade-9 AO2.",
         difficulty: "core",
         guideRef: "generational-divide-sheila-eric",
         hints: [
@@ -2613,7 +2613,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "lit-inspector-calls-m6-q18",
         question:
-          "Which three-step paragraph sequence — summarised by the mnemonic **ACT-CRAFT-AIM** — produces the highest-scoring closed-book Edexcel 4ET1 essay paragraphs?",
+          "Which three-step paragraph sequence — summarised by the mnemonic **ACT-CRAFT-AIM** — produces the highest-scoring Edexcel 4ET1 essay paragraphs?",
         options: [
           "Pinpoint where in the 3-act structure the moment sits → zoom onto embedded micro-quotes and AO2 stagecraft/irony → evaluate Priestley's socialist purpose for his 1945 audience",
           "Summarise the whole act plot chronologically → copy out long memorised monologues → conclude with a standalone history paragraph on the 1912 Coal Strike",

@@ -552,7 +552,7 @@ export const practice: TopicPractice = {
           question:
             "Task: *Write the opening salutation, introductory paragraph, and closing sign-off of a formal letter to your named headteacher, Mrs Alverez, proposing that the school canteen eliminate single-use plastic cutlery.*",
           modelAnswer:
-            "Dear Mrs Alverez,\n\nEvery lunchtime our dining hall discards hundreds of brittle plastic forks after ten minutes of use — a habit out of step with our school's proud environmental ethos. Were we to invest in durable stainless-steel cutlery alongside a simple return tray, our campus would slash daily waste while modelling responsible stewardship for every year group.\n\nYours sincerely,\nVanishree Menon",
+            "Dear Mrs Alverez,\n\nEvery lunchtime our dining hall discards hundreds of brittle plastic forks after ten minutes of use — a habit out of step with our school's proud environmental ethos. Were we to invest in durable stainless-steel cutlery alongside a simple return tray, our campus would slash daily waste while modelling responsible stewardship for every year group.\n\nYours sincerely,\nPriya Menon",
           markScheme: [
             {
               point: "Uses accurate named salutation ('Dear Mrs Alverez,')",
@@ -1330,7 +1330,7 @@ export const practice: TopicPractice = {
       question:
         "Write the **final 5-sentence peroration (closing paragraph) and sign-off** of a **formal letter to an unnamed Chief Planning Officer** (*opened earlier with 'Dear Sir or Madam,'*) opposing the demolition of a historic municipal market hall to build luxury flats. Include a **steelman concession**, **chiasmus or antithesis**, a **controlled short sentence**, and the **exact matching formal sign-off**.",
       modelAnswer:
-        "Admittedly, every growing borough must expand housing stock, and derelict brownfield sites across our ring road cry out for sensible regeneration. Yet levelling a thriving century-old market hall does not cure a housing shortage; it strips modest family traders of their livelihood to build investment apartments most locals can never afford. Once Victorian ironwork falls beneath the wrecking ball, no developer's plaque brings back its soul. Heritage lost is never regained. I urge your committee to reject this application.\n\nYours faithfully,\nVanishree Menon",
+        "Admittedly, every growing borough must expand housing stock, and derelict brownfield sites across our ring road cry out for sensible regeneration. Yet levelling a thriving century-old market hall does not cure a housing shortage; it strips modest family traders of their livelihood to build investment apartments most locals can never afford. Once Victorian ironwork falls beneath the wrecking ball, no developer's plaque brings back its soul. Heritage lost is never regained. I urge your committee to reject this application.\n\nYours faithfully,\nPriya Menon",
       markScheme: [
         {
           point: "Includes a fair steelman concession acknowledging housing demand ('Admittedly...', 'Granted...')",

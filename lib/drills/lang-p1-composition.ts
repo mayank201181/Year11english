@@ -633,7 +633,7 @@ const ARCH_T1: readonly CompCase[] = [
     clue: "5-letter noun (starting with 'm') for a recurring symbolic object unifying a story",
     answer: ["motif"],
     display: "motif",
-    why: "A recurring **motif** binds a 45-minute narrative without needing melodramatic plot twists.",
+    why: "A recurring **motif** binds a 60-minute narrative without needing melodramatic plot twists.",
   },
   {
     sample: "Does constant notification traffic make us better informed? Hardly: noise drowns reflection.",

@@ -108,11 +108,11 @@ export const guide: TopicGuide = {
       heading: "Cyclical framing, motifs & tight narrative arcs",
       discovery: {
         problem:
-          "Candidate X plans a 45-minute narrative essay: *A teenager discovers a secret map → flies to Cairo → survives a helicopter crash → solves an ancient curse → wakes up in bed realising it was all a dream.* Candidate Y writes **500 words set entirely during a twelve-minute piano recital** where a chipped metronome echoes a quarrel with her estranged brother. Who scores Grade 9, and why?",
+          "Candidate X plans a 60-minute narrative essay: *A teenager discovers a secret map → flies to Cairo → survives a helicopter crash → solves an ancient curse → wakes up in bed realising it was all a dream.* Candidate Y writes **500 words set entirely during a twelve-minute piano recital** where a chipped metronome echoes a quarrel with her estranged brother. Who scores Grade 9, and why?",
         idea:
           "Candidate X's **5-twist blockbuster** collapses into rushed *'and then… and then…'* summary capped off by the **examiner-hated 'it was all a dream' cliché**. Candidate Y restricts **scope** (1 character, 1–2 settings, 12 minutes of real time + 1 short flashback) so every line drips with psychological depth, sensory craft, and **motif resonance**.",
       },
-      body: `In 45 minutes you are writing a **literary micro-story (500–650 words)**, **not** a Netflix season! Top-band narratives obey the **Rule of One**: **one core protagonist, one central emotional tension, one 15-minute window of real time**, enriched by one brief **analepsis (flashback)** and a **recurring object motif**.
+      body: `In about an hour you are writing a **literary micro-story (500–650 words)**, **not** a Netflix season! Top-band narratives obey the **Rule of One**: **one core protagonist, one central emotional tension, one 15-minute window of real time**, enriched by one brief **analepsis (flashback)** and a **recurring object motif**.
 
 ### The 4-Stage Grade-9 Micro-Narrative Blueprint (ARC-4)
 
@@ -127,7 +127,7 @@ export const guide: TopicGuide = {
 - **Grade-9 Cyclical Upgrade:** *"On the hallway table lay the brass latchkey — no longer a cold weight anchoring me to my father's silence, but light enough, at last, to leave behind beside the unlatched door."*`,
       diagram: `<svg viewBox="0 0 560 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circular narrative diagram showing Motif Planted in In Medias Res Opening, Brief Flashback Backstory, Quiet Psychological Climax, and Transformed Motif Return">
   <rect width="560" height="200" rx="14" fill="#fdf4ff"/>
-  <text x="22" y="26" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#701a75">TIGHT 45-MINUTE NARRATIVE: THE TRANSFORMED CYCLICAL LOOP</text>
+  <text x="22" y="26" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#701a75">TIGHT 60-MINUTE NARRATIVE: THE TRANSFORMED CYCLICAL LOOP</text>
   <circle cx="135" cy="112" r="66" fill="none" stroke="#a21caf" stroke-width="3" stroke-dasharray="6 4"/>
   <circle cx="135" cy="46" r="14" fill="#86198f"/>
   <text x="135" y="50" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="800" fill="#ffffff">1</text>
@@ -478,7 +478,7 @@ Reserve the **final 5 minutes** of Section B strictly for the **PACE Audit**:
       },
       {
         front: "Why do 5-plot-twist exam stories fail to reach Grade 9?",
-        back: "In 45 minutes (~550 words), multi-event plots collapse into rushed *'and then…'* summary with zero room for sensory depth, interiority, or rhythmic craft.",
+        back: "In about an hour (~550 words), multi-event plots collapse into rushed *'and then…'* summary with zero room for sensory depth, interiority, or rhythmic craft.",
       },
       {
         front: "What is the Rule of One for Paper 1B narratives?",
@@ -530,7 +530,7 @@ Reserve the **final 5 minutes** of Section B strictly for the **PACE Audit**:
     ],
     misconceptions: [
       {
-        wrong: "Packing five dramatic plot twists, explosions, or murders into a 45-minute narrative to make it 'exciting'.",
+        wrong: "Packing five dramatic plot twists, explosions, or murders into a 60-minute narrative to make it 'exciting'.",
         right: "High drama without interiority reads like a comic strip; a quiet 12-minute human dilemma crafted with sensory precision scores Grade 9.",
       },
       {
@@ -608,7 +608,7 @@ Reserve the **final 5 minutes** of Section B strictly for the **PACE Audit**:
         url: "https://www.youtube.com/results?search_query=igcse+gcse+english+language+grade+9+descriptive+writing+camera+zoom",
       },
       {
-        title: "How to Structure a Grade 9 Narrative in 45 Minutes (Cyclical Motifs)",
+        title: "How to Structure a Grade 9 Narrative in 60 Minutes (Cyclical Motifs)",
         channel: "First Rate Tutors / Mr Bruff",
         url: "https://www.youtube.com/results?search_query=gcse+igcse+narrative+writing+grade+9+cyclical+structure+motif",
       },
@@ -627,7 +627,7 @@ Reserve the **final 5 minutes** of Section B strictly for the **PACE Audit**:
       {
         name: "ARC-4 Micro-Narrative Loop",
         formula: "In Medias Res + Motif → Brief Analepsis → Quiet Fulcrum Choice → Transformed Motif Return",
-        note: "Fits a literary Grade-9 story comfortably inside 45 minutes.",
+        note: "Fits a literary Grade-9 story comfortably inside the hour.",
       },
       {
         name: "Comma-Splice Cure Trio",

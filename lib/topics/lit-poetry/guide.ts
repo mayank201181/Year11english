@@ -222,7 +222,7 @@ export const guide: TopicGuide = {
 | ***Sonnet 116*** — **William Shakespeare** | **Shakespearean sonnet**: 14 lines of **iambic pentameter** (**ABAB CDCD EFEF GG**); 3 quatrains + clinching **heroic couplet** | Polyptoton *"love is not love / Which alters when it alteration finds"*; navigational metaphors *"an ever-fixed mark"* & *"star to every wand'ring bark"*; personified reaper *"Love's not Time's fool... bending sickle's compass"*; final wager *"I never writ, nor no man ever loved."* |
 | ***La Belle Dame sans Merci*** — **John Keats** | **12 ballad quatrains** (**ABCB**); 3 lines of **iambic tetrameter** + truncated **dimeter/trimeter** 4th line; **frame dialogue** + cyclical ending | Autumnal **pathetic fallacy** *"The sedge has wither'd from the lake, / And no birds sing"*; floral death emblems *"lily on thy brow"* & *"fading rose"*; archaic thralldom *"La Belle Dame sans Merci / Thee hath in thrall!"*; warning dream *"starved lips in the gloam"*; *"Alone and palely loitering"* |
 | ***Piano*** — **D.H. Lawrence** | **3 quatrains** in **AABB rhyming couplets**; rolling anapaestic/dactylic cadence mimicking musical swell | Present/past pull *"Taking me back down the vista of years"*; **onomatopoeia** *"boom of the tingling strings"*; treacherous personification *"insidious mastery of song / Betrays me back"*; final surrender *"flood of remembrance, I weep like a child for the past."* |
-| ***Poem at Thirty-Nine*** — **Alice Walker** | **7 free-verse stanzas** with short enjambed lines; structural **refrain shift** (*period -> exclamation mark*) | Opening regret *"How I miss my father."* & *"tired / when I was / born"*; practical legacy *"deposit slips and checks"*; honest warmth *"telling the truth / did not always mean / a beating"*; **volta** *"How I miss my father!"*; *"dancing / in a yoga meditation"*; *"seasoning none of my life / the same way twice"* |
+| ***Poem at Thirty-Nine*** — **Alice Walker** | **6 free-verse stanzas** with short enjambed lines; structural **refrain shift** (*period -> exclamation mark*) | Opening regret *"How I miss my father."* & *"tired / when I was / born"*; practical legacy *"deposit slips and checks"*; honest warmth *"telling the truth / did not always mean / a beating"*; **volta** *"How I miss my father!"*; *"dancing / in a yoga meditation"*; *"seasoning none of my life / the same way twice"* |
 | ***Do not go gentle into that good night*** — **Dylan Thomas** | **19-line villanelle**: 5 **ABA** tercets + closing **ABAA** quatrain in **iambic pentameter** locked around **twin refrains** | Imperative refrains *"Do not go gentle into that good night"* & **epizeuxis** *"Rage, rage against the dying of the light"*; four archetypes (*"wise"*, *"good"*, *"wild"*, *"grave"* men); **oxymoron** *"blinding sight"* & *"Curse, bless, me now with your fierce tears, I pray."* |
 | ***Remember*** — **Christina Rossetti** | **Petrarchan sonnet**: **octave** (**ABBAABBA**) pleading for memory + **sestet** (**CDDECE**) pivoted by **line-9 volta** of selfless release | Euphemistic death *"gone far away into the silent land"*; liminal hesitation *"Nor I half turn to go yet turning stay"*; **anaphora** of *"Remember"* inverted at **volta**: *"Yet if you should forget me for a while"*; antithesis *"Better by far you should forget and smile / Than that you should remember and be sad."* |
 | ***Hide and Seek*** — **Vernon Scannell** | **Single un-stanzaed 27-line block** (claustrophobic toolshed); **2nd-person imperative** (*\"you\"*) turning play into existential isolation | Excited imperatives *\"Call out. Call loud\"*; coastal simile *\"smell like the seaside\"*, *\"salty dark\"*; clipped tension *\"Don't breathe. Don't move. Stay dumb.\"*; eerie **pathetic fallacy** volta *\"The darkening garden watches. Nothing stirs.\"* -> *\"Yes, here you are. But where are they who sought you?\"* |`,
@@ -468,7 +468,7 @@ Spend **7 minutes annotating** across four rapid passes, then **28 minutes writi
         "Examiners report that candidates often ignore **form and structure** on Unseen Poetry; dedicating one full paragraph or weave to **stanza shape, volta, caesura and enjambment** places you straight into the top band.",
       strategies: [
         "Use **SMILE** as your rapid checklist before finishing: **S**tructure/volta, **M**eaning/tone shift, **I**magery/semantic fields, **L**anguage/verbs, **E**ffect on reader.",
-        "Budget time ruthlessly on Paper 1 Sections A and B: **35 minutes** for Unseen (20 marks) and **45–50 minutes** for Anthology Comparison (30 marks).",
+        "Budget time ruthlessly on Paper 1 Sections A and B: **35 minutes** for Unseen (20 marks) and **40 minutes** for Anthology Comparison (30 marks).",
       ],
     },
   ],
@@ -572,7 +572,7 @@ Spend **7 minutes annotating** across four rapid passes, then **28 minutes writi
       },
     ],
     examMistakes: [
-      "Spending 55 minutes on the 20-mark Unseen poem and leaving only 20 minutes for the **30-mark** Anthology Comparison (stick strictly to **35 mins / 45–50 mins**!).",
+      "Spending 55 minutes on the 20-mark Unseen poem and leaving only 20 minutes for the **30-mark** Anthology Comparison (stick strictly to **35 mins / 40 mins**!).",
       "Comparing only **ideas/themes** ('Both poems are about death') without comparing **poetic methods** (e.g. Petrarchan sonnet vs ballad quatrains).",
       "Naming fancy terminology ('asyndetic parataxis', 'sibilance') without explaining **how** it shapes emotion or meaning (*technique-spotting* caps at Band 2–3).",
       "Choosing a weak companion poem that shares neither theme nor productive contrast when a classic pairing (*Half-past Two* + *Hide and Seek*, *War Photographer* + *Prayer Before Birth*) was available.",
@@ -691,7 +691,7 @@ Spend **7 minutes annotating** across four rapid passes, then **28 minutes writi
       {
         name: "10. Poem at Thirty-Nine (Alice Walker)",
         formula: "\"How I miss my father!... seasoning none of my life / the same way twice\"",
-        note: "7 free-verse stanzas; punctuation shift (. -> !) marks healing paternal legacy.",
+        note: "6 free-verse stanzas; punctuation shift (. -> !) marks healing paternal legacy.",
       },
       {
         name: "11. War Photographer (Carol Ann Duffy)",

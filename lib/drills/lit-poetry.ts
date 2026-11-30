@@ -609,7 +609,7 @@ export const drills: Drill[] = [
         };
       }
       return {
-        prompt: `Name the primary **poetic or stanza form** of **${entry.poet}'s *${entry.title}***:\n\n> ${quote}\n\n*(Clue: ${entry.craftNote.replace(new RegExp(entry.form, "gi"), "_____")})*`,
+        prompt: `Name the primary **poetic or stanza form** of **${entry.poet}'s *${entry.title}***:\n\n> ${quote}\n\n*(Clue: ${entry.craftNote.replace(new RegExp(entry.form.replace(/[ -]/g, "[ -]"), "gi"), "_____")})*`,
         answer: {
           type: "text",
           accept: entry.acceptForm,

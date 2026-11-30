@@ -1167,13 +1167,13 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "lit-of-mice-and-men-ch-q04",
       question:
-        "In Section 3, what is the exact surname of the former ranch worker (**Bill ___**) whose letter printed in *Western Magazine* delights Whit?",
+        "In Section 3, what is the exact surname of the former ranch worker (**Bill ___**) whose letter printed in a pulp Western magazine delights Whit?",
       answer: { type: "text", accept: ["Tenner", "Bill Tenner"] },
       traps: [
         {
           spec: { type: "text", accept: ["Andy Cushman", "Cushman", "Whitey", "Smitty"] },
           feedback:
-            "Andy Cushman, Whitey and Smitty are other former figures mentioned in bunkhouse gossip; the *Western Magazine* letter writer is Bill Tenner.",
+            "Andy Cushman, Whitey and Smitty are other former figures mentioned in bunkhouse gossip; the pulp-magazine letter writer is Bill Tenner.",
         },
       ],
       solution: [

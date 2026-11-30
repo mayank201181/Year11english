@@ -245,7 +245,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "lit-of-mice-and-men-p3-q08",
         question:
-          "Examine how Steinbeck uses minor bunkhouse anecdotes — **Whitey abruptly quitting** (`'just quit, the way a guy will'`) and **Whit's excitement over Bill Tenner's *Western Magazine* letter** — to expose powerlessness and escapism among 1930s bindle-stiffs (**AO1 + AO4**). [4 marks]",
+          "Examine how Steinbeck uses minor bunkhouse anecdotes — **Whitey abruptly quitting** (`'just quit, the way a guy will'`) and **Whit's excitement over Bill Tenner's pulp-magazine letter** — to expose powerlessness and escapism among 1930s bindle-stiffs (**AO1 + AO4**). [4 marks]",
         marks: 4,
         modelAnswer:
           "Even through brief off-stage vignettes, Steinbeck anatomises the quiet desperation of Depression migrant life. Fastidious blacksmith Whitey dressed cleanly on Sundays despite having nowhere to go, then walked away over petty food complaints — revealing that workers stripped of unions or land ownership possessed only one hollow illusion of agency: trading one identical ranch for the next. Similarly, Whit's awe at seeing former crewmate Bill Tenner's name in a ten-cent pulp magazine exposes how fiercely anonymous itinerant men craved fleeting permanence and romantic cowboy escapism amid monotonous barley bucking.",

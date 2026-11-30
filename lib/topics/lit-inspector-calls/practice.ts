@@ -199,7 +199,7 @@ export const practice: TopicPractice = {
         "The biblical phrase compares individuals in society to limbs/parts belonging to a single organism.",
         "Starts with 'm' (seven letters, plural).",
       ],
-      strategy: "Recall exact closed-book micro-quotations",
+      strategy: "Recall exact micro-quotations",
     },
     {
       kind: "mcq",

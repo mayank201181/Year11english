@@ -446,7 +446,7 @@ export const SHORTS: ShortClip[] = [
     "index": 1,
     "totalInTopic": 4,
     "title": "Five Twists And Zero Marks — Cold Open & Hook",
-    "summary": "Listen to my forty-five-minute story plan for Section B!",
+    "summary": "Listen to my sixty-minute story plan for Section B!",
     "startSec": 1.0,
     "endSec": 96.0,
     "durationSec": 95.0,
@@ -456,7 +456,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 0.22,
         "who": "Vanishree",
-        "text": "Listen to my forty-five-minute story plan for Section B!"
+        "text": "Listen to my sixty-minute story plan for Section B!"
       },
       {
         "t": 3.81,
@@ -481,7 +481,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 16.88,
         "who": "Mum",
-        "text": "In forty-five minutes? How on earth do you resolve that?"
+        "text": "In sixty minutes? How on earth do you resolve that?"
       },
       {
         "t": 20.35,
@@ -686,7 +686,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 30.41,
         "who": "Quill",
-        "text": "Cure it with our punctuation quartet: a semicolon for poised balance, a colon after a complete clause for a reveal, or paired dashes!"
+        "text": "Cure it with our punctuation quartet: a full stop, a semicolon for poised balance, a colon after a complete clause for a reveal, or a single dash!"
       },
       {
         "t": 39.38,
@@ -786,7 +786,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 62.07,
         "who": "Vanishree",
-        "text": "Five minutes five-box plan, thirty-five minutes crafting five hundred and fifty words, five minutes PACE audit."
+        "text": "Ten minutes five-box plan, forty-five minutes crafting five hundred and fifty words, five minutes PACE audit."
       },
       {
         "t": 69.29,
@@ -1251,7 +1251,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 83.8,
         "who": "Mum",
-        "text": "And keep fifty-five minutes clear for Section B, where you transform those facts into your own rhetoric!"
+        "text": "And keep sixty minutes clear for Section B, where you transform those facts into your own rhetoric!"
       },
       {
         "t": 89.51,
@@ -1316,7 +1316,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 36.98,
         "who": "Quill",
-        "text": "You paired Dear Sir with Yours sincerely, cited an exam insert, stuffed twin adjectives, and spliced a comma!"
+        "text": "You paired Dear Sir with Yours sincerely, cited an exam insert, stuffed synonym adjectives, and spliced a comma!"
       },
       {
         "t": 50.08,
@@ -1536,7 +1536,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 5.7,
         "who": "Ms Lim",
-        "text": "Replace twin adjectives with an escalating tricolon that widens the lens: it narrows a pupil's curiosity, weakens our schools, and rations opportunity."
+        "text": "Replace stacked synonyms with an escalating tricolon that widens the lens: it narrows a pupil's curiosity, weakens our schools, and rations opportunity."
       },
       {
         "t": 15.88,
@@ -1856,7 +1856,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 27.41,
         "who": "Quill",
-        "text": "Sublime! Five quoted words unlocking twenty marks of context."
+        "text": "Sublime! Seven quoted words unlocking twenty marks of context."
       },
       {
         "t": 32.57,
@@ -3276,7 +3276,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 38.56,
         "who": "Quill",
-        "text": "Watch the clock too: thirty-five minutes on Unseen, leaving forty-five to fifty minutes for Anthology Comparison."
+        "text": "Watch the clock too: thirty-five minutes on Unseen and forty on Anthology Comparison, leaving forty-five for the forty-mark prose essay."
       },
       {
         "t": 66.55,
