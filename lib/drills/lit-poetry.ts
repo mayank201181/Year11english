@@ -124,7 +124,7 @@ const ANTHOLOGY: readonly AnthologyEntry[] = [
       "\"Don't breathe. Don't move. Stay dumb. Hide in your blindness.\"",
       "\"The darkening garden watches. Nothing stirs. / The bushes hold their breath; the sun is gone. / Yes, here you are. But where are they who sought you?\"",
     ],
-    craftNote: "Single claustrophobic 27-line stanza block in second-person imperatives pivoting from childhood glee to isolation.",
+    craftNote: "A single stanza of 27 claustrophobic lines in second-person imperatives pivoting from childhood glee to isolation.",
   },
   {
     title: "Sonnet 116",

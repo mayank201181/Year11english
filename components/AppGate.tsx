@@ -7,6 +7,10 @@ import { AuthGate } from "./AuthGate";
 import { ProfilePicker } from "./ProfilePicker";
 import { SiteHeader, MobileNav } from "./SiteHeader";
 import { ErrorBoundary } from "./ErrorBoundary";
+import { NameGate } from "./NameGate";
+
+/** Repo name, reported with the visit log. */
+const APP_NAME = "Year11english";
 
 function Loading() {
   return (
@@ -56,7 +60,14 @@ export function AppGate({ children }: { children: ReactNode }) {
   else body = children;
   const showChrome = status === "ready" || (status === "no-profile" && parentRoute);
   return (
-    <>
+    <NameGate
+      app={APP_NAME}
+      fallback={
+        <main className="mx-auto w-full max-w-5xl px-4 pt-4 pb-12">
+          <Loading />
+        </main>
+      }
+    >
       {showChrome ? (
         <ErrorBoundary silent>
           <SiteHeader />
@@ -91,6 +102,6 @@ export function AppGate({ children }: { children: ReactNode }) {
           </div>
         </div>
       ) : null}
-    </>
+    </NameGate>
   );
 }
