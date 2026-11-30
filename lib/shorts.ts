@@ -706,7 +706,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 53.16,
         "who": "Vanishree",
-        "text": "Ha! Walking clocks! What about cramming giant thesaurus adjectives onto every noun?"
+        "text": "Ha! Dripping clocks! What about cramming giant thesaurus adjectives onto every noun?"
       },
       {
         "t": 58.69,
@@ -1766,12 +1766,12 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 35.41,
         "who": "Quill",
-        "text": "This is Literature Paper One Section B, not a tractor manual!"
+        "text": "This is Literature Paper One Section C, not a tractor manual!"
       },
       {
         "t": 45.69,
         "who": "Vanishree",
-        "text": "Thank goodness you poofed in, Quill. Paper One Section B is completely closed-book, right?"
+        "text": "Thank goodness you poofed in, Quill. Paper One Section C is completely closed-book, right?"
       },
       {
         "t": 51.12,
@@ -2281,7 +2281,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 70.4,
         "who": "Vanishree",
-        "text": "Since Paper Two is closed book with no extract, how do I win top marks for dramatic craft?"
+        "text": "Since Paper Two is open book but prints no extract, how do I win top marks for dramatic craft?"
       },
       {
         "t": 76.3,
@@ -2966,17 +2966,17 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 36.94,
         "who": "Ms Lim",
-        "text": "Let us clear the fog on Paper One Section A, Vanishree."
+        "text": "Let us clear the fog on Paper One Sections A and B, Vanishree."
       },
       {
         "t": 40.51,
         "who": "Ms Lim",
-        "text": "Part One is Unseen Modern Poetry, testing pure craft."
+        "text": "Section A is Unseen Modern Poetry, testing pure craft."
       },
       {
         "t": 44.55,
         "who": "Ms Lim",
-        "text": "Part Two compares two of your sixteen Anthology poems on craft and comparison — zero context marks!"
+        "text": "Section B compares two of your sixteen Anthology poems on craft and comparison — zero context marks!"
       },
       {
         "t": 51.49,
@@ -3166,7 +3166,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 35.34,
         "who": "Dad",
-        "text": "Four left!"
+        "text": "Four more for now!"
       },
       {
         "t": 35.99,
@@ -3201,7 +3201,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 94.08,
         "who": "Vanishree",
-        "text": "All sixteen Anthology poems locked into woven pairs!"
+        "text": "Fourteen of sixteen Anthology poems paired; Half-caste and Do not go gentle into that good night still need partners!"
       },
       {
         "t": 97.49,

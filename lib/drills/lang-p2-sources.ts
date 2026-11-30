@@ -122,7 +122,7 @@ const TONE_BANK: ToneEntry[] = [
       "disarmingly candid about the speaker's own foolishness",
     ],
     quotes: [
-      { ctx: "an amateur Cycling memoir", q: "Clad in aerodynamic Lycra worthy of the Tour de France, I was effortlessly overtaken on the hill by a postman eating a pasty." },
+      { ctx: "an amateur cycling memoir", q: "Clad in aerodynamic Lycra worthy of the Tour de France, I was effortlessly overtaken on the hill by a postman eating a pasty." },
       { ctx: "a sourdough baking column", q: "My artisanal loaf emerged from the oven possessing the exact density, colour, and chewability of a Victorian paving brick." },
       { ctx: "a camping travelogue", q: "Ten minutes after boasting of my wilderness instincts, I pitched our tent backwards in a nettle patch." },
     ],

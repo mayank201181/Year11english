@@ -145,7 +145,7 @@ const TRIAD_SCENARIOS: readonly TriadScenario[] = [
     trap: "ethos",
     trapWhy: "Rather than citing credentials (ethos) or ratios (logos), this concrete human micro-scene evokes empathy and moral urgency (pathos).",
     templates: [
-      (t, n) => `"Picture an eleven-year-old Doing homework under a stairwell bulb at ${n} p.m. because ${t} padlocked the only quiet desk on her street."`,
+      (t, n) => `"Picture an eleven-year-old doing homework under a stairwell bulb for ${n} nights running because ${t} padlocked the only quiet desk on her street."`,
       (t, n) => `"For an elderly widower living ${n} floors up, ${t} is not a line item on a spreadsheet; it is the silence of three unbroken days without a human voice."`,
       (t, n) => `"Watch ${n} soaked night-shift cleaners waiting beneath a dark shelter in November rain, and ask yourself whom ${t} truly leaves behind."`,
       (t, n) => `"When ${n} pairs of scuffed choir shoes sit boxed in a locked storeroom after ${t}, a school loses the heartbeat that made Monday mornings bearable."`,
@@ -260,7 +260,7 @@ const PUNCT_MOVES: readonly PunctMove[] = [
     trap: "run-on sentence",
     trapFeedback: "More specifically than a fused run-on, joining two standalone clauses with a comma alone is a 'comma splice'.",
     prompt: (t, n) =>
-      `Identify the exact two-word punctuation error in this draft sentence (${n} words):\n\n*"Consultations on ${t} closed last Friday, residents were never shown the costings."*`,
+      `Identify the exact two-word punctuation error in this draft sentence:\n\n*"Consultations on ${t} closed last Friday, residents were never shown the costings."*`,
     explain: "Two complete independent clauses joined by a comma alone with no conjunction commit a **comma splice**.",
   },
   {
@@ -270,7 +270,7 @@ const PUNCT_MOVES: readonly PunctMove[] = [
     trapFeedback: "A semicolon balances two parallel clauses; to spotlight a blunt short verdict or explanation that unpacks the preceding clause, use a 'colon'.",
     prompt: (t, n) =>
       `Which single punctuation mark best replaces **[?]** after this complete clause to spotlight the three-word verdict?\n\n*"After ${n} months of trials on ${t}, the audit reached one inescapable verdict **[?]** austerity cost double."*`,
-    explain: "A **colon** follows a complete main clause to spotlight a Dramatic reveal, verdict, or explanation.",
+    explain: "A **colon** follows a complete main clause to spotlight a dramatic reveal, verdict, or explanation.",
   },
   {
     answer: "semicolon",

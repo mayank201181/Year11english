@@ -3,7 +3,7 @@ import type { TopicExtras } from "../types.ts";
 export const extras: TopicExtras = {
   hook: "Why did William Blake engrave a glowing tiger on copper plates with acid — and how can thirty-two lines of Rudyard Kipling fit inside one single grammatical sentence?",
   didYouKnow: [
-    "Rudyard Kipling's 'If—' (1895) was regularly voted Britain's favourite poem in BBC polls, and its famous twin lines 'If you can meet with Triumph and Disaster / And treat those two impostors just the same' are carved above the players' entrance to Centre Court at Wimbledon!",
+    "Rudyard Kipling's 'If—' (written c. 1895, published 1910) was regularly voted Britain's favourite poem in BBC polls, and its famous twin lines 'If you can meet with Triumph and Disaster / And treat those two impostors just the same' are carved above the players' entrance to Centre Court at Wimbledon!",
     "William Blake was a master printmaker as well as a poet: he etched 'The Tyger' backward onto copper plates in 1794 for 'Songs of Experience' and hand-watercoloured each copy alongside his wife Catherine.",
     "Christina Rossetti wrote 'Remember' in 1849 when she was just eighteen years old — already commanding the intricate Italian Petrarchan rhyme scheme with effortless poise.",
     "U.A. Fanthorpe worked as a schoolteacher and then a hospital receptionist in Bristol before publishing her first poetry collection at forty-nine, sharpening her ear for how institutions ('She', 'schooltime') speak past vulnerable individuals.",
@@ -47,14 +47,14 @@ export const extras: TopicExtras = {
   <rect x="218" y="46" width="184" height="76" rx="8" fill="#f3e8ff" stroke="#d8b4fe"/>
   <text x="310" y="64" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#6b21a8">IDENTITY &amp; GROWTH</text>
   <text x="310" y="82" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#581c87">Search For My Tongue · If—</text>
-  <text x="310" y="98" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#581c87">Poem at Thirty-Nine</text>
+  <text x="310" y="98" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#581c87">Poem at Thirty-Nine · Half-caste</text>
   <rect x="416" y="46" width="184" height="76" rx="8" fill="#dbeafe" stroke="#93c5fd"/>
   <text x="508" y="64" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#1e3a8a">MEMORY &amp; CHILDHOOD</text>
   <text x="508" y="82" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#1e40af">Piano · Poem at Thirty-Nine</text>
   <text x="508" y="98" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#1e40af">Half-past Two · Hide and Seek</text>
   <rect x="90" y="132" width="210" height="74" rx="8" fill="#fce7f3" stroke="#f9a8d4"/>
   <text x="195" y="150" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#9d174d">LOVE, DEVOTION &amp; LOSS</text>
-  <text x="195" y="168" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#831843">Sonnet 116 · Remember</text>
+  <text x="195" y="168" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#831843">Sonnet 116 · Remember · Do not go gentle</text>
   <text x="195" y="184" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#831843">La Belle Dame · My Last Duchess</text>
   <rect x="320" y="132" width="210" height="74" rx="8" fill="#dcfce7" stroke="#86efac"/>
   <text x="425" y="150" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#166534">SUFFERING, WITNESS &amp; AWE</text>

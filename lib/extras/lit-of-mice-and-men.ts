@@ -7,7 +7,7 @@ export const extras: TopicExtras = {
     "Steinbeck's setter puppy Toby chewed the original manuscript into confetti in May 1936. Steinbeck joked in a letter: *'My setter pup, left alone one night, made confetti of about half of my manuscript book. Two months work to do over again... There was no other draft. I was pretty mad, but the poor little fellow may have been acting critically.'*",
     "Steinbeck worked as a real manual labourer on Spreckels Ranch ranches near Salinas in the 1920s, bunking with transient bindle-stiffs and witnessing a gentle, towering farmworker who unexpectedly killed a ranch foreman.",
     "Because Steinbeck engineered *Of Mice and Men* as a six-scene 'play-novelette', playwright George S. Kaufman staged it on Broadway in November 1937 using almost 85% of Steinbeck's prose dialogue untouched — winning the New York Drama Critics' Circle Award over Thornton Wilder's *Our Town*.",
-    "In a 1938 letter coaching Broadway actress Claire Luce on playing Curley's wife, Steinbeck insisted: *'She is not a floozy... if you knew what she has been through, you couldn't condemn her. Nobody ever listened to her.'*",
+    "In a 1938 letter coaching Broadway actress Claire Luce on playing Curley's wife, Steinbeck insisted: *'She is a nice, kind girl and not a floozy'* — adding that anyone who broke down her defences would find a nice, honest person.",
   ],
   activities: [
     {
@@ -21,7 +21,7 @@ export const extras: TopicExtras = {
         "Check against the Study Guide's Formulas & Key Quotes bank and highlight any section where your memory went fuzzy.",
       ],
       maths:
-        "Closed-book Paper 1 Section B rewards distributed whole-text recall (AO1) fused at the sentence level with 1930s context (AO4) — never relying on a single memorised scene.",
+        "Closed-book Paper 1 Section C rewards distributed whole-text recall (AO1) fused at the sentence level with 1930s context (AO4) — never relying on a single memorised scene.",
     },
     {
       title: "Bolt-On Surgical Transplant",

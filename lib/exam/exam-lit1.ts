@@ -117,7 +117,7 @@ export const paper: ExamPaper = {
       "topicId": "lit-poetry",
       "guideRef": "conflict-suffering-blessing-poems",
       "difficulty": "core",
-      "question": "In Imtiaz Dharker's ***Blessing***, the poem opens with the stark two-line stanza:\n\n*\"The skin cracks like a pod. / There never is enough water.\"*\n\nLater, when the municipal pipe bursts, gushing water is metaphorically compared to what precious metal (*\"the rush of fortune\"*)?",
+      "question": "In Imtiaz Dharker's ***Blessing***, the poem opens with the stark two-line stanza:\n\n*\"The skin cracks like a pod. / There never is enough water.\"*\n\nLater, when the municipal pipe bursts, gushing water is metaphorically compared to what precious metal (*\"the sudden rush / of fortune\"*)?",
       "answer": {
         "type": "text",
         "accept": [
@@ -187,7 +187,7 @@ export const paper: ExamPaper = {
       "topicId": "lit-poetry",
       "guideRef": "anthology-comparative-thesis",
       "difficulty": "challenge",
-      "question": "In Edexcel 4ET1 Paper 1 Section A Part 2 (the 30-mark Anthology comparison), which assessment objectives are rewarded by the mark scheme?",
+      "question": "In Edexcel 4ET1 Paper 1 Section B (the 30-mark Anthology comparison), which assessment objectives are rewarded by the mark scheme?",
       "options": [
         "AO1 plot summary only, with zero marks for comparing poetic methods.",
         "AO2 (analysing language, form and structure) and AO3 (exploring links and comparisons between the two poems).",
@@ -195,7 +195,7 @@ export const paper: ExamPaper = {
         "AO5 creative story-writing and AO6 spelling test marks only."
       ],
       "answerIndex": 1,
-      "explanation": "In Pearson Edexcel 4ET1, Section A Part 2 Anthology Poetry Comparison is marked strictly on **AO2** (form, structure, language & effects) and **AO3** (sustained analytical comparison between the two poems) — bolt-on poet biography (AO4) earns **0 marks** here!",
+      "explanation": "In Pearson Edexcel 4ET1, Section B Anthology Poetry comparison is marked strictly on **AO2** (form, structure, language & effects) and **AO3** (sustained analytical comparison between the two poems) — bolt-on poet biography (AO4) earns **0 marks** here!",
       "hints": [
         "Check which AOs apply to Edexcel 4ET1 Anthology comparison versus Prose/Heritage.",
         "Hint: bolt-on poet biography earns ZERO marks in Anthology comparison — it tests method (AO2) + comparison (AO3)!"
@@ -262,9 +262,9 @@ export const paper: ExamPaper = {
       "topicId": "lit-poetry",
       "guideRef": "anthology-comparative-thesis",
       "difficulty": "challenge",
-      "question": "Compare how **fear and vulnerability** are presented through **form and imagery** in these extracts from Louis MacNeice's ***Prayer Before Birth*** and Vernon Scannell's ***Hide and Seek***:\n\n*Prayer Before Birth: \"I am not yet born; O hear me. / Let not the bloodsucking bat or the rat or the stoat or the / club-footed ghoul come near me.\"*\n*Hide and Seek: \"Come out, come out, where ever you are, they've gone? / … The darkening garden watches. Nothing stirs. / The bushes hold their breath; the sun is cold.\"*\n\nWrite one woven comparative paragraph addressing **AO2 and AO3**. [4 marks]",
+      "question": "Compare how **fear and vulnerability** are presented through **form and imagery** in these extracts from Louis MacNeice's ***Prayer Before Birth*** and Vernon Scannell's ***Hide and Seek***:\n\n*Prayer Before Birth: \"I am not yet born; O hear me. / Let not the bloodsucking bat or the rat or the stoat or the / club-footed ghoul come near me.\"*\n*Hide and Seek: \"Out of the shed and call to them: 'I've won! / Here I am! Come and own up I've caught you!' / The darkening garden watches. Nothing stirs. / The bushes hold their breath; the sun is gone.\"*\n\nWrite one woven comparative paragraph addressing **AO2 and AO3**. [4 marks]",
       "marks": 4,
-      "modelAnswer": "Both poets trace an escalating dread of hostile isolation, yet MacNeice voices pre-natal terror against corrupting society whereas Scannell dramatises childhood abandonment from the inside out. MacNeice's liturgical refrain ('I am not yet born') and breathless polysyndetic listing ('or the rat or the stoat') crowd the stanza visually to enact suffocating threat. Conversely, Scannell shifts from playful game imperatives to sinister personification ('darkening garden watches', 'bushes hold their breath') and end-stopped finality ('the sun is cold'), turning a familiar hideout into psychological abandonment.",
+      "modelAnswer": "Both poets trace an escalating dread of hostile isolation, yet MacNeice voices pre-natal terror against corrupting society whereas Scannell dramatises childhood abandonment from the inside out. MacNeice's liturgical refrain ('I am not yet born') and breathless polysyndetic listing ('or the rat or the stoat') crowd the stanza visually to enact suffocating threat. Conversely, Scannell shifts from playful game imperatives to sinister personification ('darkening garden watches', 'bushes hold their breath') and end-stopped finality ('the sun is gone'), turning a familiar hideout into psychological abandonment.",
       "markScheme": [
         {
           "point": "Establishes an integrated AO3 comparative thesis linking both poems' treatment of fear/vulnerability.",
@@ -362,7 +362,7 @@ export const paper: ExamPaper = {
       "topicId": "lit-of-mice-and-men",
       "guideRef": "depression-dust-bowl-context",
       "difficulty": "core",
-      "question": "In Edexcel 4ET1 Paper 1 Section B (*Of Mice and Men*, 40 marks), **AO4 (context)** carries equal weighting alongside AO1. Which student sentence integrates AO4 at a **Grade-9** level rather than falling into the Band-2 bolt-on trap?",
+      "question": "In Edexcel 4ET1 Paper 1 Section C (*Of Mice and Men*, 40 marks), **AO4 (context)** carries equal weighting alongside AO1. Which student sentence integrates AO4 at a **Grade-9** level rather than falling into the Band-2 bolt-on trap?",
       "options": [
         "John Steinbeck was born in 1902 in California, the Wall Street Crash happened on 29 October 1929, and Franklin Roosevelt became President in 1933.",
         "Robert Burns was a famous Scottish farmer who wrote poems in the eighteenth century before tractors existed.",
@@ -382,7 +382,7 @@ export const paper: ExamPaper = {
       "topicId": "lit-of-mice-and-men",
       "guideRef": "george-lennie-american-dream",
       "difficulty": "warmup",
-      "question": "In Section 1 of *Of Mice and Men*, Steinbeck introduces Lennie walking behind George *\"the way a ___ walks, dragging his feet a little\"* and drinking from the green pool *\"snorting into the water like a horse\"*. Fill in the exact animal Steinbeck compares Lennie's heavy walk to.",
+      "question": "In Section 1 of *Of Mice and Men*, Steinbeck introduces Lennie walking behind George *\"dragging his feet a little, the way a ___ drags his paws\"* and drinking from the green pool *\"snorting into the water like a horse\"*. Fill in the exact animal Steinbeck compares Lennie's heavy walk to.",
       "answer": {
         "type": "text",
         "accept": [
@@ -394,7 +394,7 @@ export const paper: ExamPaper = {
       "solution": [
         "Steinbeck writes that Lennie walked *'heavily, dragging his feet a little, the way a **bear** drags his paws'* — zoomorphism foreshadowing Lennie's ungovernable physical strength."
       ],
-      "commonError": "Writing 'dog' (used later for Slim's terrier metaphor and Candy's dog) instead of 'bear' ('drags his paws').",
+      "commonError": "Writing 'dog' (the terrier similes and Candy's dog come later) instead of 'bear' ('drags his paws').",
       "hints": [
         "Think of the heavy wild animal with 'paws': 'the way a ___ drags his paws'."
       ]

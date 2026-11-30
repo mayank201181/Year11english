@@ -4,7 +4,7 @@ export const extras: TopicExtras = {
   hook:
     "Here is a trade secret from senior IGCSE markers: when a candidate writes a 45-minute story about a bank heist, an alien invasion, and waking up in hospital, examiners sigh by line ten. When a candidate writes 520 razor-sharp words about waiting at a rain-swept ferry terminal holding an unopened letter — with one semicolon contrast, one colon reveal, and a transformed cyclical ending — examiners reach straight for the top-band highlighter.",
   didYouKnow: [
-    "Ernest Hemingway famously won a bet by writing an entire emotionally devastating story in **six words** (*'For sale: baby shoes, never worn.'*) — notice the **colon hinge** and **implicit inference** doing 100% of the work!",
+    "Ernest Hemingway is said (the story is probably a legend) to have won a bet by writing an entire emotionally devastating story in **six words** (*'For sale: baby shoes, never worn.'*) — notice the **colon hinge** and **implicit inference** doing 100% of the work!",
     "The human **olfactory bulb** (sense of smell) connects directly to the brain's amygdala and hippocampus (emotion and memory) without passing through the thalamus first — which is why one precise smell detail (*scorched toast, damp wool, chlorine*) triggers stronger reader immersion than five visual adjectives.",
     "In rhetoric from Cicero to modern Supreme Court opinions, *concessio* (**steelmanning** your opponent's best point before pivoting) measurably increases reader trust compared to one-sided persuasion.",
     "Comma splices account for the single highest frequency of punctuation penalties in IGCSE English compositions — mastering the **semicolon** turns your biggest liability into your flashiest Grade-9 flex.",
@@ -39,7 +39,7 @@ export const extras: TopicExtras = {
   bonusDiagrams: [
     {
       title: "Sentence-Opening Wheel: Breaking the 'The / I / He' Trap",
-      svg: `<svg viewBox="0 0 540 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Five-way sentence opening wheel showing Prepositional, Participial, Adverbial, Subordinate, and Appositional openers">
+      svg: `<svg viewBox="0 0 540 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four-way sentence opening wheel showing Prepositional, Present Participle, Past Participle, and Concessive Subordinate openers">
   <rect width="540" height="205" rx="14" fill="#f8fafc"/>
   <circle cx="270" cy="105" r="36" fill="#312e81"/>
   <text x="270" y="102" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="800" fill="#ffffff">ROTATE</text>

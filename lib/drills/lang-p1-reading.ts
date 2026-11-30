@@ -316,7 +316,7 @@ const TONE_T2: readonly TermCase[] = [
   },
   {
     extract: "The developer's 'eco-meadow' turned out to be three plastic planters chained beside an eight-storey car park.",
-    clue: "6-letter noun (starting with 'i', or 5-letter 'irony') — give the 5-letter noun starting with 'i' for sharp incongruity between claim and reality",
+    clue: "5-letter noun (starting with 'i') for sharp incongruity between claim and reality",
     answer: ["irony"],
     display: "irony",
     why: "**Irony** exposes the gulf between greenwashed *'eco-meadow'* marketing and concrete reality.",
@@ -614,7 +614,7 @@ const SYNTAX_T3: readonly TermCase[] = [
     clue: "11-letter Greek term ('ana________') repeating the end-word 'numbness' at the start of the next clause",
     answer: ["anadiplosis"],
     display: "anadiplosis",
-    why: "**Anadiplosis**: lexicalrelay from *'numbness'* to *'numbness'* tracks insidious hypothermia step by step.",
+    why: "**Anadiplosis**: lexical relay from *'numbness'* to *'numbness'* tracks insidious hypothermia step by step.",
   },
 ];
 

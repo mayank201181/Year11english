@@ -8,7 +8,7 @@ export const guide: TopicGuide = {
   summary:
     "Master Pearson Edexcel 4ET1 Paper 2 Section B on Shakespeare's Macbeth — weaving AO1 textual argument, AO2 prosody, imagery and stagecraft, and AO4 Jacobean kingship, witchcraft and equivocation.",
   intro:
-    "On Pearson Edexcel IGCSE English Literature (4ET1) Paper 2 Section B, your **Macbeth** essay is an **open-book** or memorised whole-text argument (check tier/route, always prepare precision micro-quotes!) assessed across **AO1** (assured critical thesis and apt textual references), **AO2** (analysis of Shakespeare's language, verse/prose form and dramatic structure) and **AO4** (relationship between the play and its 1606 Jacobean context). Top-band essays never bolt on a history paragraph about King James I; instead, they treat Shakespeare's stage as an ideological crucible where **regicide** shatters the **Great Chain of Being**, **equivocation** weaponises half-truths, and Macbeth and Lady Macbeth trace a devastating **chiasmic arc** of ambition and psychological disintegration.",
+    "On Pearson Edexcel IGCSE English Literature (4ET1) Paper 2 Section B, your **Macbeth** essay is an **open-book** whole-text argument (a clean copy of the play is allowed in the exam, but still prepare precision micro-quotes!) assessed across **AO1** (assured critical thesis and apt textual references), **AO2** (analysis of Shakespeare's language, verse/prose form and dramatic structure) and **AO4** (relationship between the play and its 1606 Jacobean context). Top-band essays never bolt on a history paragraph about King James I; instead, they treat Shakespeare's stage as an ideological crucible where **regicide** shatters the **Great Chain of Being**, **equivocation** weaponises half-truths, and Macbeth and Lady Macbeth trace a devastating **chiasmic arc** of ambition and psychological disintegration.",
   guide: [
     {
       id: "jacobean-divine-right-witchcraft",
@@ -118,7 +118,7 @@ In classical Aristotelian tragedy, a noble **tragic hero** starts in high esteem
 2. **Act 2 Scene 1 — Hallucinatory threshold**:
    - *\"Is this a dagger which I see before me, / The handle toward my hand?\"*: the interrogative opening and **apostrophe** to an optical illusion (*\"a dagger of the mind, a false creation\"*) dramatise his fractured psyche crossing from loyal Thane to assassin.
 3. **Act 3 Scene 2 & 3.4 — Paranoid tyranny**:
-   - Crowned King yet tormented by Banquo's prophecy (*\"fruitless crown\"*, *\"barren sceptre\"*, 3.1), Macbeth confesses *\"O, full of scorpions is my mind, dear wife!\"* (3.2) — venomousarachnid imagery signaling self-inflicted psychological poison.
+   - Crowned King yet tormented by Banquo's prophecy (*\"fruitless crown\"*, *\"barren sceptre\"*, 3.1), Macbeth confesses *\"O, full of scorpions is my mind, dear wife!\"* (3.2) — venomous arachnid imagery signaling self-inflicted psychological poison.
    - After seeing Banquo's ghost at the banquet (3.4), he crosses the point of no return: *\"I am in blood / Stepp'd in so far that, should I wade no more, / Returning were as tedious as go o'er.\"* Notice the chilling adjective *\"tedious\"* — mass slaughter (including Macduff's innocent family in 4.2) has hardened from moral horror into weary routine.
 4. **Act 5 Scene 5 — Existential nihilism**:
    - Hearing of Lady Macbeth's death, *\"Tomorrow, and tomorrow, and tomorrow, / Creeps in this petty pace from day to day\"* uses **polysyndeton** (*and... and*) and monosyllabic drag to strip time of meaning, culminating in the **metatheatrical** metaphor of life as *\"a poor player\"* and *\"a tale / Told by an idiot, full of sound and fury, / Signifying nothing.\"*`,
@@ -475,7 +475,7 @@ Many candidates analyse only metaphors (language) and forget **dramatic form and
       },
       {
         front: "Contrast Macbeth's and Lady Macbeth's reactions to **blood** in Act 2 Scene 2.",
-        back: "Macbeth speaks cosmic hyperbole (*\"Will all great Neptune's ocean wash this blood\"*), recognising eternal guilt; Lady Macbeth uses hubristic litotes (*\"A little water clears us of this deed\"*), later inverted by *\"perfumes of Arabia\"* (5.1).",
+        back: "Macbeth speaks cosmic hyperbole (*\"Will all great Neptune's ocean wash this blood\"*), recognising eternal guilt; Lady Macbeth uses hubristic understatement (*\"A little water clears us of this deed\"*), later inverted by *\"perfumes of Arabia\"* (5.1).",
       },
       {
         front: "Trace the **clothing / borrowed robes** motif across the play.",
@@ -580,7 +580,7 @@ Many candidates analyse only metaphors (language) and forget **dramatic form and
       {
         title: "King James I's 1605 Gunpowder Plot medal",
         detail:
-          "To commemorate surviving the Gunpowder Plot, James I struck a medal depicting a snake hiding amongst flowers — directly echoed by Lady Macbeth's *\"Look like th' innocent flower, / But be the serpent under't\"* (1.5).",
+          "To commemorate the foiling of the Gunpowder Plot, a medal was struck depicting a snake hiding amongst flowers — directly echoed by Lady Macbeth's *\"Look like th' innocent flower, / But be the serpent under't\"* (1.5).",
         emoji: "🐍",
       },
       {

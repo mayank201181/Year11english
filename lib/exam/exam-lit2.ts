@@ -402,7 +402,7 @@ export const paper: ExamPaper = {
       "topicId": "lit-macbeth",
       "guideRef": "jacobean-divine-right-witchcraft",
       "difficulty": "core",
-      "question": "After Duncan's murder, Lennox and the Old Man report unnatural prodigies in Act 2 Scene 4: darkness at noon, a towering owl killing a falcon, and Duncan's horses eating each other. Which **Jacobean contextual belief (AO4)** explains why regicide triggers chaos in nature?",
+      "question": "After Duncan's murder, Ross and the Old Man report unnatural prodigies in Act 2 Scene 4: darkness in daytime, a mousing owl killing a towering falcon, and Duncan's horses eating each other. Which **Jacobean contextual belief (AO4)** explains why regicide triggers chaos in nature?",
       "options": [
         "Charles Darwin's evolutionary theory of natural selection, proving ruthless predators inevitably displace weaker rulers in Scottish nature.",
         "Early republican political theory, arguing that hereditary kings are mere salaried civil servants whose removal causes only brief confusion.",
@@ -535,7 +535,7 @@ export const paper: ExamPaper = {
       "difficulty": "core",
       "question": "In *An Inspector Calls*, why does **Gerald Croft** occupy a distinct middle position between Sheila/Eric and Mr/Mrs Birling?",
       "options": [
-        "Though younger and momentarily moved by affection for Daisy Renton, his aristocratic privilege as Lord Croft's heir pulls him back into alibi-hunting and offering Sheila the ring as if nothing had happened.",
+        "Though younger and momentarily moved by affection for Daisy Renton, his aristocratic privilege as Sir George Croft's heir pulls him back into alibi-hunting and offering Sheila the ring as if nothing had happened.",
         "Although engaged to a factory owner's daughter, Gerald secretly sympathises with Brumley's working class and helped Eva Smith organise the 1910 wage strike.",
         "Unlike the rest of the Birling household, Gerald never actually encountered Eva Smith or Daisy Renton and stays onstage solely to defend Sheila's reputation.",
         "Gerald bridges the two generations because Act 3 reveals he is Inspector Goole's estranged younger brother, sent to test whether the Birlings deserve to marry into Croft wealth."
@@ -544,7 +544,7 @@ export const paper: ExamPaper = {
       "explanation": "Priestley uses Gerald to show that **class interest can override youth**: unlike Sheila and Eric, Gerald leads the Act 3 detective effort to discredit Goole ('Everything's all right now, Sheila. What about this ring?'), proving entrenched aristocracy resists structural change.",
       "hints": [
         "Notice Gerald's mixed remorse in Act 2 versus his eagerness in Act 3 to prove Goole was a fake and hand back the ring.",
-        "How does Gerald's aristocratic background (Croft Limited) pull him back toward the older Birlings?"
+        "How does Gerald's aristocratic background (Crofts Limited) pull him back toward the older Birlings?"
       ]
     },
     {

@@ -588,8 +588,8 @@ export const paper: ExamPaper = {
       "question": "Why does overusing ALL CAPS, triple exclamation marks (*\"ACT NOW!!!\"*), and rhetorical questions in every single sentence (*\"Don't you care? Aren't you ashamed? Won't someone think?\"*) **lower** your Paper 2B mark?",
       "options": [
         "Formal speeches and articles in Paper 2 Section B prohibit addressing the audience directly or asking even a single rhetorical question.",
-        "Exclamation marks and interrogative sentences are excluded from Standard English punctuation, so using either automatically caps AO6 at Level 1.",
-        "Examiners apply a strict negative-marking tariff in Section B, deducting two AO6 marks for every question mark or capital letter they count.",
+        "Exclamation marks and interrogative sentences are excluded from Standard English punctuation, so using either automatically caps technical accuracy at the lowest band.",
+        "Examiners apply a strict negative-marking tariff in Section B, deducting two technical-accuracy marks for every question mark or capital letter they count.",
         "Relentless shouting flattens tonal modulation, turning controlled rhetoric into monotonous melodrama that alienates an intelligent audience."
       ],
       "answerIndex": 3,

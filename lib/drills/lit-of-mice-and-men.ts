@@ -103,7 +103,7 @@ const QUOTE_BANK: readonly BankItem[] = [
     explain: "Slim is `'the prince of the ranch'`, possessing natural moral authority rather than inherited wealth.",
   },
   {
-    q: "Complete George's warning to Lennie about Curley's wife in Section 2: `'She's gonna make a mess. There's gonna be a bad mess about her. She's ___ bait.'`",
+    q: "Complete George's remark to Whit about Curley's wife in Section 3: `'She's gonna make a mess. They's gonna be a bad mess about her. She's a ___ bait all set on the trigger.'`",
     accept: ["jail"],
     hint: "Four-letter word for prison.",
     explain: "George calls her `'jail bait'`, fearing Lennie will repeat the panic that forced them out of Weed.",
@@ -121,10 +121,10 @@ const QUOTE_BANK: readonly BankItem[] = [
     explain: "Candy pledges `'three hundred an' fifty bucks'` ($350), briefly making the $600 farm achievable.",
   },
   {
-    q: "Complete Steinbeck's Section 3 simile for Curley's crushed hand: `'flopping like a ___ on a line.'`",
+    q: "Complete Steinbeck's Section 3 simile for Curley as Lennie crushes his hand: `'Curley was flopping like a ___ on a line.'`",
     accept: ["fish"],
-    hint: "Repeated verbatim when Curley's wife's neck breaks in Section 5.",
-    explain: "Both Curley's hand and Curley's wife's body flop `'like a fish'`, linking Lennie's panicked grip across sections.",
+    hint: "Echoed in Section 5, when Curley's wife's body 'flopped like a ___'.",
+    explain: "Both Curley and Curley's wife's body flop `'like a fish'`, linking Lennie's panicked grip across sections.",
   },
   {
     q: "Complete Slim's cover story imposed on Curley in Section 3: `'You got your hand caught in a ___.'`",
@@ -176,15 +176,15 @@ const QUOTE_BANK: readonly BankItem[] = [
   },
   {
     q: "Complete Curley's wife's Hollywood confession in Section 5: `'Coulda been in the ___, an' had nice clothes.'`",
-    accept: ["pitchers", "pictures", "movies"],
-    hint: "Colloquial phonetic spelling of motion 'pictures'.",
-    explain: "Her dream of starring `'in the pitchers'` reflects 1930s Golden Age Hollywood escapism.",
+    accept: ["movies", "pitchers", "pictures"],
+    hint: "Six-letter everyday word for films (she says 'pitchers' a moment later in the same speech).",
+    explain: "Her dream of being `'in the movies'` reflects 1930s Golden Age Hollywood escapism.",
   },
   {
-    q: "Complete what the travelling-show actor told Curley's wife in Section 5: `'He says I was a ___.'`",
+    q: "Complete what the man who 'was in pitchers' told Curley's wife (Section 5): `'Says I was a ___.'`",
     accept: ["natural"],
     hint: "Seven-letter noun/adjective meaning born with innate acting talent.",
-    explain: "Clinging to `'He says I was a natural'` exposes her naive teenage vulnerability to hollow flattery.",
+    explain: "Clinging to `'Says I was a natural'` exposes her naive teenage vulnerability to hollow flattery.",
   },
   {
     q: "Complete Steinbeck's post-mortem description of Curley's wife in Section 5: `'the ___ for attention were all gone from her face.'`",
@@ -205,7 +205,7 @@ const QUOTE_BANK: readonly BankItem[] = [
     explain: "George confesses `'I think I knowed from the very first'` that the Edenic farm dream was doomed.",
   },
   {
-    q: "Complete Slim's warning to George in Section 5 about institutionalising Lennie: `'They'd lock him up an' strap him down and put him in a ___.'`",
+    q: "Complete Slim's warning to George in Section 5 about institutionalising Lennie: `'An' s'pose they lock him up an' strap him down and put him in a ___.'`",
     accept: ["cage"],
     hint: "Four-letter noun for barred animal confinement.",
     explain: "Putting Lennie in a `'cage'` links zoomorphism to brutal 1930s institutional care for disability.",
@@ -312,7 +312,7 @@ const SPEAKER_BANK: readonly BankItem[] = [
     explain: "**Candy's** regret plants the moral seed for George shooting Lennie himself in Section 6.",
   },
   {
-    q: "Who enthusiastically shows Slim a letter printed in *Western Magazine* by former ranch hand Bill Tenner in Section 3?",
+    q: "Who enthusiastically shows Slim a letter printed in a pulp magazine by former ranch hand Bill Tenner in Section 3?",
     accept: ["Whit"],
     hint: "Young ranch hand with a four-letter name starting with W.",
     explain: "**Whit** treasures a stranger's pulp-magazine letter, illustrating migrant hunger for recognition.",
@@ -361,7 +361,7 @@ const SPEAKER_BANK: readonly BankItem[] = [
     explain: "**Crooks** armours himself against further heartbreak once reminded of his racial vulnerability.",
   },
   {
-    q: "Who whispers wistfully in the barn in Section 5: `'Coulda been in the pitchers, an' had nice clothes—all them nice clothes like they wear'`?",
+    q: "Who whispers wistfully in the barn in Section 5: `'Coulda been in the movies, an' had nice clothes—all them nice clothes like they wear'`?",
     accept: ["Curley's wife", "Curleys wife"],
     hint: "Confiding her teenage Hollywood dream to Lennie beside the hay.",
     explain: "**Curley's wife** reveals her female counterpart to George and Lennie's unreachable farm dream.",
@@ -465,28 +465,28 @@ const SPEAKER_BANK: readonly BankItem[] = [
     explain: "**Whitey** illustrates the hollow agency of 1930s bindle-stiffs quitting one identical ranch for the next.",
   },
   {
-    q: "Which brothel owner in Soledad do George and Whit praise in Section 3 because she cracks jokes and charges two-fifty instead of five dollars?",
+    q: "Which brothel owner in Soledad do George and Whit praise in Section 3 because she cracks jokes and charges two and a half dollars instead of Clara's three?",
     accept: ["Susy", "Old Susy"],
     trap: { accept: ["Clara"], feedback: "Clara runs the expensive rival house that Whit and George dislike!" },
     hint: "Affectionately nicknamed 'Old ___' (`'___'s place'`).",
     explain: "**Old Susy's** parlour reveals lonely ranch hands pay simply to sit in chairs and hear friendly jokes.",
   },
   {
-    q: "Which character deduced how Curley really injured his hand by noticing the fresh bruises on Lennie's face in Section 4 (`'Well—showr Curley's hand, machine, my eye'`)?",
+    q: "Which character deduced how Curley really injured his hand by noticing the fresh bruises on Lennie's face in Section 4 (`'O.K., Machine. I'll talk to you later. I like machines'`)?",
     accept: ["Curley's wife", "Curleys wife"],
     hint: "Perceptive visitor to Crooks's harness shed on Saturday night.",
     explain: "**Curley's wife** sees straight through the 'machine' cover story and quietly thanks Lennie (`'I'm glad you bust up Curley a little bit'`).",
   },
   {
-    q: "Who warns Candy and Lennie in Section 2 not to repeat anything bad about Curley because `'Curley's pretty handy'`?",
+    q: "Who warns George and Lennie in Section 2 not to repeat anything bad about Curley because `'Curley's pretty handy'`?",
     accept: ["Candy"],
     hint: "The nervous old swamper lowering his voice near the bunkhouse door.",
     explain: "**Candy** is hyper-vigilant around the Boss's son because one word could get an elderly swamper fired.",
   },
   {
-    q: "Who tells George in Section 3: `'Ain't many guys travel around together... Maybe ever'body in the whole damn world is scared of each other'`?",
+    q: "Who tells George in Section 2: `'Ain't many guys travel around together... Maybe ever'body in the whole damn world is scared of each other'`?",
     accept: ["Slim"],
-    hint: "Perceptive skinner inviting George's confidence at the card table.",
+    hint: "Perceptive skinner meeting George in the bunkhouse before dinner.",
     explain: "**Slim** diagnoses 1930s social fear (`'scared of each other'`) with quiet philosophical insight.",
   },
 ];
@@ -556,14 +556,14 @@ const SYMBOL_BANK: readonly BankItem[] = [
   {
     q: "Name the solo card game George plays repeatedly in the bunkhouse, visually echoing *Soledad* ('solitude').",
     accept: ["solitaire", "patience"],
-    trap: { accept: ["euchre"], feedback: "Whit and Carlson play two-handed euchre; George plays a one-person game!" },
+    trap: { accept: ["euchre"], feedback: "George and Whit sit down to two-handed euchre in Section 3; the game George lays out alone is a one-person game!" },
     hint: "Starts with 'soli-'.",
     explain: "Playing **solitaire** foreshadows George's solitary life once Lennie is gone.",
   },
   {
-    q: "Name the two-player card game Whit and Carlson play while agonising silence fills the bunkhouse in Section 3.",
+    q: "Name the two-player card game George and Whit sit down to while agonising silence fills the bunkhouse in Section 3.",
     accept: ["euchre"],
-    trap: { accept: ["solitaire"], feedback: "George plays solitaire alone; Whit and Carlson play a trick-taking game starting with E-u-c..." },
+    trap: { accept: ["solitaire"], feedback: "George plays solitaire alone; with Whit he sits down to a trick-taking game starting with E-u-c..." },
     hint: "Six-letter card game spelled E-u-c-h-r-e.",
     explain: "Men playing **euchre** in tense silence heightens theatrical suspense while Carlson shoots Candy's dog outside.",
   },
@@ -680,7 +680,7 @@ const SYMBOL_BANK: readonly BankItem[] = [
     explain: "Steinbeck's **play-novelette** form uses tight interiors, lighting shifts and off-stage sound.",
   },
   {
-    q: "What type of soft fabric item did Aunt Clara switch to giving Lennie because he kept accidentally crushing live mice (`___ mice`)?",
+    q: "What kind of toy mouse did Aunt Clara switch to giving Lennie because he kept accidentally crushing live mice (`___ mice`)?",
     accept: ["rubber", "rubber mice"],
     hint: "Elastic material that couldn't be squashed (`r-u-b-b-e-r`).",
     explain: "Lennie rejected Aunt Clara's **rubber** mice because they weren't soft fur to stroke.",
@@ -695,9 +695,9 @@ const SYMBOL_BANK: readonly BankItem[] = [
 
 const CONTEXT_BANK: readonly BankItem[] = [
   {
-    q: "Which Assessment Objective carries **20 out of 40 marks** alongside AO1 on Edexcel 4ET1 Paper 1 Section B (*Of Mice and Men*)?",
+    q: "Which Assessment Objective carries **20 out of 40 marks** alongside AO1 on Edexcel 4ET1 Paper 1 Section C (*Of Mice and Men*)?",
     accept: ["AO4", "assessment objective 4"],
-    trap: { accept: ["AO2"], feedback: "AO2 is NOT separately weighted on 4ET1 Paper 1 Section B Modern Prose — context is AO4!" },
+    trap: { accept: ["AO2"], feedback: "AO2 is NOT separately weighted on 4ET1 Paper 1 Section C Modern Prose — context is AO4!" },
     hint: "Type 'AO' followed by the single digit for historical/social context.",
     explain: "Edexcel 4ET1 Modern Prose splits 40 marks evenly: **20 AO1 + 20 AO4**.",
   },
@@ -827,11 +827,11 @@ const CONTEXT_BANK: readonly BankItem[] = [
     explain: "Whit's pride over ***Western* Magazine** exposes how starved anonymous labourers were for romantic identity.",
   },
   {
-    q: "Is Edexcel 4ET1 Paper 1 Section B an **open-book** or **closed-book** examination? (Type `open` or `closed`.)",
+    q: "Is Edexcel 4ET1 Paper 1 Section C (Modern Prose) an **open-book** or **closed-book** examination? (Type `open` or `closed`.)",
     accept: ["closed", "closed-book", "closed book"],
-    trap: { accept: ["open", "open-book"], feedback: "No text or extract is allowed in the exam room for 4ET1 Paper 1 Section B!" },
+    trap: { accept: ["open", "open-book"], feedback: "No text or extract is allowed in the exam room for 4ET1 Paper 1 Section C!" },
     hint: "No copy of Steinbeck's novella is permitted in the exam hall.",
-    explain: "4ET1 Paper 1 Section B is strictly **closed-book**, making short memorised micro-quotes essential.",
+    explain: "4ET1 Paper 1 Section C is strictly **closed-book**, making short memorised micro-quotes essential.",
   },
   {
     q: "Which early U.S. president's ideal of independent smallholder yeomen (`___ agrarianism`) underpins George and Lennie's ten-acre dream?",
@@ -865,7 +865,7 @@ const CONTEXT_BANK: readonly BankItem[] = [
     explain: "Naming a towering labourer *Lennie Small* uses gentle **irony** to spotlight his childlike mind.",
   },
   {
-    q: "In what California valley — Steinbeck's own birthplace, nicknamed 'the Salad Bowl of the Nation' — is the novella set (`___ Valley`)?",
+    q: "In what California valley — Steinbeck's own birthplace, nicknamed 'the Salad Bowl of the World' — is the novella set (`___ Valley`)?",
     accept: ["Salinas", "Salinas Valley"],
     hint: "Same name as the river in Sections 1 and 6.",
     explain: "Steinbeck's native **Salinas** Valley grounds the novella in authentic 1930s agribusiness.",

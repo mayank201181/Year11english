@@ -8,7 +8,7 @@ export const guide: TopicGuide = {
   summary:
     "Master OxfordAQA 9270 Paper 1 Section B (40 marks): 5-lens descriptive camera zooming, tight cyclical single-scene narratives, musical sentence pacing, balanced discursive counter-argument, and surgical SPaG polish.",
   intro:
-    "In **OxfordAQA IGCSE English Language (9270) Paper 1 Section B**, you have roughly **45–50 minutes** to write **one extended composition (40 marks)** chosen from a set of **descriptive**, **narrative**, and **discursive/argumentative** prompts — assessed heavily for both **content/organisation** and **technical accuracy (vocabulary, sentence variety, spelling, and punctuation)**. Top-band writers do not cram five Hollywood explosions into three pages or swallow a thesaurus blindly: they engineer **camera-lens stillness**, **recurring motifs**, **deliberate syntactic cadence**, or **nuanced discursive steelmanning** with faultless punctuation control.",
+    "In **OxfordAQA IGCSE English Language (9270) Paper 1 Section B**, you have about **60 minutes** (half of the 2-hour paper) to write **one extended composition (40 marks)** chosen from a set of **descriptive**, **narrative**, and **discursive/argumentative** prompts — assessed heavily for both **content/organisation** and **technical accuracy (vocabulary, sentence variety, spelling, and punctuation)**. Top-band writers do not cram five Hollywood explosions into three pages or swallow a thesaurus blindly: they engineer **camera-lens stillness**, **recurring motifs**, **deliberate syntactic cadence**, or **nuanced discursive steelmanning** with faultless punctuation control.",
   guide: [
     {
       id: "sensory-zoom-atmosphere",
@@ -241,7 +241,7 @@ Monotonous 16-word subject-verb-object sentences (*"The wind blew… I walked…
           problem:
             "Transform this choppy, comma-spliced draft into Grade-9 rhythmic prose:\n\n*\"I walked down the corridor. The floorboards creaked under my boots, a cold draught blew from the cellar door. I stopped suddenly.\"*",
           steps: [
-            "**Eliminate consecutive 'I / The' openings** using a participial/prepositional opener (*\"Each step down the Narrow corridor…\"*).",
+            "**Eliminate consecutive 'I / The' openings** using a participial/prepositional opener (*\"Each step down the narrow corridor…\"*).",
             "**Cure the comma splice** between *'boots'* and *'a cold draught'* and build a **periodic wave** with **parenthetical dashes**.",
             "**Keep the abrupt ending crisp** by isolating a two-word minor/short arrest.",
           ],
@@ -333,7 +333,7 @@ Monotonous 16-word subject-verb-object sentences (*"The wind blew… I walked…
             "Admittedly, anonymised terminal examinations remain one of education's fairest shields against patronage: an examiner marking a candidate number cares nothing for family connections or postcode. Nevertheless, when schooling narrows three years of inquiry into memorizing mark-scheme formulas for a two-hour sprint, assessment stops measuring curiosity and begins replacing it.",
           yourTurn: {
             question:
-              "What rhetorical verb (11 letters, starting with 's' — opposite of 'strawmanning') means presenting the **strongest, fairest possible version** of an opposing argument before refuting or qualifying it?",
+              "What rhetorical verb (12 letters, starting with 's' — opposite of 'strawmanning') means presenting the **strongest, fairest possible version** of an opposing argument before refuting or qualifying it?",
             answer: {
               type: "text",
               accept: ["steelmanning", "steelman"],
@@ -369,7 +369,7 @@ Monotonous 16-word subject-verb-object sentences (*"The wind blew… I walked…
         idea:
           "Sentence 1 misuses words (*'plethora'* is a noun, *'cerulean'* rain makes no visual sense, *'lugubriously'* repeats clumsily) — examiners call this **malapropism / overwritten purple prose**. Sentence 2 uses **exact, muscular verbs** (*needled*, *ducked*) and concrete nouns (*canvas ribs*) that fit context seamlessly.",
       },
-      body: `Nearly 40% of your Section B credit hinges on **vocabulary precision, register control, and technical accuracy (SPaG)**. Ambitious vocabulary means choosing the **exact** word for the job — especially **verbs and nouns** — rather than piling four random multisyllabic adjectives onto every noun.
+      body: `A quarter of your Section B marks (10 of the 40) are awarded purely for **technical accuracy (SPaG)**, and **vocabulary precision and register control** feed into the other 30. Ambitious vocabulary means choosing the **exact** word for the job — especially **verbs and nouns** — rather than piling four random multisyllabic adjectives onto every noun.
 
 ### Precision Upgrades: Verbs Beat Adjectives
 
@@ -454,12 +454,12 @@ Reserve the **final 5 minutes** of Section B strictly for the **PACE Audit**:
       whyItWorks:
         "Examiners apply a 'best-fit' grid where persistent comma splices, tense drift, and homophone slips physically block entry into the top SPaG band regardless of how imaginative your ideas are.",
       strategies: [
-        "**45-Minute Clock Split:** `5 min` 5-box plan → `35 min` deliberate drafting → `5 min` PACE audit.",
+        "**60-Minute Clock Split:** `5–10 min` 5-box plan → `45 min` deliberate drafting → `5 min` PACE audit.",
         "**Verb Upgrade Pass:** during proofreading, circle three weak verbs (*went, got, was, walked*) and swap each for a precise dynamic verb.",
         "**Dialogue Punctuation Check:** new speaker = new paragraph; punctuation sits **inside** closing speech marks (*\"Wait here,\" she whispered.*).",
       ],
       thinkDeeper:
-        "George Orwell's famous prose rule advises: *'Never use a long word where a short one will do — unless the long word carries a precision the short word lacks.'* Notice how pairing crisp Anglo-Saxon verbs (*slit, gripped, thawed*) with occasional Latinate precision (*imperceptible, austere*) creates electric contrast.",
+        "George Orwell's famous prose rule advises: *'Never use a long word where a short one will do.'* The exception is when the long word carries a precision the short word lacks. Notice how pairing crisp Anglo-Saxon verbs (*slit, gripped, thawed*) with occasional Latinate precision (*imperceptible, austere*) creates electric contrast.",
     },
   ],
   learn: {
@@ -587,7 +587,7 @@ Reserve the **final 5 minutes** of Section B strictly for the **PACE Audit**:
       },
       {
         title: "Screenwriting & atmospheric cinematography",
-        detail: "Opening sequences of prestige films (like * Blade Runner 2049* or *Roma*) spend three silent minutes panning across weather, surfaces, and ambient sound before a word is spoken — pure ZOOM-5 craft.",
+        detail: "Opening sequences of prestige films (like *Blade Runner 2049* or *Roma*) spend three silent minutes panning across weather, surfaces, and ambient sound before a word is spoken — pure ZOOM-5 craft.",
         emoji: "🎞️",
       },
       {
@@ -655,8 +655,8 @@ Reserve the **final 5 minutes** of Section B strictly for the **PACE Audit**:
         note: "Lets the reader deduce emotion actively.",
       },
       {
-        name: "45-Minute Section B Clock",
-        formula: "5 min 5-Box Plan + 35 min Drafting (500–600w) + 5 min PACE Audit = 45 mins",
+        name: "60-Minute Section B Clock",
+        formula: "5–10 min 5-Box Plan + 45 min Drafting (500–600w) + 5 min PACE Audit = about 60 mins",
         note: "Never sacrifice the final 5-minute SPaG audit.",
       },
     ],

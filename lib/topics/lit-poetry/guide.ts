@@ -6,9 +6,9 @@ export const guide: TopicGuide = {
   strand: "Literature 4ET1",
   icon: "📜",
   summary:
-    "Master Pearson Edexcel 4ET1 Paper 1 Section A — Part 1 Unseen Modern Poetry (20 marks, AO2) and Part 2 Comparison across all 16 Edexcel Anthology poems (30 marks, AO2 + AO3).",
+    "Master Pearson Edexcel 4ET1 Paper 1 — Section A Unseen Poetry (20 marks, AO2) and Section B Comparison across all 16 Edexcel Anthology poems (30 marks, AO2 + AO3).",
   intro:
-    "Pearson Edexcel IGCSE English Literature (4ET1) **Paper 1 Section A** carries **50 marks** across two high-precision tasks: **Part 1: Unseen Modern Poetry** (20 marks — pure **AO2** analysis of language, form and structure) and **Part 2: Anthology Poetry Comparison** (30 marks — **AO2** craft + **AO3** sustained comparison between two of the **16 set Edexcel Anthology poems**). Crucially, **AO4 historical/biographical context is NOT assessed** anywhere in Section A: examiners deduct valuable time when candidates write Wikipedia biographies of Browning or Duffy instead of comparing **stanza architecture, metre, caesura, enjambment, volta and figurative clusters**.",
+    "Pearson Edexcel IGCSE English Literature (4ET1) **Paper 1 Sections A and B** carry **50 marks** across two high-precision tasks: **Section A (called Part 1 in this guide): Unseen Poetry** (20 marks — pure **AO2** analysis of language, form and structure) and **Section B (called Part 2 in this guide): Anthology Poetry Comparison** (30 marks — **AO2** craft + **AO3** sustained comparison between two of the **16 set Edexcel Anthology poems**). Crucially, **AO4 historical/biographical context is NOT assessed** anywhere in Sections A or B: examiners deduct valuable time when candidates write Wikipedia biographies of Browning or Duffy instead of comparing **stanza architecture, metre, caesura, enjambment, volta and figurative clusters**.",
   guide: [
     {
       id: "power-voice-identity-poems",
@@ -282,7 +282,7 @@ export const guide: TopicGuide = {
         "In *Sonnet 116*, Shakespeare defines love first by what it does **not** do (*\"alters\"*, *\"bends\"*) before anchoring it in eternal navigational stars.",
       ],
       whyItWorks:
-        "Now you command **all 16 Edexcel Anthology poems** — every single question on Paper 1 Section A Part 2 names one poem (or lets you choose a companion) from this exact 16-poem bank.",
+        "Now you command **all 16 Edexcel Anthology poems** — every single question on Paper 1 Section B (Part 2) names one poem (or lets you choose a companion) from this exact 16-poem bank.",
       strategies: [
         "Memorise **2 flexible companion poems per theme** so whichever poem Edexcel prints on the exam paper, an instant top-band partner is ready.",
         "Notice how *Hide and Seek* and *Half-past Two* both adopt a child's perspective on time and isolation — an effortless Grade-9 pairing!",
@@ -351,13 +351,13 @@ Remember: **AO2 (15 marks)** + **AO3 (15 marks)** = **30 marks**. Zero AO4 biogr
             "While both speakers seek **permanence** in relationships, their poetic forms expose diametrically opposed ethics of love: Shakespeare's poised `ABAB` quatrains celebrate a transcendent moral compass — *\"the star to every wand'ring bark\"* — that guides without coercing, **whereas** Browning subverts rhyming couplets through restless **enjambment** (*\"none puts by / The curtain... but I\"*), revealing a tyrant who achieves permanence only by freezing a living woman into a painted commodity.",
           yourTurn: {
             question:
-              "How many marks out of 50 on Paper 1 Section A are awarded for **AO4 biographical/historical context** on the Anthology Poetry Comparison?",
+              "How many marks out of 50 on Paper 1 Sections A and B are awarded for **AO4 biographical/historical context** on the Anthology Poetry Comparison?",
             answer: {
               type: "number",
               value: 0,
             },
             solution:
-              "**0 marks**! Edexcel 4ET1 Paper 1 Section A tests **AO2** (language, form, structure) and **AO3** (comparative links) only — never waste exam minutes on poet biographies.",
+              "**0 marks**! Edexcel 4ET1 Paper 1 Sections A and B test **AO2** (language, form, structure) and **AO3** (comparative links) only — never waste exam minutes on poet biographies.",
           },
         },
       ],
@@ -436,10 +436,10 @@ Spend **7 minutes annotating** across four rapid passes, then **28 minutes writi
           steps: [
             "**Pass 1–2 (Title, pronouns & volta)**: Direct second-person address (*\"your thumb\"*, *\"you\"*) turns domestic tidying into an intimate elegy, pivoting at the em-dash in line 3 from hard objects to lingering bodily scent.",
             "**Pass 3 (Lexis & sensory shift)**: Tactile, thrifty nouns (*\"rusted trowels\"*, *\"bent nails hoarded\"*) characterise practical resilience, softened by olfactory memory (*\"woodsmoke and rain still cling\"*).",
-            "**Pass 4 (Final-line personification & monosyllables)**: Personifying inanimate tools (*\"Nothing here knows yet\"*) projects the speaker's own disbelief onto the shed, while ten plain **monosyllables** in the closing line land with quiet heartbreak.",
+            "**Pass 4 (Final-line personification & monosyllables)**: Personifying inanimate tools (*\"Nothing here knows yet\"*) projects the speaker's own disbelief onto the shed, while the plain, almost wholly **monosyllabic** closing line lands with quiet heartbreak.",
           ],
           answer:
-            "Through intimate second-person address (*\"your thumb\"*), the poet transforms mundane objects into an elegy of tactile presence. After an asyndetic inventory of thrifty labour (*\"rusted trowels\"*, *\"bent nails\"*), the line-3 em-dash **caesura** pivots into olfactory tenderness as *\"woodsmoke and rain still cling\"* — the verb *\"cling\"* enacting the speaker's refusal to let go. Finally, **personifying** the shed (*\"Nothing here knows yet that you will not come\"*) in ten stark **monosyllables** displaces raw bereavement onto ordinary tools, capturing the numb disbelief of fresh loss.",
+            "Through intimate second-person address (*\"your thumb\"*), the poet transforms mundane objects into an elegy of tactile presence. After an asyndetic inventory of thrifty labour (*\"rusted trowels\"*, *\"bent nails\"*), the line-3 em-dash **pause** pivots into olfactory tenderness as *\"woodsmoke and rain still cling\"* — the verb *\"cling\"* enacting the speaker's refusal to let go. Finally, **personifying** the shed (*\"Nothing here knows yet that you will not come\"*) in a stark, almost wholly **monosyllabic** line displaces raw bereavement onto ordinary tools, capturing the numb disbelief of fresh loss.",
           yourTurn: {
             question:
               "What poetic term names a deliberate **pause or break inside a line of verse**, created by punctuation such as a full stop, semicolon, or dash?",
@@ -461,21 +461,21 @@ Spend **7 minutes annotating** across four rapid passes, then **28 minutes writi
       ],
       keyPoints: [
         "**Check the bullet points!** Edexcel always gives prompt bullets on Unseen Poetry (e.g. *how the poet presents memory*, *use of language, form and structure*) — tick off all three AO2 strands.",
-        "**Single-line final stanzas**: Whenever a modern poet isolates the final line on its own (as MacNeice isolates *\"Otherwise kill me.\"*), zoom onto that visual white space as an enactment of isolation, finality or epiphany.",
+        "**Single-line final stanzas**: Whenever a modern poet isolates the final line on its own (compare MacNeice's two-line final stanza ending *\"Otherwise kill me.\"*), zoom onto that visual white space as an enactment of isolation, finality or epiphany.",
         "**Pronoun tracking**: Shifts from *\"we\"* to *\"I\"* (estrangement) or *\"he\"* to *\"you\"* (sudden direct intimacy) are gold-dust structural points.",
       ],
       whyItWorks:
         "Examiners report that candidates often ignore **form and structure** on Unseen Poetry; dedicating one full paragraph or weave to **stanza shape, volta, caesura and enjambment** places you straight into the top band.",
       strategies: [
         "Use **SMILE** as your rapid checklist before finishing: **S**tructure/volta, **M**eaning/tone shift, **I**magery/semantic fields, **L**anguage/verbs, **E**ffect on reader.",
-        "Budget time ruthlessly on Paper 1 Section A: **35 minutes** for Unseen (20 marks) and **45–50 minutes** for Anthology Comparison (30 marks).",
+        "Budget time ruthlessly on Paper 1 Sections A and B: **35 minutes** for Unseen (20 marks) and **45–50 minutes** for Anthology Comparison (30 marks).",
       ],
     },
   ],
   learn: {
     flashcards: [
       {
-        front: "Which Assessment Objectives are tested in **Edexcel 4ET1 Paper 1 Section A**?",
+        front: "Which Assessment Objectives are tested in **Edexcel 4ET1 Paper 1 Sections A and B**?",
         back: "**Part 1 Unseen (20 marks)**: pure **AO2** (language, form, structure). **Part 2 Anthology Comparison (30 marks)**: **AO2 + AO3** (comparative links). **Zero AO4 biography!**",
       },
       {
@@ -536,7 +536,7 @@ Spend **7 minutes annotating** across four rapid passes, then **28 minutes writi
       },
     ],
     mustKnow: [
-      "**Paper 1 Section A** = **Part 1 Unseen Modern Poetry** (20 marks, AO2 only) + **Part 2 Anthology Comparison** (30 marks, AO2 + AO3). **Never write AO4 poet biography!**",
+      "**Paper 1 Section A** = **Unseen Poetry** (Part 1: 20 marks, AO2 only); **Section B** = **Anthology Comparison** (Part 2: 30 marks, AO2 + AO3). **Never write AO4 poet biography!**",
       "Know all **16 Pearson Edexcel Anthology poems** by title, poet, poetic form, central tension, and 3 micro-quotations each.",
       "Always weave **both Anthology poems inside every body paragraph** using evaluative hinge connectives (*Whereas*, *Conversely*, *While both*). Never write Poem A in full then Poem B in full.",
       "Cover **all three strands of AO2**: **Language** (metaphor, semantic fields, verbs, sound), **Form** (sonnet, ballad, dramatic monologue, free verse, tercets, sestets), and **Structure** (volta, cyclical frame, enjambment, caesura, ending).",

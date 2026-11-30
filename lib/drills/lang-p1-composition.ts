@@ -170,7 +170,7 @@ const SENSORY_T2: readonly CompCase[] = [
 const SENSORY_T3: readonly CompCase[] = [
   {
     sample: "An untouched teacup, a stopped hall-clock, and folded spectacles evoke grief without naming sorrow.",
-    clue: "two-word craft term coined by T. S. Eliot ('objective ___________') for external objects embodying an inner emotion",
+    clue: "two-word craft term popularised by T. S. Eliot ('objective ___________') for external objects embodying an inner emotion",
     answer: ["objective correlative"],
     display: "objective correlative",
     why: "An **objective correlative** uses a chain of concrete external objects as the physical formula for emotion.",
@@ -197,7 +197,7 @@ const SENSORY_T3: readonly CompCase[] = [
     why: "**Guttural** consonants reinforce rasping, subterranean, or choking physical textures.",
   },
   {
-    sample: "Whispering /f/, /v/, and /th/ air-friction sounds in 'feather-soft sea-fret drifted faintly'.",
+    sample: "Whispering /f/, /v/, and /th/ air-friction sounds in 'feather-soft veils of sea-fret drifted faintly'.",
     clue: "9-letter phonetic noun (starting with 'f', plural 'fricatives') for breathy airflow consonants (/f/, /v/, /th/)",
     answer: ["fricatives", "fricative"],
     display: "fricatives",
@@ -600,7 +600,7 @@ const SPAG_T3: readonly CompCase[] = [
     why: "Mandative subjunctive after *demanded/insisted that* uses bare infinitive **be** (*'that every valve be inspected'*).",
   },
   {
-    sample: "SPELL CHECK: Fix 'harass' trap — spell the 11-letter noun 'maintanance' accurately ('regular bridge ___').",
+    sample: "SPELL CHECK: Fix 'maintanance' in 'Regular bridge maintanance prevents costly closures.'",
     clue: "11-letter correct spelling ('main-ten-ance', NOT '-tain-')",
     answer: ["maintenance"],
     display: "maintenance",
@@ -636,7 +636,7 @@ const ARCH_T1: readonly CompCase[] = [
     why: "A recurring **motif** binds a 45-minute narrative without needing melodramatic plot twists.",
   },
   {
-    sample: "Does constant notifications traffic make us better informed? Hardly: noise drowns reflection.",
+    sample: "Does constant notification traffic make us better informed? Hardly: noise drowns reflection.",
     clue: "9-letter Greek rhetorical term (starting with 'h') for asking a question and immediately answering it",
     answer: ["hypophora"],
     display: "hypophora",
@@ -740,7 +740,7 @@ const ARCH_T3: readonly CompCase[] = [
     why: "**Free indirect discourse** fuses third-person control with intimate inner voice.",
   },
   {
-    sample: "In classical rhetoric, appealing through calm fairness, Restraint, and credible moral character.",
+    sample: "In classical rhetoric, appealing through calm fairness, restraint, and credible moral character.",
     clue: "5-letter Aristotelian noun (starting with 'e') for speaker credibility and trustworthiness",
     answer: ["ethos"],
     display: "ethos",
@@ -775,7 +775,7 @@ const ARCH_T3: readonly CompCase[] = [
   },
   {
     sample: "Deliberately qualifying a strong statement immediately afterward ('...a triumph — or at least a reprieve').",
-    clue: "11-letter rhetorical term ('meta_______' or 'epanorthosis' — give 'epanorthosis' 12 letters starting 'epan-') for immediate self-correction for nuance",
+    clue: "12-letter rhetorical term ('epan________', also called metanoia) for immediate self-correction for nuance",
     answer: ["epanorthosis", "metanoia"],
     display: "epanorthosis",
     why: "**Epanorthosis** (or **metanoia**) refines a claim mid-flight via a dash, signalling scrupulous honesty.",

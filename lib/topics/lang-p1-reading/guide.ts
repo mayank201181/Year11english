@@ -128,7 +128,7 @@ Extract from a desert expedition account:
 > *"By noon the salt-flat was an operating theatre of white glare: heat-scalpels peeled the skin from our knuckles while the horizon flatlined in every direction."*
 
 - **Band-2 Trap:** *"The writer uses a metaphor calling the salt-flat an 'operating theatre' and 'heat-scalpels'. This paints a vivid picture in the reader's mind and shows that the desert is really hot and dangerous."* (Empty cliché *"paints a vivid picture"*; reduces rich imagery to *"really hot"*.)
-- **Grade-9 Upgrade:** *"The writer constructs an unsettling **semantic field of clinical surgery and mortality** (**'operating theatre'**, **'heat-scalpels'**, **'flatlined'**). Metaphorically casting the noon glare as an **'operating theatre'** strips the landscape of romantic wilderness, framing the sun's brightness as sterile, pitiless, and invasive. Zooming onto the compound noun **'heat-scalpels'**, connotations of razor-edged precision suggest the heat does not merely warm the explorers but actively **dissects** their exposed flesh, culminating in the medical pun **'flatlined'** — fusing topological emptiness with cardiac arrest."*`,
+- **Grade-9 Upgrade:** *"The writer constructs an unsettling **semantic field of clinical surgery and mortality** (**'operating theatre'**, **'heat-scalpels'**, **'flatlined'**). Metaphorically casting the noon glare as an **'operating theatre'** strips the landscape of romantic wilderness, framing the sun's brightness as sterile, pitiless, and invasive. Zooming onto the compound noun **'heat-scalpels'**, connotations of razor-edged precision suggest the heat does not merely warm the explorers but actively **dissects** their exposed flesh, culminating in the medical pun **'flatlined'** — fusing topographical emptiness with cardiac arrest."*`,
       diagram: `<svg viewBox="0 0 560 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three-ring target diagram showing Grade 9 micro-zoom from whole quotation to single word class to layered connotations">
   <rect width="560" height="205" rx="14" fill="#faf5ff"/>
   <circle cx="135" cy="103" r="80" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
@@ -220,7 +220,7 @@ Extract from a desert expedition account:
 ### Avoiding Empty Syntax Claims
 
 - **Never write:** *"The writer uses a short sentence for impact / to build tension"* or *"The long sentence shows the journey was long."*
-- **Write instead:** *"After a sprawling 38-word cumulative clause cataloguing the bazaar's clamour, the sudden two-word minor sentence **'Nobody looked.'** severs the rhythm — enacting the narrator's abrupt emotional isolation amid the crowd."*
+- **Write instead:** *"After a sprawling 38-word cumulative clause cataloguing the bazaar's clamour, the sudden two-word simple sentence **'Nobody looked.'** severs the rhythm — enacting the narrator's abrupt emotional isolation amid the crowd."*
 
 Notice how syntactic contrast (**juxtaposition of length and pace**) is almost always where the real effect lives: a short sentence only hits hard because of the multi-clause wave that preceded it.`,
       diagram: `<svg viewBox="0 0 560 195" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Waveform pacing diagram contrasting a sprawling multi-clause buildup sentence with a sudden minor fragment drop">
@@ -285,7 +285,7 @@ Notice how syntactic contrast (**juxtaposition of length and pace**) is almost a
       heading: "Tracking structural shifts & narrative focus",
       discovery: {
         problem:
-          "Because OxfordAQA Paper 1A divides its extract into **numbered sections**, imagine how a four-section memoir about an abandoned coastal lighthouse progresses:\n1. **Section 1:**Panoramic view of sunlit cliffs and tourists photographing gulls.\n2. **Section 2:** Zoom onto a rusted padlock and peeling warning sign on the lighthouse door.\n3. **Section 3:** Flashback (analepsis) to winter 1979 when the narrator's grandfather tended the lamp alone during a hurricane.\n4. **Section 4:** Return to the present afternoon; tourists depart at dusk while the unlit lantern glass catches one last red streak of sunset.\n\nWhy didn't the writer just tell the 1979 storm story first?",
+          "Because OxfordAQA Paper 1A divides its extract into **numbered sections**, imagine how a four-section memoir about an abandoned coastal lighthouse progresses:\n1. **Section 1:** Panoramic view of sunlit cliffs and tourists photographing gulls.\n2. **Section 2:** Zoom onto a rusted padlock and peeling warning sign on the lighthouse door.\n3. **Section 3:** Flashback (analepsis) to winter 1979 when the narrator's grandfather tended the lamp alone during a hurricane.\n4. **Section 4:** Return to the present afternoon; tourists depart at dusk while the unlit lantern glass catches one last red streak of sunset.\n\nWhy didn't the writer just tell the 1979 storm story first?",
         idea:
           "Opening with bright, oblivious present-day tourism creates **structural contrast (juxtaposition)**: the lighthouse first looks picturesque and harmless. Narrowing onto the rusted padlock triggers curiosity as a **portal into memory**, making the 1979 hurricane flashback feel haunted by loss. Returning to dusk in Section 4 completes a **transformed cyclical frame** — the unlit glass catching sunset echoes the lost lamp with elegiac finality.",
       },
@@ -367,7 +367,7 @@ When examining structure (or integrating structural awareness into whole-text qu
         "Notice **one-sentence paragraphs**: writers isolate a single line into its own paragraph to act as a structural fulcrum between two contrasting sections.",
       ],
       whyItWorks:
-        "Examiners reward candidates who treat the extract as a **engineered journey** rather than a static bucket of metaphors — explaining *sequence and placement* unlocks top-band holistic credit.",
+        "Examiners reward candidates who treat the extract as an **engineered journey** rather than a static bucket of metaphors — explaining *sequence and placement* unlocks top-band holistic credit.",
       strategies: [
         "**Margin-Label Every Section in 3 Words:** jot *Wide calm → Strange clue → Past trauma → Quiet awe* in your reading time to see the whole arc instantly.",
         "**Ask 'Why Here?':** test whether your point is truly structural by asking *what would be lost if this paragraph came first?*",
@@ -381,7 +381,7 @@ When examining structure (or integrating structural awareness into whole-text qu
       heading: "Writer's perspective, tone & reader alignment",
       discovery: {
         problem:
-          "A travel writer describes attempting to assemble a luxury expedition tent in Scottish drizzle:\n\n*\"According to the glossy brochure, the ' Alpine Sovereign' practically erected itself in ninety seconds; forty minutes later, kneeling in peat-soup with six surplus aluminium poles and my hood filling steadily like a rain-butt, I admired the copywriter's boundless gift for fiction.\"*\n\nIf a candidate writes *'The writer's viewpoint is angry and depressed about camping'*, what vital nuance have they missed?",
+          "A travel writer describes attempting to assemble a luxury expedition tent in Scottish drizzle:\n\n*\"According to the glossy brochure, the 'Alpine Sovereign' practically erected itself in ninety seconds; forty minutes later, kneeling in peat-soup with six surplus aluminium poles and my hood filling steadily like a rain-butt, I admired the copywriter's boundless gift for fiction.\"*\n\nIf a candidate writes *'The writer's viewpoint is angry and depressed about camping'*, what vital nuance have they missed?",
         idea:
           "The writer is **not** genuinely furious or tragic — the tone is **sardonic, wry, and self-deprecating**. Ironising the brochure's *\"boundless gift for fiction\"* while picturing his own hood as a *\"rain-butt\"* turns physical misery into comic entertainment, inviting the reader to laugh *with* his humbling.",
       },
@@ -392,7 +392,7 @@ When examining structure (or integrating structural awareness into whole-text qu
 | Broad family | High-precision Grade-9 adjectives |
 |---|---|
 | **Humorous / Ironic** | *wry, sardonic, self-deprecating, tongue-in-cheek, satirical, dryly understated* |
-| **Mixed / Conflicted** | *ambivalent, torn, reluctant admiration, bittersweet, Simultaneous awe and dread* |
+| **Mixed / Conflicted** | *ambivalent, torn, reluctant admiration, bittersweet, simultaneous awe and dread* |
 | **Critical / Outraged** | *indignant, scathing, acerbic, disillusioned, quietly condemnatory* |
 | **Reflective / Moved** | *elegiac, wistful, reverent, humbled, poignant, unsentimental* |
 
@@ -452,7 +452,7 @@ For 12–16 mark extended reading responses, weave **language + syntax + structu
             "The writer conveys profound ambivalence, pivoting within a single sentence from primal vulnerability to reverent awe. Initially, parenthetical dashes frame the appositional phrase 'six tonnes of night-gloss muscle', juxtaposing monumental mass against the fragile 'inflatable keel', while 'idle shrug' emphasises how effortlessly the whale could destroy them. Crucially, the semicolon hinge '; yet' enacts an emotional epiphany: the adjectives 'unhurried and ancient' dignify the creature with timeless intelligence, and the metaphor 'trespassing humility' reframes the human observers as humbled intruders rather than masters of the sea.",
           yourTurn: {
             question:
-              "What single precise adjective (starting with 'a') describes having two Simultaneous, conflicting attitudes or emotions toward the same subject (such as feeling both dread and reverence at once)?",
+              "What single precise adjective (starting with 'a') describes having two simultaneous, conflicting attitudes or emotions toward the same subject (such as feeling both dread and reverence at once)?",
             answer: {
               type: "text",
               accept: ["ambivalent", "ambivalence"],
@@ -466,7 +466,7 @@ For 12–16 mark extended reading responses, weave **language + syntax + structu
       keyPoints: [
         "Always check whether the writer uses **retrospective distance**: an adult memoirist often mocks or gently critiques their naïve younger self.",
         "For whole-text questions, sample **every major section** (Opening → Middle Pivot → Ending) — clustering all quotes in Section 1 caps your mark.",
-        "Use **evaluative adverbs** (* deftly, wryly, unsettlingly, starkly, poignantly*) to show critical judgement without writing clunky *'I think the writer does a great job'*.",
+        "Use **evaluative adverbs** (*deftly, wryly, unsettlingly, starkly, poignantly*) to show critical judgement without writing clunky *'I think the writer does a great job'*.",
         "Spot **irony, hyperbole, and understatement (litotes)**: taking an ironic travel writer literally is one of the costliest Paper 1A misreadings.",
       ],
       whyItWorks:

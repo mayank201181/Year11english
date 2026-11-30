@@ -5,7 +5,7 @@ export const extras: TopicExtras = {
     "Imagine five eyewitnesses walk out of the exact same courtroom — a barrister, a tabloid reporter, a data auditor, a relative of the accused, and a historian writing fifty years later. None of them lies about the facts, yet their five accounts sound like five different worlds. Paper 2A turns you into the chief investigator who spots every hidden lens.",
   didYouKnow: [
     "OxfordAQA 9270 Paper 2 is worth **40% of your entire IGCSE English Language grade** (80 marks across 2 hours), and the Section A source pack directly supplies the factual springboard for your Section B writing!",
-    "Cognitive psychologists call our tendency to trust bare numbers without checking how they were framed the **McNamara Fallacy** — named after the 1960s defence analyst who assumed anything quantifiable was automatically objective.",
+    "Cognitive psychologists call our tendency to trust bare numbers without checking how they were framed the **McNamara Fallacy** — named after Robert McNamara, the 1960s US Secretary of Defense, who assumed anything quantifiable was automatically objective.",
     "The rhetorical figure **litotes** (*'not unremarkable'*, *'scarcely a triumph'*) dates back to Homer's *Iliad* and Old English heroic verse, where warriors used dry understatement to display unshakeable nerve under pressure.",
     "In 18th-century satire, Alexander Pope coined the modern critical sense of **bathos** (from the Greek for 'depth') to mock writers who climbed toward tragic sublimity only to trip over an absurdly mundane detail.",
   ],

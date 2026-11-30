@@ -55,7 +55,7 @@ const QUOTE_BLANKS: readonly QuoteBlankItem[] = [
   {
     speaker: "Arthur Birling",
     act: "Act 1",
-    before: "The Germans don't want war. Nobody wants war... ",
+    before: "You'll hear some people say that war's inevitable. And to that I say — ",
     blank: "fiddlesticks",
     accept: ["fiddlesticks"],
     after: "!",
@@ -75,7 +75,7 @@ const QUOTE_BLANKS: readonly QuoteBlankItem[] = [
   {
     speaker: "Arthur Birling",
     act: "Act 1",
-    before: "Perhaps we may look forward to the time when Crofts and Birling are working together — for lower costs and higher ",
+    before: "Perhaps we may look forward to the time when Crofts and Birlings are no longer competing but are working together — for lower costs and higher ",
     blank: "prices",
     accept: ["prices"],
     after: ".",
@@ -144,7 +144,7 @@ const QUOTE_BLANKS: readonly QuoteBlankItem[] = [
   },
   {
     speaker: "Inspector Goole",
-    act: "Act 1",
+    act: "Act 2",
     before: "We have to share something. If there's nothing else, we'll have to share our ",
     blank: "guilt",
     accept: ["guilt"],
@@ -154,8 +154,8 @@ const QUOTE_BLANKS: readonly QuoteBlankItem[] = [
   },
   {
     speaker: "Inspector Goole",
-    act: "Act 1",
-    before: "The young ones... are more ",
+    act: "Act 2",
+    before: "We often do on the young ones. They're more ",
     blank: "impressionable",
     accept: ["impressionable"],
     after: ".",
@@ -205,7 +205,7 @@ const QUOTE_BLANKS: readonly QuoteBlankItem[] = [
   {
     speaker: "Sybil Birling",
     act: "Act 2",
-    before: "She called herself Mrs Birling — a piece of gross ",
+    before: "I think it was simply a piece of gross ",
     blank: "impertinence",
     accept: ["impertinence"],
     after: ".",
@@ -255,7 +255,7 @@ const QUOTE_BLANKS: readonly QuoteBlankItem[] = [
   {
     speaker: "Eric Birling",
     act: "Act 3",
-    before: "You killed her — and the child she'd have had too — my own child — your own ",
+    before: "You killed her — and the child she'd have had too — my child — your own ",
     blank: "grandchild",
     accept: ["grandchild"],
     after: ".",
@@ -483,7 +483,7 @@ const SPEAKER_ITEMS: readonly SpeakerItem[] = [
     note: "Treats working-class women as morally subhuman.",
   },
   {
-    quote: "She called herself Mrs Birling — a piece of gross impertinence.",
+    quote: "I think it was simply a piece of gross impertinence — quite deliberate.",
     context: "Act 2, explaining why she refused charity aid",
     speaker: "Sybil Birling",
     accept: ["Sybil Birling", "Mrs Birling", "Sybil"],
@@ -519,7 +519,7 @@ const SPEAKER_ITEMS: readonly SpeakerItem[] = [
     note: "Epitomises frozen aristocratic/bourgeois callousness.",
   },
   {
-    quote: "I didn't install her there in order to make love to her... Though it happened afterwards.",
+    quote: "I didn't install her there so that I could make love to her.",
     context: "Act 2, confessing about Charlie Brunswick's rooms",
     speaker: "Gerald Croft",
     accept: ["Gerald Croft", "Gerald"],
@@ -537,7 +537,7 @@ const SPEAKER_ITEMS: readonly SpeakerItem[] = [
     note: "Shows how privileged men could exit cleanly while Daisy fell back into destitution.",
   },
   {
-    quote: "That man wasn't a police officer... There's no Inspector Goole on the police.",
+    quote: "That man wasn't a police officer.",
     context: "Act 3, returning after speaking to a sergeant",
     speaker: "Gerald Croft",
     accept: ["Gerald Croft", "Gerald"],
@@ -573,7 +573,7 @@ const SPEAKER_ITEMS: readonly SpeakerItem[] = [
     note: "Confirms the opening set note 'not cosy and homelike'.",
   },
   {
-    quote: "You killed her — and the child she'd have had too — my own child — your own grandchild.",
+    quote: "You killed her — and the child she'd have had too — my child — your own grandchild.",
     context: "Act 3, confronting his mother over her charity refusal",
     speaker: "Eric Birling",
     accept: ["Eric Birling", "Eric"],
@@ -793,7 +793,7 @@ const METHOD_ITEMS: readonly MethodItem[] = [
     hint: "Two words: 'dramatic ___'.",
   },
   {
-    extract: "Birling (1912): *'The Germans don't want war. Nobody wants war... fiddlesticks!'*",
+    extract: "Birling (1912): *'...war's inevitable. And to that I say — fiddlesticks! The Germans don't want war. Nobody wants war...'*",
     questionStem: "Name the dramatic technique operating when post-Blitz 1945 spectators hear Birling dismiss the possibility of war.",
     tier3Stem: "Identify the AO2 technique exploiting the thirty-three-year gap between 1912 setting and 1945 performance.",
     accept: ["dramatic irony", "irony"],
@@ -977,7 +977,7 @@ const METHOD_ITEMS: readonly MethodItem[] = [
     hint: "Six-letter Greek noun starting with 'hub-'.",
   },
   {
-    extract: "Eric (Act 3): *'you killed her — and the child she'd have had too — my own child — your own grandchild.'*",
+    extract: "Eric (Act 3): *'you killed her — and the child she'd have had too — my child — your own grandchild.'*",
     questionStem: "Which punctuation mark ('em-___') fractures Eric's syntax here to convey breathless emotional breakdown?",
     tier3Stem: "Identify the AO2 syntactic punctuation mark Priestley repeats to mime Eric's fractured grief and escalate blame onto Sybil.",
     accept: ["dash", "em-dash", "em dash", "dashes"],
@@ -1014,7 +1014,7 @@ export const drills: Drill[] = [
   {
     id: "lit-inspector-calls.quote-completion",
     topicId: "lit-inspector-calls",
-    title: "Closed-Book Micro-Quotation Completion",
+    title: "Micro-Quotation Completion",
     level: 1,
     guideRef: "capitalism-vs-social-responsibility",
     generate(rng, tier) {
@@ -1023,8 +1023,8 @@ export const drills: Drill[] = [
         tier === 1
           ? `Complete this **${item.act}** quotation (**${item.speaker}**):\n\n*"${item.before}___${item.after}"*\n\n*(Clue: ${item.clue}. Type one word.)*`
           : tier === 2
-            ? `Fill in the exact missing word for Edexcel 4ET1 closed-book recall (**${item.speaker}**, ${item.act}):\n\n*"${item.before}___${item.after}"*`
-            : `**Grade-9 Closed-Book Recall (${item.act})** — supply the exact keyword that unlocks this AO2 point (*${item.ao2}*):\n\n*"${item.before}___${item.after}"*`;
+            ? `Fill in the exact missing word for Edexcel 4ET1 quotation recall (**${item.speaker}**, ${item.act}):\n\n*"${item.before}___${item.after}"*`
+            : `**Grade-9 Quotation Recall (${item.act})** — supply the exact keyword that unlocks this AO2 point (*${item.ao2}*):\n\n*"${item.before}___${item.after}"*`;
       return {
         prompt,
         answer: { type: "text", accept: item.accept, display: item.blank },
@@ -1057,7 +1057,7 @@ export const drills: Drill[] = [
               ]
             : [
                 `Attribute this quotation to the exact character construct (*${item.note}*):\n\n*"${item.quote}"*`,
-                `**Closed-Book Voice Check** — which character speaks this line, illustrating that *${item.note.toLowerCase()}*?\n\n*"${item.quote}"*`,
+                `**Voice Check** — which character speaks this line, illustrating that *${item.note.toLowerCase()}*?\n\n*"${item.quote}"*`,
               ];
       return {
         prompt: rng.pick(variants),

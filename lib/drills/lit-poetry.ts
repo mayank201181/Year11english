@@ -41,7 +41,7 @@ const ANTHOLOGY: readonly AnthologyEntry[] = [
     acceptForm: ["free verse", "dramatic monologue"],
     quotes: [
       "\"I am not yet born; O hear me. / Let not the bloodsucking bat or the rat or the stoat\"",
-      "\"tall walls wall me, / stone cold focus\"",
+      "\"with tall walls wall me, / with strong drugs dope me, with wise lies lure me\"",
       "\"Let them not make me a stone and let them not spill me. / Otherwise kill me.\"",
     ],
     craftNote: "Cascading step-indented free-verse stanzas with liturgical anaphora ending in a stark 2-line ultimatum.",
@@ -172,7 +172,7 @@ const ANTHOLOGY: readonly AnthologyEntry[] = [
       "\"He cooked like a person / dancing / in a yoga meditation\"",
       "\"seasoning none of my life / the same way twice\"",
     ],
-    craftNote: "Seven slender enjambed free-verse stanzas pivoting from grief ('How I miss my father.') to celebratory gratitude ('!').",
+    craftNote: "Six slender enjambed free-verse stanzas pivoting from grief ('How I miss my father.') to celebratory gratitude ('!').",
   },
   {
     title: "War Photographer",
@@ -184,7 +184,7 @@ const ANTHOLOGY: readonly AnthologyEntry[] = [
     form: "sestets",
     acceptForm: ["sestets", "regular sestets"],
     quotes: [
-      "\"In his darkroom he is finally alone / with spools of suffering set out in ordered rows.\"",
+      "\"In his dark room he is finally alone / with spools of suffering set out in ordered rows.\"",
       "\"Belfast. Beirut. Phnom Penh. All flesh is grass.\"",
       "\"The reader's eyeballs prick / with tears between the bath and pre-lunch beers.\"",
     ],
@@ -357,7 +357,7 @@ const POETIC_DEVICES: readonly PoeticDeviceItem[] = [
   },
   {
     example: "\"Into the silent noise his hangnail made\" (*Half-past Two*)",
-    question: "What two-word figurative term names fusing two directly contradictory words side by side (*\"silent noise\"*, *\"fearful symmetry\"*)?",
+    question: "What figurative term names fusing two directly contradictory words side by side (*\"silent noise\"*, *\"fearful symmetry\"*)?",
     term: "oxymoron",
     accept: ["oxymoron"],
     trap: "simile",
@@ -453,7 +453,7 @@ const PAIRING_PROMPTS: readonly PairingPrompt[] = [
   {
     theme: "childhood nostalgia and memories of a parent",
     anchor: "Piano (D.H. Lawrence)",
-    clue: "Name the 7-stanza free-verse Anthology poem by Alice Walker that *celebrates* a father's legacy rather than weeping in regression.",
+    clue: "Name the 6-stanza free-verse Anthology poem by Alice Walker that *celebrates* a father's legacy rather than weeping in regression.",
     bestPartner: "Poem at Thirty-Nine",
     acceptPartner: ["Poem at Thirty-Nine", "Poem at 39"],
     wrongPartner: "The Tyger",
@@ -666,7 +666,7 @@ export const drills: Drill[] = [
         const variant = rng.int(0, 1);
         const stem =
           variant === 0
-            ? `Edexcel Part 2 Comparison (**${p.theme}**): the exam paper prints ***${p.anchor}***. ${p.clue}`
+            ? `Edexcel Paper 1 Section B comparison (**${p.theme}**): the exam paper prints ***${p.anchor}***. ${p.clue}`
             : `To compare **${p.theme}** against ***${p.anchor}***: ${p.clue}`;
         return {
           prompt: stem,

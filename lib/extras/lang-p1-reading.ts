@@ -4,7 +4,7 @@ export const extras: TopicExtras = {
   hook:
     "Why can two readers look at the exact same 500-word travelogue and walk out of the exam hall 25 marks apart? Because average readers read *for plot* ('what happened next?'), whereas Grade-9 readers read like forensic film editors — spotting where a single verb, colon, or camera zoom betrays what the writer refuses to say aloud.",
   didYouKnow: [
-    "In eye-tracking studies of senior IGCSE examiners, markers spend less than two seconds skimming long copied quotes — their eyes lock straight onto **analytical verbs** (*implies, undercuts, juxtaposes, exposes*) and **single-word zooms**.",
+    "Examiners' reports repeatedly warn that long copied quotations earn little credit — what markers look for is **analytical verbs** (*implies, undercuts, juxtaposes, exposes*) and **single-word zooms**.",
     "The phrase *'makes the reader want to read on'* appears thousands of times every summer exam series and earns **zero credit** on OxfordAQA mark schemes because it could be pasted onto *any* sentence from *any* text ever written.",
     "Travel writers like Bill Bryson, Dervla Murphy, and Robert Macfarlane deliberately pair **Latinate scientific nouns** with **blunt Anglo-Saxon monosyllables** to shift tone from scholarly authority to physical vulnerability inside a single clause.",
     "OxfordAQA 9270 Paper 1 Section A divides its unseen non-fiction text into **numbered sections** specifically so candidates can navigate low-tariff boundary questions accurately before synthesising the whole arc at the end.",
@@ -21,7 +21,7 @@ export const extras: TopicExtras = {
         "Draft one sentence embedding the micro-quote seamlessly into your own grammar — read it aloud: if there is a clunky bump before the quote marks, smooth the syntax.",
       ],
       maths:
-        "Compressing quotations from 18 words down to 3 words saves ~45 seconds per paragraph while forcing **word-level precision (AO1/AO2)** instead of Band-2 paraphrase.",
+        "Compressing quotations from 18 words down to 3 words saves ~45 seconds per paragraph while forcing **word-level precision (AO1 reading)** instead of Band-2 paraphrase.",
     },
     {
       title: "Four-Panel Cinema Storyboard",

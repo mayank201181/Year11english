@@ -142,7 +142,7 @@ export const guide: TopicGuide = {
             "Both sources present urban greenery as an essential antidote to city stress that strengthens civic harmony; however, whereas Source B's Victorian report frames parks paternalistically as tools of moral discipline to enforce 'orderly Sabbath conduct' among labourers, Source E grounds their value in clinical physiology and horizontal community bonds, citing a '22% drop in salivary cortisol' alongside heightened 'neighbourhood trust'.",
           yourTurn: {
             question:
-              "Which single adjective in the worked answer precisely describes an authority figure managing people 'for their own good' from above, as seen in Source B's attitude toward tenement labourers?",
+              "Which single word in the worked answer (give its adjective form) precisely describes an authority figure managing people 'for their own good' from above, as seen in Source B's attitude toward tenement labourers?",
             answer: {
               type: "text",
               accept: ["paternalistic", "paternalistically"],
@@ -181,7 +181,7 @@ export const guide: TopicGuide = {
       body:
         "A writer's **perspective** (viewpoint) is the lens through which they judge their subject; their **tone** is the audible attitude of their voice on the page — and neither stays frozen from paragraph 1 to the ending.\n\n### Upgrading Banished Vague Words into Grade-9 Tone Precision\nBan *'positive'*, *'negative'*, *'biased'*, and *'emotional'* from your essays. Replace them with exact attitude adjectives:\n\n| Crude Umbrella | Grade-9 Precision Vocabulary |\n|---|---|\n| *'Negative / Angry'* | **Indignant**, **scathing**, **corrosive**, **exasperated**, **alarmist**, **contemptuous** |\n| *'Funny / Light'* | **Sardonic**, **self-deprecating**, **wry**, **satirical**, **tongue-in-cheek**, **irreverent** |\n| *'Sad / Nostalgic'* | **Elegiac**, **wistful**, **rueful**, **poignant**, **sombre**, **disillusioned** |\n| *'Neutral / Sensible'* | **Pragmatic**, **clinical**, **measured**, **dispassionate**, **forensic**, **ambivalent** |\n| *'Positive / Excited'* | **Reverent**, **evangelical**, **buoyant**, **vindicated**, **celebratory**, **fervent** |\n\n### Explaining WHY Viewpoints Diverge + Tracking Tonal Pivots\nTo reach Level 4 on OxfordAQA viewpoint comparisons:\n1. **Anchor Attitude in Context:** Connect perspective to **positionality** — an eyewitness trapped inside an event writes with visceral immediacy, whereas a retrospective historian or policy auditor writes with detached hindsight.\n2. **Track the Internal Shift:** Skilled non-fiction writers rarely hold one monotone note. Spot where a writer begins **sceptical** and pivots to **reluctant awe**, or opens with **measured concession** before sharpening into **scathing indictment**.",
       diagram:
-        '<svg viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dual tonal trajectory graph comparing Writer A shifting from wry scepticism to reluctant awe against Writer B escalating from clinical detachment to urgent warning">' +
+        '<svg viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dual tonal trajectory graph comparing Writer A shifting from wry scepticism to reluctant awe against Writer C sliding from buoyant optimism to rueful disillusionment">' +
         '<rect x="8" y="8" width="624" height="204" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>' +
         '<text x="320" y="32" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#0f172a">Tracking Dynamic Tonal Trajectories Across Two Sources</text>' +
         '<line x1="70" y1="175" x2="590" y2="175" stroke="#94a3b8" stroke-width="1.5"/>' +
@@ -314,7 +314,7 @@ export const guide: TopicGuide = {
       strategies: [
         "Use **method verbs** in your analysis: *weaponises*, *undercuts*, *quantifies*, *humanises*, *satirises*, *concedes*.",
         "Pair one lexical/figurative choice with one syntactic/structural choice per text.",
-        "Ask: *Does this writer appeal to the reader's spreadsheet (logos), conscience (ethos), or gut (pathos)?*",
+        "Ask: *Does this writer appeal to the reader's spreadsheet (logos), trust in the writer's credibility (ethos), or gut (pathos)?*",
       ],
       thinkDeeper:
         "Why is **understatement (litotes)** sometimes far more devastating in broadsheet journalism than **hyperbole**? Because hyperbole risks sounding hysterical and easily dismissed, whereas cool understatement signals total self-control, forcing the reader to supply the outrage themselves.",
@@ -625,8 +625,8 @@ export const guide: TopicGuide = {
       },
       {
         name: "Paper 2A Pacing Rule",
-        formula: "~1.1 minutes per mark (≈ 45–50 mins total for 40 marks, including 4-min GAP-R pack triage).",
-        note: "Protects full 45 minutes for Paper 2B's 40-mark directed writing task.",
+        formula: "~1.5 minutes per mark (≈ 60 mins total for 40 marks, including reading the pack and the 4-min GAP-R triage).",
+        note: "Protects the full 60 minutes for Paper 2B's 40-mark directed writing task.",
       },
     ],
   },

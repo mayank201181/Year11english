@@ -327,7 +327,7 @@ const QUOTE_BLANKS: readonly QuoteBlank[] = [
     speaker: "Lady Macbeth",
     quoteWithBlank: "\"_____'s had, all's spent, / Where our desire is got without content\"",
     missing: "Nought",
-    accept: ["nought", "naught", "nothing"],
+    accept: ["nought", "naught"],
     trapWord: "All",
     trapFeedback: "Her rhyming couplet opens '**Nought**'s had, all's spent' — everything sacrificed for zero peace.",
     note: "Reveals Lady Macbeth's private emptiness immediately after gaining the crown.",

@@ -302,7 +302,7 @@ export const paper: ExamPaper = {
         "Quotations in Section A must always be rewritten in the student's own words."
       ],
       "answerIndex": 0,
-      "explanation": "Top-band AO2 responses embed 2–5 word micro-quotations and unpack the precise lexical or syntactic choice creating the effect; long unanalysed quote-dumps leave the examiner guessing which word mattered.",
+      "explanation": "Top-band reading (AO1) responses embed 2–5 word micro-quotations and unpack the precise lexical or syntactic choice creating the effect; long unanalysed quote-dumps leave the examiner guessing which word mattered.",
       "hints": [
         "Think about micro-quoting and word-level zoom versus dumping whole sentences."
       ]
@@ -409,7 +409,7 @@ export const paper: ExamPaper = {
         "High-action plots leave insufficient space for the mandatory five-paragraph discursive conclusion that OxfordAQA expects at the end of every narrative."
       ],
       "answerIndex": 1,
-      "explanation": "In 45 minutes (~450–650 words), a single small human moment explored in psychological and sensory depth earns far higher AO5/AO6 marks than breathlessly summarising a blockbuster plot; *'it was all a dream'* also destroys narrative stakes.",
+      "explanation": "In 45 minutes (~450–650 words), a single small human moment explored in psychological and sensory depth earns far higher writing (AO2) marks than breathlessly summarising a blockbuster plot; *'it was all a dream'* also destroys narrative stakes.",
       "hints": [
         "Think about depth of craft versus breathless plot summary in a 45-minute exam window.",
         "What happens to description when five huge events are squeezed into two pages?"
@@ -476,13 +476,13 @@ export const paper: ExamPaper = {
       "topicId": "lang-p1-composition",
       "guideRef": "sensory-zoom-atmosphere",
       "difficulty": "warmup",
-      "question": "In Paper 1 Section B of OxfordAQA 9270, how many composition tasks are printed on the question paper from which you choose **one** (descriptive, narrative, or discursive)?",
+      "question": "In Paper 1 Section B of OxfordAQA 9270, how many composition tasks are printed on the question paper from which you choose **one** (descriptive, imaginative/narrative, or argumentative/discursive)?",
       "answer": {
         "type": "number",
         "value": 3
       },
       "solution": [
-        "OxfordAQA 9270 Paper 1 Section B offers **3** tasks (one descriptive, one narrative, one discursive), and candidates answer **1** worth 40 marks."
+        "OxfordAQA 9270 Paper 1 Section B offers **3** tasks (drawn from descriptive, imaginative/narrative and argumentative/discursive writing), and candidates answer **1** worth 40 marks."
       ],
       "commonError": "Answering all three prompts instead of choosing one and crafting it deeply.",
       "hints": [
@@ -498,12 +498,12 @@ export const paper: ExamPaper = {
       "question": "Compare two student revisions of the same sentence:\n\n*Draft 1: \"The cerulean, lugubrious, lachrymose precipitation cascaded tumultuously upon the edifice.\"*\n*Draft 2: \"All afternoon, grey rain sluiced down the slate gable and pooled in the worn threshold.\"*\n\nWhy does an IGCSE examiner reward **Draft 2** higher than **Draft 1** for vocabulary?",
       "options": [
         "Draft 2 removes all descriptive modifiers and figurative detail, relying on plain factual reporting that OxfordAQA prefers over sensory imagery in Section B.",
-        "Draft 2 avoids polysyllabic Latinate vocabulary entirely, since AO6 penalises candidates whenever a descriptive sentence uses words of three or more syllables.",
-        "Draft 1 commits a grammatical comma splice between 'cerulean' and 'lugubrious', whereas Draft 2 earns full AO6 marks solely by using a fronted adverbial phrase.",
+        "Draft 2 avoids polysyllabic Latinate vocabulary entirely, since the mark scheme penalises candidates whenever a descriptive sentence uses words of three or more syllables.",
+        "Draft 1 commits a grammatical comma splice between 'cerulean' and 'lugubrious', whereas Draft 2 earns full technical-accuracy marks solely by using a fronted adverbial phrase.",
         "Draft 2 selects precise, natural verbs and concrete nouns ('sluiced', 'slate gable', 'worn threshold'), whereas Draft 1 suffers from strained, unnatural thesaurus-stuffing."
       ],
       "answerIndex": 3,
-      "explanation": "AO5/AO6 reward *selective precision* and idiomatic control ('sluiced', 'worn threshold'). Piling up mismatched dictionary words ('cerulean' means sky-blue, which contradicts grey rain; 'lachrymose precipitation' sounds unintentionally comic) breaks register.",
+      "explanation": "The AO2 writing criteria reward *selective precision* and idiomatic control ('sluiced', 'worn threshold'). Piling up mismatched dictionary words ('cerulean' means sky-blue, which contradicts grey rain; 'lachrymose precipitation' sounds unintentionally comic) breaks register.",
       "hints": [
         "Check whether 'cerulean' (bright sky-blue) even makes sense for dismal rain!",
         "Think about authentic precision versus artificial thesaurus-stuffing.",
