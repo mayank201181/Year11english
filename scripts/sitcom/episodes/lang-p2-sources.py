@@ -144,7 +144,7 @@ challenge(
 )
 
 L("vani", "Four-minute GAP-R triage, conceptual BRIDGE synthesis, tonal pivots, and woven WEAVE paragraphs — ready!", mood="happy", shot="wide", boardClear=True, board="60 MINS SECTION A · 60 MINS SECTION B")
-L("mum", "And keep fifty-five minutes clear for Section B, where you transform those facts into your own rhetoric!", mood="excited", shot="two")
+L("mum", "And keep sixty minutes clear for Section B, where you transform those facts into your own rhetoric!", mood="excited", shot="two")
 L("quill", "Class dismissed — keep your quotes micro, your hinges sharp, and your eyebrows suitably sardonic!", mood="smug", shot="close")
 sfx("ding")
 

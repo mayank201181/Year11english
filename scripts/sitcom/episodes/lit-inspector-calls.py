@@ -85,7 +85,7 @@ L("dad", "When I called my balcony gazebo unsinkable, that was poetic confidence
 
 # ---------------- ACT 2: STAGECRAFT, LIGHTING, PROPS & GENERATIONS ----------------
 scene("living", [("vani", 260), ("quill", 580), ("mum", 900)], "ACT TWO · STAGECRAFT CHECK")
-L("vani", "Since Paper Two is closed book with no extract, how do I win top marks for dramatic craft?", mood="thinking", shot="two", prop="tablet")
+L("vani", "Since Paper Two is open book but prints no extract, how do I win top marks for dramatic craft?", mood="thinking", shot="two", prop="tablet")
 L("quill", "Treat the script as theatre, not a novel! Quote Priestley's opening set description.", mood="teach", shot="close", boardClear=True, diagram=DIAG_STAGECRAFT, board="Set: not cosy and homelike")
 L("vani", "Substantial and heavily comfortable, but not cosy and homelike! Solid wealth masking emotional coldness.", mood="happy", shot="close")
 L("quill", "Then track the lighting! Pink and intimate rose-tinted illusion snaps to brighter and harder courtroom glare!", mood="excited", shot="two", board="Ring prop tracks Sheila's arc")

@@ -208,7 +208,7 @@ export const practice: TopicPractice = {
       options: [
         "Because biographical knowledge of the Anthology poets is assessed separately in a dedicated Paper 1 Section C essay.",
         "Because Edexcel examiners assume lyric poets invent purely fictional scenarios that never draw upon personal life.",
-        "Because AO4 biographical context is rewarded exclusively on Part 1 Unseen Modern Poetry rather than the set Anthology.",
+        "Because AO4 biographical context is rewarded exclusively on Section A Unseen Poetry rather than the set Anthology.",
         "Because AO4 context carries zero marks in Paper 1 Sections A and B — only AO2 (craft) and AO3 (comparison) are credited.",
       ],
       answerIndex: 3,
@@ -384,7 +384,7 @@ export const practice: TopicPractice = {
             },
           ],
           hints: [
-            "Four-word title naming an age just before forty.",
+            "Three-word title (the last word is hyphenated) naming an age just before forty.",
             "Opens with the refrain 'How I miss my father.'",
           ],
           solution: [
@@ -1162,7 +1162,7 @@ export const practice: TopicPractice = {
       question:
         "In Robert Browning's ***My Last Duchess***, the Duke claims *\"Even had you skill / In speech — which I have not —\"* in the middle of a dazzlingly manipulative fifty-six-line dramatic monologue. What classical rhetorical ploy is the Duke using, and how does Browning turn it against him?",
       options: [
-        "Paralipsis / false modesty (apophasis): feigning blunt inarticulacy so his veiled threat to the envoy sounds like plain honesty, creating dramatic irony that exposes his narcissism.",
+        "False modesty (affected modesty): feigning blunt inarticulacy so his veiled threat to the envoy sounds like plain honesty, creating dramatic irony that exposes his narcissism.",
         "Sincere self-deprecation (humilitas): confessing awkward stage fright before a foreign diplomat so the reader sympathises deeply with an anxious widower struggling to voice his grief.",
         "Sustained pathetic fallacy: projecting the Duke's unpolished courtly manners onto Ferrara's gloomy autumn architecture to signal his regret over neglecting his late wife.",
         "Tragic anagnorisis: undergoing a sudden moment of moral self-recognition mid-speech as the repentant Duke realises his jealous obsession destroyed an innocent woman and begs pardon.",
@@ -1359,16 +1359,16 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "anthology-comparative-thesis",
       question:
-        "Suppose Edexcel Paper 1 Part 2 asks: *\"Compare how the writer of **Blessing** and the writer of **one other Anthology poem** present **moments of intense emotion or transformation**.\"* Which pairing and structural argument gives the richest **AO2 + AO3** scope?",
+        "Suppose Edexcel Paper 1 Section B asks: *\"Compare how the writer of **Blessing** and the writer of **one other Anthology poem** present **moments of intense emotion or transformation**.\"* Which pairing and structural argument gives the richest **AO2 + AO3** scope?",
       options: [
         "Pair Blessing with Search For My Tongue: both use dynamic free verse and organic metaphors ('liquid sun' / 'blossoms out of my mouth') to chart rebirth from deprivation or rot — one communal and physical, the other linguistic.",
         "Pair Blessing with My Last Duchess: argue that both poets employ strict rhyming heroic couplets to celebrate generous communal sharing as wealthy patrons distribute precious treasures among grateful local citizens.",
-        "Pair Blessing with Search For My Tongue by focusing four paragraphs on Mumbai's monsoon infrastructure and Indian language politics, since detailed AO4 socio-historical context secures the majority of Part 2 marks.",
-        "Pair Blessing with the Part 1 Unseen Modern Poem printed earlier on the exam paper: comparing a studied Anthology poem against the unseen text demonstrates superior AO3 spontaneity and satisfies the Part 2 rubric.",
+        "Pair Blessing with Search For My Tongue by focusing four paragraphs on Mumbai's monsoon infrastructure and Indian language politics, since detailed AO4 socio-historical context secures the majority of Section B marks.",
+        "Pair Blessing with the Section A Unseen Poem printed earlier on the exam paper: comparing a studied Anthology poem against the unseen text demonstrates superior AO3 spontaneity and satisfies the Section B rubric.",
       ],
       answerIndex: 0,
       hints: [
-        "Never pair Part 2 with the Part 1 Unseen poem — Part 2 MUST compare two Anthology poems!",
+        "Never pair Section B with the Section A Unseen poem — Section B MUST compare two Anthology poems!",
         "Look at the structural mirror between *Blessing* (drought -> burst pipe epiphany) and *Search For My Tongue* (rot -> blossoming rebirth).",
         "Notice how you get BOTH deep similarity (free-verse transformation) AND crisp divergence (communal water vs personal language)!",
       ],

@@ -183,7 +183,7 @@ export const practice: TopicPractice = {
       question:
         "Fill the gap with the exact error-free word (`affect` or `effect`):\n\n*\"Prolonged sleep deprivation can severely ______ a teenager's concentration.\"*",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["affect"],
         display: "affect",
       },
@@ -461,7 +461,7 @@ export const practice: TopicPractice = {
           question:
             "Write the **correct spelling** of the notoriously misspelt 10-letter adverb in this sentence (fixing *'definately'*):\n\n*\"Unchecked light pollution will __________ alter nocturnal bird migration.\"*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["definitely"],
             display: "definitely",
           },
@@ -483,7 +483,7 @@ export const practice: TopicPractice = {
           question:
             "Write the **correct spelling** of the 8-letter verb/adjective in this sentence (fixing *'seperate'*):\n\n*\"Glass partitions __________ the quiet reading room from the bustling foyer.\"*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["separate"],
             display: "separate",
           },
@@ -503,7 +503,7 @@ export const practice: TopicPractice = {
           question:
             "Fill the gap with the exact error-free homophone (`their` or `there`):\n\n*\"Along the storm-battered quay, fishermen stowed _____ salt-stiffened nets inside stone sheds.\"*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["their"],
             display: "their",
           },
@@ -886,7 +886,7 @@ export const practice: TopicPractice = {
           question:
             "Write the **correct spelling** of the 9-letter adjective in this sentence (fixing *'neccessary'*):\n\n*\"Strict marine reserves are __________ to let overfished reefs recover.\"*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["necessary"],
             display: "necessary",
           },
@@ -908,7 +908,7 @@ export const practice: TopicPractice = {
           question:
             "Write the **correct spelling** of the 13-letter noun in this sentence (fixing *'accomodation'*):\n\n*\"Seasonal workers struggled to afford coastal __________ during August.\"*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["accommodation"],
             display: "accommodation",
           },
@@ -928,7 +928,7 @@ export const practice: TopicPractice = {
           question:
             "Write the **10-letter moral noun** (meaning *inner sense of right and wrong*, NOT the adjective *conscious*) that completes this sentence:\n\n*\"Whistleblowers follow their __________ even when silence would protect their careers.\"*",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["conscience"],
             display: "conscience",
           },
@@ -1082,7 +1082,7 @@ export const practice: TopicPractice = {
           question:
             "Write a **3-sentence descriptive passage** about a sudden thunderstorm breaking over a crowded street market that demonstrates the **3-Speed Cadence**:\n1. A **fronted participial or prepositional opener**.\n2. An expansive **multi-clause sentence** using **polysyndeton or asyndeton** + **paired dashes or a semicolon**.\n3. A stark **2–5 word minor or simple drop** at the close. *(4 marks)*",
           modelAnswer:
-            "Above the tangled canvas awnings, bruised cumulonimbus anvils swallowed the afternoon sun in one metallic blink. First fat warm drops pitted the dust, pelted brass spice-trays, hissed across sizzling flatbread griddles — a sudden silver curtain — and sent stallholders scrambling beneath flapping tarpaulins; gutters overflowed within breaths. Only rain spoke now.",
+            "Above the tangled canvas awnings, bruised cumulonimbus anvils swallowed the afternoon sun in one metallic blink. First fat warm drops pitted the dust, pelted brass spice-trays, hissed across sizzling flatbread griddles — a sudden silver curtain — sent stallholders scrambling beneath flapping tarpaulins; gutters overflowed within breaths. Only rain spoke now.",
           markScheme: [
             {
               point: "Begins Sentence 1 with a fronted prepositional or participial phrase.",

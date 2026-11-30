@@ -436,7 +436,7 @@ Reserve the **final 5 minutes** of Section B strictly for the **PACE Audit**:
             question:
               "Complete this rule accurately: write the exact possessive determiner form meaning 'belonging to it' (as in 'the gull spread ___ wings'), with NO contraction apostrophe.",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["its"],
               display: "its",
             },

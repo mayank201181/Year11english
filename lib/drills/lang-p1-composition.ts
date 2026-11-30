@@ -8,6 +8,8 @@ interface CompCase {
   display: string;
   trapTerm?: string[];
   trapFeedback?: string;
+  /** Spelling / homophone items: the answer must be spelt exactly (no typo tolerance). */
+  exact?: boolean;
   why: string;
 }
 
@@ -33,7 +35,7 @@ function generateItem(
       : undefined;
   return {
     prompt,
-    answer: { type: "text" as const, accept: item.answer, display: item.display },
+    answer: { type: "text" as const, accept: item.answer, display: item.display, ...(item.exact ? { exact: true } : {}) },
     traps,
     hint: `Target clue: ${item.clue}.`,
     solution: [item.why],
@@ -416,6 +418,7 @@ const PUNCT_T3: readonly CompCase[] = [
 const SPAG_T1: readonly CompCase[] = [
   {
     sample: "GAP FILL: The returning fishermen hung _____ salt-stiffened oilskins behind the door. (there / their)",
+    exact: true,
     clue: "5-letter possessive determiner meaning 'belonging to them'",
     answer: ["their"],
     display: "their",
@@ -425,6 +428,7 @@ const SPAG_T1: readonly CompCase[] = [
   },
   {
     sample: "GAP FILL: Chronic noise pollution can severely ______ childhood reading memory. (affect / effect)",
+    exact: true,
     clue: "6-letter transitive verb meaning 'to influence or harm'",
     answer: ["affect"],
     display: "affect",
@@ -434,6 +438,7 @@ const SPAG_T1: readonly CompCase[] = [
   },
   {
     sample: "SPELL CHECK: Fix the misspelt adverb 'definately' in 'This policy will definately backfire.'",
+    exact: true,
     clue: "10-letter correct spelling built on root 'finite'",
     answer: ["definitely"],
     display: "definitely",
@@ -441,6 +446,7 @@ const SPAG_T1: readonly CompCase[] = [
   },
   {
     sample: "SPELL CHECK: Fix 'seperate' in 'Stone walls seperate the two orchards.'",
+    exact: true,
     clue: "8-letter correct spelling ('a rat' inside)",
     answer: ["separate"],
     display: "separate",
@@ -448,6 +454,7 @@ const SPAG_T1: readonly CompCase[] = [
   },
   {
     sample: "SPELL CHECK: Fix 'neccessary' in 'Clean water is neccessary for survival.'",
+    exact: true,
     clue: "9-letter correct spelling (1 collar 'c', 2 sleeves 'ss')",
     answer: ["necessary"],
     display: "necessary",
@@ -455,6 +462,7 @@ const SPAG_T1: readonly CompCase[] = [
   },
   {
     sample: "GAP FILL: Beyond the granite breakwater, _____ stood a solitary rusted beacon. (their / there)",
+    exact: true,
     clue: "5-letter adverb/existential word containing 'here'",
     answer: ["there"],
     display: "there",
@@ -464,6 +472,7 @@ const SPAG_T1: readonly CompCase[] = [
   },
   {
     sample: "GAP FILL: The new curfew had an immediate calming ______ on street congestion. (affect / effect)",
+    exact: true,
     clue: "6-letter noun meaning 'result or outcome' after 'calming'",
     answer: ["effect"],
     display: "effect",
@@ -473,6 +482,7 @@ const SPAG_T1: readonly CompCase[] = [
   },
   {
     sample: "SPELL CHECK: Fix 'accomodation' in 'Hostel accomodation was scarce in July.'",
+    exact: true,
     clue: "13-letter correct spelling with twin double letters (cc + mm)",
     answer: ["accommodation"],
     display: "accommodation",
@@ -483,6 +493,7 @@ const SPAG_T1: readonly CompCase[] = [
 const SPAG_T2: readonly CompCase[] = [
   {
     sample: "HOMOPHONE FIX: Replace 'conscious' in 'A just judge must obey her moral conscious.'",
+    exact: true,
     clue: "10-letter moral noun ('con' + 'science')",
     answer: ["conscience"],
     display: "conscience",
@@ -490,6 +501,7 @@ const SPAG_T2: readonly CompCase[] = [
   },
   {
     sample: "SPELL CHECK: Fix 'priviledge' in 'Access to libraries should be a right, not a priviledge.'",
+    exact: true,
     clue: "9-letter correct spelling (ZERO letter 'd')",
     answer: ["privilege"],
     display: "privilege",
@@ -497,6 +509,7 @@ const SPAG_T2: readonly CompCase[] = [
   },
   {
     sample: "SPELL CHECK: Fix 'enviroment' in 'Industrial runoff poisoned the river enviroment.'",
+    exact: true,
     clue: "11-letter correct spelling keeping the silent 'n' before 'm'",
     answer: ["environment"],
     display: "environment",
@@ -518,6 +531,7 @@ const SPAG_T2: readonly CompCase[] = [
   },
   {
     sample: "CONFUSABLE FIX: 'Her closing paragraph made a subtle literary ___ to Greek myth.' (illusion / allusion)",
+    exact: true,
     clue: "8-letter noun starting with 'a' meaning 'indirect literary reference' (NOT optical trick 'illusion')",
     answer: ["allusion"],
     display: "allusion",
@@ -534,6 +548,7 @@ const SPAG_T2: readonly CompCase[] = [
   },
   {
     sample: "SPELL CHECK: Fix 'occured' in 'A sudden tonal shift occured in Paragraph 3.'",
+    exact: true,
     clue: "8-letter past-tense spelling doubling the final 'r' ('occurred')",
     answer: ["occurred"],
     display: "occurred",
@@ -553,6 +568,7 @@ const SPAG_T3: readonly CompCase[] = [
   },
   {
     sample: "REGISTER FIX: 'Impartial inquiry chairs must remain completely ___ throughout proceedings.' (disinterested / uninterested)",
+    exact: true,
     clue: "13-letter adjective ('dis__________') meaning 'impartial / free of personal bias' (NOT bored 'uninterested')",
     answer: ["disinterested"],
     display: "disinterested",
@@ -562,6 +578,7 @@ const SPAG_T3: readonly CompCase[] = [
   },
   {
     sample: "LEXICAL FIX: 'The new timetable will ___ against working parents.' (mitigate / militate)",
+    exact: true,
     clue: "8-letter formal verb ('mili____') followed by 'against', meaning 'weigh heavily / operate against'",
     answer: ["militate"],
     display: "militate",
@@ -571,6 +588,7 @@ const SPAG_T3: readonly CompCase[] = [
   },
   {
     sample: "SPELL CHECK: Fix 'embarass' in 'Public league tables can embarass struggling schools.'",
+    exact: true,
     clue: "9-letter correct spelling with double 'rr' AND double 'ss'",
     answer: ["embarrass"],
     display: "embarrass",
@@ -578,6 +596,7 @@ const SPAG_T3: readonly CompCase[] = [
   },
   {
     sample: "SPELL CHECK: Fix 'rythm' in 'Varied clause lengths control prose rythm.'",
+    exact: true,
     clue: "6-letter correct Greek spelling ('r-h-y-t-h-m')",
     answer: ["rhythm"],
     display: "rhythm",
@@ -585,6 +604,7 @@ const SPAG_T3: readonly CompCase[] = [
   },
   {
     sample: "HOMOPHONE FIX: 'The headteacher outlined the foundational ___ of fairness.' (principal / principle)",
+    exact: true,
     clue: "9-letter noun ending '-le' meaning 'moral rule or fundamental truth'",
     answer: ["principle"],
     display: "principle",
@@ -601,6 +621,7 @@ const SPAG_T3: readonly CompCase[] = [
   },
   {
     sample: "SPELL CHECK: Fix 'maintanance' in 'Regular bridge maintanance prevents costly closures.'",
+    exact: true,
     clue: "11-letter correct spelling ('main-ten-ance', NOT '-tain-')",
     answer: ["maintenance"],
     display: "maintenance",

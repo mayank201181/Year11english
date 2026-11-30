@@ -44,7 +44,7 @@ freeze("FOUR FELONIES IN ONE!", dur=2.5)
 poof("quill", 550)
 L("quill", "Put that tablet down immediately! My fountain pen nearly fainted.", mood="shock", shot="wide")
 L("vani", "Quill! You teleported right onto our coffee table rug! Was my letter not passionate enough?", mood="annoyed", shot="two")
-L("quill", "Passionate? You paired Dear Sir with Yours sincerely, cited an exam insert, stuffed twin adjectives, and spliced a comma!", mood="teach", shot="close")
+L("quill", "Passionate? You paired Dear Sir with Yours sincerely, cited an exam insert, stuffed synonym adjectives, and spliced a comma!", mood="teach", shot="close")
 
 title()
 
@@ -89,7 +89,7 @@ L("vani", "Okay, how do I upgrade a nagging rhetorical question like Do you not 
 L("quill", "Deploy hypophora! Pose a sharp question and immediately answer it yourself so the audience cannot wriggle away.", mood="excited", shot="close", board="Hypophora: Ask + Answer")
 L("teacher", "Try this: What does padlocking Saturday desks actually save? Barely pennies on the ledger, at the price of student ambition.", mood="teach", shot="two")
 L("vani", "Ooh, that snaps shut! What about my atrocious, horrific, and devastating rule of three?", mood="excited", shot="close")
-L("teacher", "Replace twin adjectives with an escalating tricolon that widens the lens: it narrows a pupil's curiosity, weakens our schools, and rations opportunity.", mood="happy", shot="close", boardClear=True, board="Escalating Tricolon: Zoom Out")
+L("teacher", "Replace stacked synonyms with an escalating tricolon that widens the lens: it narrows a pupil's curiosity, weakens our schools, and rations opportunity.", mood="happy", shot="close", boardClear=True, board="Escalating Tricolon: Zoom Out")
 L("quill", "Pair that with antithesis across balanced clauses: libraries are not a nostalgic luxury for the few, rather they are a study lifeline for the many!", mood="smug", shot="two", board="Antithesis: Not X, but Y")
 L("vani", "And if I want cool broadsheet wit instead of shouting?", mood="thinking", shot="two")
 L("quill", "Use litotes, ironic understatement that negates the opposite: bolting thirty students out in the rain is scarcely a triumph of civic planning!", mood="teach", shot="close", board="Litotes: Scarcely a triumph")

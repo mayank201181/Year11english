@@ -1,5 +1,5 @@
 # Episode 8: Poetry & Unseen — "Sixteen Poems Walk Into An Exam"
-# Pearson Edexcel 4ET1 Paper 1 Section A (Part 1 Unseen AO2 + Part 2 Anthology AO2 + AO3)
+# Pearson Edexcel 4ET1 Paper 1 Section A (Unseen AO2) + Section B (Anthology AO2 + AO3)
 
 EP = dict(
     topic="lit-poetry",
@@ -51,8 +51,8 @@ title()
 
 # --- SCENE 1: ANTHOLOGY PART 2 — ZERO AO4 & WOVEN HINGE PAIRS ---
 scene("classroom", [("vani", 280), ("quill", 640), ("teacher", 960)], "Holo-Library · Anthology Vault")
-L("teacher", "Let us clear the fog on Paper One Section A, Vanishree. Part One is Unseen Modern Poetry, testing pure craft.", mood="teach", shot="wide")
-L("teacher", "Part Two compares two of your sixteen Anthology poems on craft and comparison — zero context marks!", mood="determined", shot="two")
+L("teacher", "Let us clear the fog on Paper One Sections A and B, Vanishree. Section A is Unseen Modern Poetry, testing pure craft.", mood="teach", shot="wide")
+L("teacher", "Section B compares two of your sixteen Anthology poems on craft and comparison — zero context marks!", mood="determined", shot="two")
 L("vani", "Zero marks for Browning's Italian holiday? Phew! Wait — why was my Poem A then Poem B plan a trap?", mood="worried", shot="close")
 L("quill", "Because while you write twenty minutes on Poem A alone, your comparison score sits frozen at zero!", mood="teach", shot="close", boardClear=True, board="Part II: AO2 Craft + AO3 Comparison", diagram=SVG_HINGE)
 L("quill", "Write three woven hinge paragraphs instead: Form and Voice, Imagery and Sound, then Voltas and Endings.", mood="determined", shot="close", board="Both X, yet whereas Poet A..., Poet B...")
@@ -94,7 +94,7 @@ L("quill", "While Keats truncates every fourth ballad line to starve his palely 
 L("dad", "Now pair childhood time: U.A. Fanthorpe's Half-past Two with Vernon Scannell's Hide and Seek!", mood="happy", shot="two", boardClear=True, board="Half-past Two: eleven airy tercets")
 L("vani", "Fanthorpe's eleven tercets and compound words like Gettinguptime free the boy into a clockless land.", mood="determined", shot="close", board="Hide and Seek: single claustrophobic block")
 L("vani", "Whereas Scannell's unbroken stanza block traps the hiding child until the darkening garden leaves him abandoned!", mood="excited", shot="close")
-L("dad", "Four left! Rudyard Kipling's If, Sujata Bhatt's Search For My Tongue, William Blake's The Tyger, and Imtiaz Dharker's Blessing!", mood="excited", shot="wide")
+L("dad", "Four more for now! Rudyard Kipling's If, Sujata Bhatt's Search For My Tongue, William Blake's The Tyger, and Imtiaz Dharker's Blessing!", mood="excited", shot="wide")
 L("quill", "Pair identity first, then elemental awe!", mood="teach", shot="two", board="Tongue (Gujarati) vs If (conditional)")
 L("vani", "Kipling sustains one conditional periodic sentence teaching willpower over Triumph and Disaster.", mood="happy", shot="close")
 L("vani", "Whereas Bhatt code-switches into Gujarati script so her mother tongue blossoms out of her mouth!", mood="excited", shot="close")
@@ -112,7 +112,7 @@ challenge(
 
 # --- CONFESSIONAL ---
 confess("vani", "Vanishree's Exam Diary")
-L("vani", "All sixteen Anthology poems locked into woven pairs! Now I need thirty-five calm minutes for the Unseen Modern Poem.", mood="happy", shot="close")
+L("vani", "Fourteen of sixteen Anthology poems paired; Half-caste and Do not go gentle into that good night still need partners! Now I need thirty-five calm minutes for the Unseen Modern Poem.", mood="happy", shot="close")
 
 # --- SCENE 3: FOUR-PASS UNSEEN MODERN POETRY ENGINE ---
 scene("living", [("vani", 300), ("mum", 640), ("quill", 960)], "Living Room · Unseen Sprint")
@@ -122,7 +122,7 @@ L("vani", "Pass One: read the title, opening, and ending together to grasp the s
 L("quill", "Pass Two: hold the page back and inspect its visual silhouette! Spot any isolated final line in white space.", mood="teach", shot="two")
 L("mum", "And what do Pass Three and Pass Four unlock?", mood="thinking", shot="two")
 L("vani", "Pass Three brackets two contrasting semantic fields, and Pass Four checks sound, dash caesurae, and final resonance!", mood="excited", shot="close", board="Caesura = internal cut | Enjamb = spill")
-L("quill", "Watch the clock too: thirty-five minutes on Unseen, leaving forty-five to fifty minutes for Anthology Comparison.", mood="determined", shot="two")
+L("quill", "Watch the clock too: thirty-five minutes on Unseen and forty on Anthology Comparison, leaving forty-five for the forty-mark prose essay.", mood="determined", shot="two")
 
 challenge(
     3,

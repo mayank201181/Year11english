@@ -1,5 +1,5 @@
 # Season 1, Episode 5: "Rabbits, Red Shoes And Soledad"
-# Topic: lit-of-mice-and-men (Pearson Edexcel 4ET1 Paper 1 Section B — Of Mice and Men)
+# Topic: lit-of-mice-and-men (Pearson Edexcel 4ET1 Paper 1 Section C — Of Mice and Men)
 
 EP = dict(
     topic="lit-of-mice-and-men",
@@ -47,13 +47,13 @@ L("dad", "Pure historical authority, kiddo! Who needs quotes when you have grain
 sfx("buzzer")
 freeze("BOLT-ON ALERT!", dur=2.4, s="scratch", narrator="Zero Steinbeck quotes detected.")
 poof("quill", 570)
-L("quill", "Drop that encyclopaedia immediately, sir! This is Literature Paper One Section B, not a tractor manual!", mood="annoyed", shot="wide")
+L("quill", "Drop that encyclopaedia immediately, sir! This is Literature Paper One Section C, not a tractor manual!", mood="annoyed", shot="wide")
 
 title()
 
 # ---------------------- ACT 1: AO1 + AO4 WEAVING ---------------------------
 scene("living", [("vani", 260), ("quill", 600), ("dad", 940)], "40 Marks: 20 AO1 + 20 AO4")
-L("vani", "Thank goodness you poofed in, Quill. Paper One Section B is completely closed-book, right?", mood="thinking", shot="two")
+L("vani", "Thank goodness you poofed in, Quill. Paper One Section C is completely closed-book, right?", mood="thinking", shot="two")
 L("quill", "No copy of the novella and no printed extract in the exam hall!", mood="teach", shot="close", boardClear=True, board="4ET1 Prose: Closed-Book (No Extract)")
 L("quill", "Forty marks total: twenty for close textual insight, and twenty for historical context.", mood="teach", shot="two", board="20 marks AO1 + 20 marks AO4")
 L("dad", "Aha! Half the marks are context! That proves my Hoover lecture is genius!", mood="excited", shot="close")
@@ -70,7 +70,7 @@ L("vani", "Something That Happened! Because naturalism observes human tragedy wi
 L("quill", "Now test your weave on Section Two, when the Boss glares at George and asks: what stake you got in this guy?", mood="teach", shot="close", board="Boss: 'What stake you got in this guy?'")
 L("vani", "Steinbeck exposes how post-Crash ranch capitalism turned itinerant bindle-stiffs into competing strangers, making loyal brotherhood look suspicious!", mood="determined", shot="close")
 sfx("ding")
-L("quill", "Sublime! Five quoted words unlocking twenty marks of context.", mood="happy", shot="two")
+L("quill", "Sublime! Seven quoted words unlocking twenty marks of context.", mood="happy", shot="two")
 
 confess("dad", "Kitchen-Table Confessional")
 L("dad", "In fairness, when Vani asked me what a bindle-stiff was, I confidently told her it was a Bavarian pretzel.", mood="deadpan", shot="close")

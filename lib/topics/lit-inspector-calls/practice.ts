@@ -442,7 +442,7 @@ export const practice: TopicPractice = {
           id: "lit-inspector-calls-p1-q08",
           question:
             "What supernatural word is a homophone (exact sound-alike) of Inspector **Goole's** surname?",
-          answer: { type: "text", accept: ["ghoul"] },
+          answer: { type: "text", exact: true, accept: ["ghoul"] },
           traps: [
             {
               spec: { type: "text", accept: ["ghost", "spirit", "spectre"] },

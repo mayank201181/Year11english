@@ -42,16 +42,16 @@ DIAG_STEELMAN = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260"
 # COLD OPEN — Kitchen table blockbuster disaster
 # ---------------------------------------------------------------------------
 scene("kitchen", [("vani", 290), ("dad", 620), ("mum", 930)], "Tuesday night · Paper 1B composition planning")
-L("vani", "Listen to my forty-five-minute story plan for Section B! Chapter One: a diamond heist in Monaco.", mood="excited", prop="book", shot="two")
+L("vani", "Listen to my sixty-minute story plan for Section B! Chapter One: a diamond heist in Monaco.", mood="excited", prop="book", shot="two")
 L("dad", "Stylish! Fast cars?", mood="happy", shot="two")
 L("vani", "Better! Chapter Two: our helicopter crashes into an active volcano while my evil twin steals the last parachute!", mood="excited", shot="close")
-L("mum", "In forty-five minutes? How on earth do you resolve that?", mood="eyeroll", shot="two")
+L("mum", "In sixty minutes? How on earth do you resolve that?", mood="eyeroll", shot="two")
 L("vani", "Genius twist: my alarm clock rings and I wake up realising it was all a dream!", mood="smug", shot="close")
 sfx("trombone")
 poof("quill", 460)
 scene("kitchen", [("vani", 230), ("quill", 480), ("dad", 740), ("mum", 990)])
 L("quill", "Stop the volcano! Drop the evil twin! If an examiner reads it was all a dream one more time, your mark parachutes straight into Band Two!", mood="shock", shot="close")
-freeze("FIVE TWISTS = DOOM", dur=2.5, s="scratch", narrator="Plot bloat kills literary craft in forty-five minutes.")
+freeze("FIVE TWISTS = DOOM", dur=2.5, s="scratch", narrator="Plot bloat kills literary craft in sixty minutes.")
 L("mum", "Told you, Vanishree. Five plot twists in five hundred words reads like a breathless summary.", mood="deadpan", shot="two")
 L("vani", "Wait, so examiners hate action-movie plots in Paper One Section B?", mood="worried", shot="two")
 L("quill", "Examiners reward forty marks of deliberate prose artistry, sensory immersion, and spotless punctuation!", mood="teach", shot="close")
@@ -107,10 +107,10 @@ scene("park", [("vani", 280), ("quill", 600), ("mum", 920)], "Botanic Gardens be
 L("mum", "Now meet the silent assassin of Year Eleven technical marks: the comma splice.", mood="determined", shot="wide")
 L("vani", "Test me! The ferry horn echoed across the harbour, gulls rose from the pier.", mood="thinking", shot="two")
 L("mum", "Two complete independent clauses glued together by a helpless comma! Instant technical penalty.", mood="annoyed", shot="two")
-L("quill", "Cure it with our punctuation quartet: a semicolon for poised balance, a colon after a complete clause for a reveal, or paired dashes!", mood="teach", boardClear=True, diagram=DIAG_SPLICE, board="Vary speed: Long wave -> Short drop!", shot="wide")
+L("quill", "Cure it with our punctuation quartet: a full stop, a semicolon for poised balance, a colon after a complete clause for a reveal, or a single dash!", mood="teach", boardClear=True, diagram=DIAG_SPLICE, board="Vary speed: Long wave -> Short drop!", shot="wide")
 L("vani", "And vary sentence rhythm: front a participial opener, build a thirty-word wave, then land a two-word minor drop!", mood="excited", shot="close")
 L("mum", "Just watch dangling modifiers! Never write Dripping rainwater onto the rug, the grandfather clock chimed!", mood="happy", board="Exact verbs beat bloated adjectives!", shot="two")
-L("vani", "Ha! Walking clocks! What about cramming giant thesaurus adjectives onto every noun?", mood="happy", shot="two")
+L("vani", "Ha! Dripping clocks! What about cramming giant thesaurus adjectives onto every noun?", mood="happy", shot="two")
 L("quill", "Ban purple prose and malapropisms! One exact verb like trudged or guttered beats four random adjectives every day.", mood="teach", board="Check: its (possessive) vs it's (it is)", shot="close")
 sfx("ding")
 
@@ -145,7 +145,7 @@ challenge(
 )
 
 confess("vani", "Exam hall corridor")
-L("vani", "Five minutes five-box plan, thirty-five minutes crafting five hundred and fifty words, five minutes PACE audit. Evil volcano twins retired!", mood="smug", prop="tablet", shot="close")
+L("vani", "Ten minutes five-box plan, forty-five minutes crafting five hundred and fifty words, five minutes PACE audit. Evil volcano twins retired!", mood="smug", prop="tablet", shot="close")
 
 scene("living", [("vani", 260), ("quill", 510), ("dad", 760), ("mum", 1020)])
 L("dad", "Fine, I rewrote my submarine dinosaur novel into a twelve-minute scene about a man polishing a chipped teacup.", mood="deadpan", prop="book", shot="two")
