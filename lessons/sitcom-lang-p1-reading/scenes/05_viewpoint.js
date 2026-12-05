@@ -10,8 +10,8 @@ scene('viewpoint', S => {
   d.who('dev'); d.who('ms_chen'); d.who('sub');
 
   const qTent = igcQuote(d.fg, {
-    text: 'Forty minutes later, kneeling in **peat-soup** with my hood filling like a **rain-butt**, I admired the copywriter’s **boundless gift for fiction**.',
-    who: 'Scottish Camping Travelogue', where: 'Ironic Tone', w: 730, size: 29,
+    text: '…forty minutes later, kneeling in **peat-soup** with six surplus aluminium poles and my hood filling steadily like a **rain-butt**, I admired the copywriter’s **boundless gift for fiction**.',
+    who: 'Scottish Camping Travelogue', where: 'Ironic Tone', w: 740, size: 26,
   });
   const cTone = igcCard(d.fg, '**Precision Tone (ditch “positive / angry / sad”):**\n• **Humorous:** wry, sardonic, self-deprecating, dryly understated\n• **Conflicted:** ambivalent, reluctant admiration, awe + dread\n• **Reflective / Critical:** wistful, reverent, scathing, disillusioned', { w: 710, size: 27, stroke: IGC.violet, tab: 'GRADE-9 TONE BANK', tabCol: '#6D28D9', boldFill: '#FFE45C' });
   const cOrca = igcCard(d.fg, '**Ambivalence in the Bull Orca Memoir:**\n• **Initial dread:** dashes frame **“six tonnes of night-gloss muscle”** & **“idle shrug”**\n• **Fulcrum (; yet):** pivots to **“unhurried and ancient”** + **“trespassing humility”** (reverent awe!)', { w: 710, size: 27, stroke: IGC.sky, tab: 'TRACK THE SHIFT', tabCol: '#0284C7', boldFill: '#FFE45C' });

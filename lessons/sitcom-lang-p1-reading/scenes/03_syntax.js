@@ -11,7 +11,7 @@ scene('syntax', S => {
 
   const qDive = igcQuote(d.fg, {
     text: 'Thirty metres of black water still pressed down between my mask and the hull, **cold, unyielding, indifferent** to arithmetic — and on my wrist, behind fogged glass, the needle touched zero. **Dead zero.**',
-    who: 'Deep-Sea Diving Memoir', where: 'Periodic + Minor Drop', w: 740, size: 27,
+    who: 'Deep-Sea Diving Memoir', where: 'Delayed Reveal + Minor Drop', w: 740, size: 27,
   });
 
   // Animated syntactic waveform card
@@ -20,7 +20,7 @@ scene('syntax', S => {
   T(waveG, 0, -126, 'SYNTACTIC PACING: BUILDUP  →  MINOR DROP', { size: 25, weight: 800, anchor: 'middle', fill: IGC.amber });
   E('rect', { x: -330, y: -92, width: 420, height: 156, rx: 14, fill: 'rgba(255,181,71,0.14)', stroke: '#F59E0B', 'stroke-width': 3 }, waveG);
   const wPath = E('path', { d: 'M-306,22 Q-245,0 -195,8 T-90,-10 T10,-26 T68,-36', fill: 'none', stroke: '#FACC15', 'stroke-width': 5, 'stroke-linecap': 'round' }, waveG);
-  T(waveG, -120, -60, 'Periodic buildup + asyndetic tricolon', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(waveG, -120, -60, 'Multi-clause buildup + asyndetic tricolon', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(waveG, -120, 48, 'Reader holds breath across clauses', { size: 21, weight: 700, anchor: 'middle', fill: '#FDE68A', font: FB });
   E('line', { x1: 112, y1: -92, x2: 112, y2: 76, stroke: '#EF4444', 'stroke-width': 4, 'stroke-dasharray': '7 5' }, waveG);
   const dropBox = G(waveG);

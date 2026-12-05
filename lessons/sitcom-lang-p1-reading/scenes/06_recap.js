@@ -12,7 +12,7 @@ scene('recap', S => {
   const hk3 = igcCard(d.fg, '**PETAL:** Point · Evidence · Technique · Analysis · Link (whole arc)', { w: 710, size: 28, icon: 'tick', stroke: IGC.sky, boldFill: IGC.sky });
 
   const TRAPS = [
-    ['t1', 'TRAP 1', '✗  Quoting Section 3 when asked about Section 1 or 2\n✓  **Box the named section first** — stray quotes score **0**!'],
+    ['t1', 'TRAP 1', '✗  Quoting Section 3 when asked about Section 1 or 2\n✓  **Box the named section first** — stray quotes score **0 for that point**!'],
     ['t2', 'TRAP 2', '✗  Paraphrasing surface actions in synonyms\n✓  Prove unspoken emotion/motive: **“betrays / implies / exposes”**'],
     ['t3', 'TRAP 3', '✗  Empty clichés & 25-word block quotations\n✓  Slice to **2–5 words** and zoom onto **1 load-bearing word**'],
     ['t4', 'TRAP 4', '✗  Feature-spotting or claiming sibilance is always “calming”\n✓  Tie sound & syntax **100% to context and meaning**'],

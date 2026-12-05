@@ -19,7 +19,7 @@ scene('structure', S => {
     ['SEC 1', 'Wide Shot', 'Sunlit cliffs &\ntourists', '#38BDF8'],
     ['SEC 2', 'Micro-Zoom', '“rusted\npadlock”', '#FACC15'],
     ['SEC 3', 'Analepsis', '1979 storm\nflashback', '#F06A8A'],
-    ['SEC 4', 'Cyclical', 'Dusk & unlit\nlantern glass', '#56D69B'],
+    ['SEC 4', 'Cyclical', 'Present dusk &\nunlit glass', '#56D69B'],
   ].map(([num, head, sub, col], i) => {
     const b = G(arcG); tr(b, -267 + i * 178, -6);
     E('rect', { x: -78, y: -90, width: 156, height: 180, rx: 14, fill: 'rgba(18,36,34,0.96)', stroke: col, 'stroke-width': 3.5 }, b);

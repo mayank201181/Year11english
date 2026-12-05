@@ -133,54 +133,54 @@
    "short": "Lexical zoom",
    "card": true,
    "start": 152.603,
-   "end": 249.055,
+   "end": 250.655,
    "lines": [
     {
      "id": "crowd",
      "start": 154.403,
-     "end": 165.155,
-     "cap": "**Ms Chen:** Compare two commuter descriptions. Plain: 'tired commuters walked onto carriages'. Crafted: 'The platform **funnelled** the **herd** through **steel chutes**, **wedging** shoulder to damp woollen shoulder.'",
+     "end": 166.755,
+     "cap": "**Ms Chen:** Compare two commuter descriptions. Plain: 'tired commuters walked onto carriages'. Crafted: 'The platform **funnelled** the **herd** through **steel chutes**, **wedging** shoulder to damp woollen shoulder until the doors hissed shut.'",
      "who": "ms_chen"
     },
     {
      "id": "field",
-     "start": 165.495,
-     "end": 176.716,
+     "start": 167.095,
+     "end": 178.316,
      "cap": "**Dev:** Those words form a **semantic field of industrial livestock** — 'funnelled', 'herd', 'steel chutes'! Commuters are **dehumanised** into passive cattle processed by a cold machine.",
      "who": "dev"
     },
     {
      "id": "salt",
-     "start": 177.056,
-     "end": 190.219,
+     "start": 178.656,
+     "end": 191.819,
      "cap": "Desert expedition extract: 'By noon the salt-flat was an **operating theatre** of white glare: **heat-scalpels** peeled the skin from our knuckles while the horizon **flatlined** in every direction.'",
      "who": "narr"
     },
     {
      "id": "micro3",
-     "start": 190.559,
-     "end": 203.593,
+     "start": 192.159,
+     "end": 205.193,
      "cap": "**Ms Chen:** Never write 'paints a vivid picture' — use **MICRO-3**! Ring 1: embed a **2–5 word micro-quote**. Ring 2: isolate **one load-bearing word** and its word class. Bullseye: unpack **two distinct connotations**!",
      "who": "ms_chen"
     },
     {
      "id": "zoom",
-     "start": 203.933,
-     "end": 223.539,
+     "start": 205.533,
+     "end": 225.139,
      "cap": "**Dev:** So here, the semantic field of **clinical surgery and mortality** ('operating theatre', 'heat-scalpels', 'flatlined') casts the desert as sterile and invasive. Zooming on **'heat-scalpels'** implies razor precision actively **dissecting** flesh, while **'flatlined'** fuses emptiness with cardiac arrest!",
      "who": "dev"
     },
     {
      "id": "pers",
-     "start": 223.879,
-     "end": 236.465,
+     "start": 225.479,
+     "end": 238.065,
      "cap": "**Subtext:** Also separate **personification** from **pathetic fallacy**. When gale-force gusts 'interrogated' every loose slate 'like impatient bailiffs', that's personification plus simile — hostile agency and eviction.",
      "who": "sub"
     },
     {
      "id": "path",
-     "start": 236.805,
-     "end": 248.155,
+     "start": 238.405,
+     "end": 249.755,
      "cap": "**Ms Chen:** **Pathetic fallacy** specifically projects human **emotion** onto weather — like 'sullen, weeping rain-clouds'. And NEVER say sibilance is automatically 'calming': in a threat scene, s-sounds hiss with menace!",
      "who": "ms_chen"
     }
@@ -191,48 +191,48 @@
    "title": "Sentence forms, syntax & punctuation",
    "short": "Syntax craft",
    "card": true,
-   "start": 249.055,
-   "end": 334.841,
+   "start": 250.655,
+   "end": 343.865,
    "lines": [
     {
      "id": "dive",
-     "start": 250.855,
-     "end": 266.279,
+     "start": 252.455,
+     "end": 267.879,
      "cap": "Deep-sea diving memoir: 'Thirty metres of black water still pressed down between my mask and the hull, cold, unyielding, indifferent to arithmetic — and on my wrist, behind fogged glass, the needle touched zero. **Dead zero.**'",
      "who": "narr"
     },
     {
      "id": "per",
-     "start": 266.619,
-     "end": 280.059,
-     "cap": "**Hinge:** Behold **periodic (left-branching) syntax**! Stacking obstacles and an **asyndetic tricolon** — 'cold, unyielding, indifferent' — before the main clause forces the reader to hold their breath. Then the **minor fragment** **'Dead zero.'** snaps shut!",
+     "start": 268.219,
+     "end": 282.469,
+     "cap": "**Hinge:** Look how the sentence delays the reveal! After the opening main clause and an **asyndetic tricolon** — 'cold, unyielding, indifferent' — fronted phrases hold back **'the needle touched zero'** until the very end. Then the **minor fragment** **'Dead zero.'** snaps shut!",
      "who": "hinge"
     },
     {
      "id": "cum",
-     "start": 280.399,
-     "end": 291.876,
-     "cap": "**Ms Chen:** Contrast that with a **cumulative sentence**, which states the main clause first and piles on trailing detail to create sensory overload — and remember, never write 'a short sentence creates impact'!",
+     "start": 282.809,
+     "end": 299.684,
+     "cap": "**Ms Chen:** Compare two classic long-sentence shapes too: a **periodic sentence** withholds its main clause until the end for suspense, while a **cumulative sentence** states the main clause first and piles on trailing detail for sensory overload — and never write 'a short sentence creates impact'!",
      "who": "ms_chen"
     },
     {
      "id": "contr",
-     "start": 292.216,
-     "end": 306.104,
+     "start": 300.024,
+     "end": 313.912,
      "cap": "**Dev:** Instead, analyse the **juxtaposition of length**: after a sprawling 38-word cumulative wave of bazaar noise, the two-word sentence **'Nobody looked.'** severs the rhythm, enacting abrupt emotional isolation.",
      "who": "dev"
     },
     {
      "id": "lists",
-     "start": 306.444,
-     "end": 318.284,
-     "cap": "**Hinge:** Count the conjunctions! **Polysyndeton** ('over ridges **and** over rubble-fields **and** through slush') makes exhaustion feel endless. **Asyndeton** ('darted, ducked, vanished') strips conjunctions for breathless speed.",
+     "start": 314.252,
+     "end": 327.308,
+     "cap": "**Hinge:** Count the conjunctions! **Polysyndeton** ('over ridges of blue ice **and** over rubble-fields of shattered shale **and** through slush') makes exhaustion feel endless. **Asyndeton** ('darted, ducked, vanished') strips conjunctions for breathless speed.",
      "who": "hinge"
     },
     {
      "id": "marks",
-     "start": 318.624,
-     "end": 333.941,
+     "start": 327.648,
+     "end": 342.965,
      "cap": "**Hinge:** And look for the punctuation hinges! A **colon (:)** unveils a stark or ironic reveal: 'until every tendon burned**:** ahead lay only another identical ridge.' A **semicolon (;)** balances two linked clauses, and **parenthetical dashes (— … —)** drop in a candid inner aside.",
      "who": "hinge"
     }
@@ -243,41 +243,41 @@
    "title": "Structural shifts & narrative focus",
    "short": "Structure",
    "card": true,
-   "start": 334.841,
-   "end": 424.128,
+   "start": 343.865,
+   "end": 434.411,
    "lines": [
     {
      "id": "cam",
-     "start": 336.641,
-     "end": 350.999,
+     "start": 345.665,
+     "end": 360.023,
      "cap": "**Lens:** My department! Prose structure is **camera work and time management** across Paper 1A's numbered sections: what we see first, where focus narrows, when memory intrudes, and how the ending reframes the opening.",
      "who": "lens"
     },
     {
      "id": "light",
-     "start": 351.339,
-     "end": 376.427,
-     "cap": "**Lens:** Track the 4-section coastal lighthouse memoir. **Section 1**: panoramic wide shot of sunlit tourists. **Section 2**: micro-zoom onto a **'rusted padlock'**. **Section 3**: **analepsis** — flashback to grandfather in the 1979 hurricane. **Section 4**: dusk returns; unlit glass catches sunset — a **transformed cyclical frame**!",
+     "start": 360.363,
+     "end": 386.709,
+     "cap": "**Lens:** Track the 4-section coastal lighthouse memoir. **Section 1**: panoramic wide shot of sunlit tourists. **Section 2**: micro-zoom onto a **'rusted padlock'**. **Section 3**: **analepsis** — flashback to grandfather in the 1979 hurricane. **Section 4**: the present day returns, now at dusk; unlit glass catches sunset — a **transformed cyclical frame**!",
      "who": "lens"
     },
     {
      "id": "why",
-     "start": 376.767,
-     "end": 391.359,
+     "start": 387.049,
+     "end": 401.641,
      "cap": "**Dev:** So instead of saying 'rusted has connotations of decay' — that's **language** — a **structural** point asks Why THIS detail HERE?: placing the padlock right after carefree tourists pivots the mood from postcard to forbidden neglect!",
      "who": "dev"
     },
     {
      "id": "cup",
-     "start": 391.699,
-     "end": 406.611,
+     "start": 401.981,
+     "end": 416.893,
      "cap": "**Ms Chen:** Brilliant! Same with the war-correspondent memoir pivoting from wide street ambulances and shattered glass to a **'single unbroken teacup'** on a windowsill — an **external-to-internal shift** into personal memory that anchors public chaos in private grief.",
      "who": "ms_chen"
     },
     {
      "id": "ban",
-     "start": 406.951,
-     "end": 423.228,
+     "start": 417.233,
+     "end": 433.511,
      "cap": "**Lens:** Watch for **one-sentence paragraphs** acting as structural fulcrums, **bathos** dropping from heroic grandeur to comic anti-climax, and NEVER write 'makes the reader want to read on' — name the exact dread, irony, or mystery planted!",
      "who": "lens"
     }
@@ -288,41 +288,41 @@
    "title": "Writer's perspective, tone & PETAL",
    "short": "Viewpoint & PETAL",
    "card": true,
-   "start": 424.128,
-   "end": 506.652,
+   "start": 434.411,
+   "end": 521.18,
    "lines": [
     {
      "id": "tent",
-     "start": 425.928,
-     "end": 441.949,
-     "cap": "Scottish camping travelogue: 'The brochure promised the Alpine Sovereign erected itself in ninety seconds; forty minutes later, kneeling in peat-soup with my hood filling like a rain-butt, I admired the copywriter's boundless gift for fiction.'",
+     "start": 436.211,
+     "end": 456.477,
+     "cap": "Scottish camping travelogue: 'According to the glossy brochure, the Alpine Sovereign practically erected itself in ninety seconds; forty minutes later, kneeling in peat-soup with six surplus aluminium poles and my hood filling steadily like a rain-butt, I admired the copywriter's boundless gift for fiction.'",
      "who": "narr"
     },
     {
      "id": "tone",
-     "start": 442.289,
-     "end": 454.513,
+     "start": 456.817,
+     "end": 469.041,
      "cap": "**Ms Chen:** If you call that 'angry and depressed', you missed the irony! The tone is **wry, sardonic, and self-deprecating** — inviting readers to laugh with the writer's comic humbling. Ditch flat words like 'positive' or 'sad'!",
      "who": "ms_chen"
     },
     {
      "id": "orca",
-     "start": 454.853,
-     "end": 471.451,
+     "start": 469.381,
+     "end": 485.979,
      "cap": "**Subtext:** Better still, track **ambivalence** and tonal **shifts**! In the whale memoir, the bull orca scene, parenthetical dashes frame **'six tonnes of night-gloss muscle'** and an **'idle shrug'** — visceral vulnerability — before **'; yet'** pivots to **'unhurried and ancient'** and **'trespassing humility'**!",
      "who": "sub"
     },
     {
      "id": "petal",
-     "start": 471.791,
-     "end": 492.121,
+     "start": 486.319,
+     "end": 506.649,
      "cap": "**Dev:** For high-tariff whole-text evaluation, weave everything into **PETAL**: **P**oint naming the nuanced attitude or shift ('Initially… yet ultimately…'); **E**vidence (2–5 word micro-quote); **T**echnique (lexical + syntactic/structural); **A**nalytical zoom (2 connotations of 1 word); **L**ink to reader alignment!",
      "who": "dev"
     },
     {
      "id": "arc",
-     "start": 492.461,
-     "end": 505.752,
+     "start": 506.989,
+     "end": 520.28,
      "cap": "**Ms Chen:** Cover the **WHOLE text** — Opening, Middle Pivot, and Ending — never cluster all quotes in Section 1. And guard your clock: 40 marks means **10 minutes** of active section annotation, then **about 1.25 minutes per mark**!",
      "who": "ms_chen"
     }
@@ -333,62 +333,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 506.652,
-   "end": 584.585,
+   "start": 521.18,
+   "end": 599.305,
    "lines": [
     {
      "id": "intro",
-     "start": 508.452,
-     "end": 515.748,
+     "start": 522.98,
+     "end": 530.276,
      "cap": "**Ms Chen:** Three Grade-9 formulas and six Paper 1A examiner traps — memorise these and my Cliché Jar stays empty.",
      "who": "ms_chen"
     },
     {
      "id": "hooks",
-     "start": 516.088,
-     "end": 527.992,
+     "start": 530.616,
+     "end": 542.52,
      "cap": "**Dev:** **MICRO-3** (2–5 word quote → 1 word + class → 2 connotations). **Z-P-C** (Zoom, Pivot, Cycle). And **PETAL** across Beginning, Middle Pivot, and Ending!",
      "who": "dev"
     },
     {
      "id": "t1",
-     "start": 528.332,
-     "end": 536.076,
-     "cap": "**Ms Chen:** Trap 1: quoting from **Section 3** when the question specifies **Section 1 or 2** — automatic **zero marks**. Box the section first!",
+     "start": 542.86,
+     "end": 550.796,
+     "cap": "**Ms Chen:** Trap 1: quoting from **Section 3** when the question specifies **Section 1 or 2** — **zero marks for that point**. Box the section first!",
      "who": "ms_chen"
     },
     {
      "id": "t2",
-     "start": 536.416,
-     "end": 545.76,
+     "start": 551.136,
+     "end": 560.48,
      "cap": "**Subtext:** Trap 2: **paraphrasing** instead of inferring! Never swap words for synonyms — prove the unspoken emotion or motive with 'betrays / implies / exposes'.",
      "who": "sub"
     },
     {
      "id": "t3",
-     "start": 546.1,
-     "end": 557.151,
+     "start": 560.82,
+     "end": 571.871,
      "cap": "**Dev:** Trap 3: **empty clichés** ('paints a vivid picture', 'makes the reader want to read on') and **25-word block quotes**. Slice to 2–5 words and zoom onto one!",
      "who": "dev"
     },
     {
      "id": "t4",
-     "start": 557.491,
-     "end": 566.088,
+     "start": 572.211,
+     "end": 580.808,
      "cap": "**Hinge:** Trap 4: **feature-spotting** or context-blind claims — sibilance is NOT always calming, and short sentences are NOT always 'exciting action'!",
      "who": "hinge"
     },
     {
      "id": "t5",
-     "start": 566.428,
-     "end": 575.303,
+     "start": 581.148,
+     "end": 590.023,
      "cap": "**Lens:** Trap 5: confusing **language** with **structure**. Don't just analyse adjectives — ask Why THIS detail HERE? and track camera shifts.",
      "who": "lens"
     },
     {
      "id": "t6",
-     "start": 575.643,
-     "end": 583.685,
+     "start": 590.363,
+     "end": 598.405,
      "cap": "**Ms Chen:** Trap 6: taking **dry irony** literally, using flat tone words like 'negative', or pulling all your whole-text quotes from Section 1 alone!",
      "who": "ms_chen"
     }
@@ -399,109 +399,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 584.585,
-   "end": 706.533,
+   "start": 599.305,
+   "end": 721.253,
    "lines": [
     {
      "id": "intro",
-     "start": 586.385,
-     "end": 592.444,
+     "start": 601.105,
+     "end": 607.164,
      "cap": "**Dev:** Five rapid Paper 1A questions! Call out your answer before the timer ring closes.",
      "who": "dev"
     },
     {
      "id": "q1",
-     "start": 592.784,
-     "end": 600.549,
+     "start": 607.504,
+     "end": 615.269,
      "cap": "**Subtext:** Question 1: What fault occurs when a student simply rewrites a quotation in synonyms instead of deducing its unstated meaning?",
      "who": "sub"
     },
     {
      "id": "a1",
-     "start": 604.889,
-     "end": 610.692,
+     "start": 619.609,
+     "end": 625.412,
      "cap": "**Subtext:** **Paraphrasing**! Always step below the waterline to deduce the implied feeling, trait, or motive.",
      "who": "sub"
     },
     {
      "id": "q2",
-     "start": 611.032,
-     "end": 619.309,
+     "start": 625.752,
+     "end": 634.029,
      "cap": "**Ms Chen:** Question 2: What two-word term names a cluster of words drawn from one shared domain — like 'operating theatre', 'heat-scalpels', and 'flatlined'?",
      "who": "ms_chen"
     },
     {
      "id": "a2",
-     "start": 623.649,
-     "end": 628.919,
+     "start": 638.369,
+     "end": 643.639,
      "cap": "**Dev:** A **semantic field** (or lexical field) — here, clinical surgery and mortality!",
      "who": "dev"
     },
     {
      "id": "q3",
-     "start": 629.259,
-     "end": 636.299,
+     "start": 643.979,
+     "end": 651.019,
      "cap": "**Hinge:** Question 3: Contrast **polysyndeton** (and… and…) with **asyndeton** (commas only, zero conjunctions).",
      "who": "hinge"
     },
     {
      "id": "a3",
-     "start": 640.639,
-     "end": 648.148,
+     "start": 655.359,
+     "end": 662.868,
      "cap": "**Hinge:** **Polysyndeton** creates relentless, wearisome accumulation; **asyndeton** accelerates tempo for rapid, clipped pace!",
      "who": "hinge"
     },
     {
      "id": "q4",
-     "start": 648.488,
-     "end": 657.853,
+     "start": 663.208,
+     "end": 672.573,
      "cap": "**Lens:** Question 4: What structural term describes an ending that returns to an opening image from Section 1 with altered emotional meaning?",
      "who": "lens"
     },
     {
      "id": "a4",
-     "start": 662.193,
-     "end": 668.764,
+     "start": 676.913,
+     "end": 683.484,
      "cap": "**Lens:** A **cyclical** (or transformed circular) structure — framing how perspective or tension has evolved!",
      "who": "lens"
     },
     {
      "id": "q5",
-     "start": 669.104,
-     "end": 677.147,
+     "start": 683.824,
+     "end": 691.867,
      "cap": "**Ms Chen:** Question 5: What single precise adjective describes holding **two conflicting emotions simultaneously** — like dread and reverent awe?",
      "who": "ms_chen"
     },
     {
      "id": "a5",
-     "start": 681.487,
-     "end": 687.097,
+     "start": 696.207,
+     "end": 701.817,
      "cap": "**Dev:** **Ambivalent** (noun: ambivalence) — a hallmark of Grade-9 whole-text evaluation!",
      "who": "dev"
     },
     {
      "id": "outro",
-     "start": 687.437,
-     "end": 693.091,
+     "start": 702.157,
+     "end": 707.811,
      "cap": "**Ms Chen:** Sharp work. Now open **Practise** for the Quick check, drills, and AI-marked Paper 1A questions!",
      "who": "ms_chen"
     },
     {
      "id": "sting1",
-     "start": 693.431,
-     "end": 698.423,
+     "start": 708.151,
+     "end": 713.143,
      "cap": "**Ms Chen:** Dev — zero clichés in that entire quiz. Here is one dollar back from the jar.",
      "who": "ms_chen"
     },
     {
      "id": "sting2",
-     "start": 698.763,
-     "end": 705.333,
+     "start": 713.483,
+     "end": 720.053,
      "cap": "**Dev:** YES! That really paints a vivid— uh, I mean: it **signifies hard-won editorial redemption**!",
      "who": "dev"
     }
    ]
   }
  ],
- "total": 706.533
+ "total": 721.253
 }
