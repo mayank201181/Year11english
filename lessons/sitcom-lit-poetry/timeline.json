@@ -1,0 +1,514 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Verse Case Scenario",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 73.601,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.835,
+     "cap": "Room S4, Singapore. The Sixth Form Press Room. One week before Pearson Edexcel 4ET1 Paper 1.",
+     "who": "narr"
+    },
+    {
+     "id": "dev1",
+     "start": 9.175,
+     "end": 19.884,
+     "cap": "**Dev:** Grade 9 locked in, Ms Chen! Half a page on Robert Browning's biography, Poem A then Poem B glued together, plus 'enjambment makes the poem flow nicely'!",
+     "who": "dev"
+    },
+    {
+     "id": "jar1",
+     "start": 20.224,
+     "end": 29.013,
+     "cap": "**Ms Chen:** Four dollars in the Cliché Jar, Dev! Bolt-on biography, a Band-3 block essay, empty 'makes it flow' filler, and fifty-five minutes blown on Unseen!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "dev2",
+     "start": 29.353,
+     "end": 33.236,
+     "cap": "**Dev:** Wait — Browning's biography scores **zero marks** on Paper 1?",
+     "who": "dev"
+    },
+    {
+     "id": "sub1",
+     "start": 33.576,
+     "end": 47.955,
+     "cap": "**Subtext:** Zero. Paper 1 Sections A and B carry **50 marks**: **Section A** Unseen is **20 marks** of pure **AO2**, and **Section B** Anthology Comparison is **30 marks** — **15 AO2** plus **15 AO3** across **16 poems**.",
+     "who": "sub"
+    },
+    {
+     "id": "lens1",
+     "start": 48.295,
+     "end": 59.068,
+     "cap": "**Lens:** **AO4** biography is **NOT assessed** here! Every mark rewards **language, form, and structure** — stanzas, metre, caesura, enjambment, and volta!",
+     "who": "lens"
+    },
+    {
+     "id": "hinge1",
+     "start": 59.408,
+     "end": 67.429,
+     "cap": "**Hinge:** Tonight's rescue — wait for it — **colon**: all **16 Anthology poems**, woven hinge comparison, and the **4-pass** Unseen framework!",
+     "who": "hinge"
+    },
+    {
+     "id": "title",
+     "start": 67.769,
+     "end": 71.801,
+     "cap": "**BETWEEN THE LINES** — Episode 8: Verse Case Scenario.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "voice",
+   "title": "Voice, identity & control",
+   "short": "Cluster 1",
+   "card": true,
+   "start": 73.601,
+   "end": 188.144,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 75.401,
+     "end": 84.895,
+     "cap": "**Ms Chen:** Rule one of Poetry **AO2**: poetic form **enacts psychology**. Meet **Cluster 1** — our first five Anthology poems on voice, identity, and control.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "ifduch",
+     "start": 85.235,
+     "end": 102.493,
+     "cap": "**Lens:** Rudyard Kipling's **If—** packs 32 lines across **4 octaves** into **one single conditional sentence** ('If you can…'), personifying **'Triumph and Disaster'** as **'two impostors'** until line 32 ('you'll be a Man, my son!') — forcing stoic patience.",
+     "who": "lens"
+    },
+    {
+     "id": "mldquote",
+     "start": 102.833,
+     "end": 112.007,
+     "cap": "Robert Browning's **My Last Duchess** — 56 lines of rhyming couplets: 'This grew; I gave commands; / Then all smiles stopped together.'",
+     "who": "narr"
+    },
+    {
+     "id": "mldzoom",
+     "start": 112.347,
+     "end": 131.653,
+     "cap": "**Subtext:** A **dramatic monologue** — one speaker addressing a silent listener. The Duke cages speech inside couplets, yet **enjambment** (sentences spilling over line breaks) and clipped semicolon **caesurae** (mid-line pauses) leak arrogance. Hissing **sibilance** and chilling **euphemism** disguise murder before bronze **'Neptune… / Taming a sea-horse'**.",
+     "who": "sub"
+    },
+    {
+     "id": "bhatt",
+     "start": 131.993,
+     "end": 148.655,
+     "cap": "**Ms Chen:** Sujata Bhatt's **Search For My Tongue** uses **3-part free verse** (no fixed rhyme or metre) and **code-switching** into untranslated **Gujarati script**. Dread that her mother tongue will **'rot and die in your mouth'** pivots at a dream **volta** (tonal turn): **'it blossoms out of my mouth'**.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "agard",
+     "start": 148.995,
+     "end": 167.533,
+     "cap": "**Dev:** John Agard's **Half-caste** uses unpunctuated phonetic **Caribbean Creole** free verse! Satirical literalism (**'standing on one leg'**) and **Picasso**, **English weather**, and **Tchaikovsky** analogies (**'mix a black key / wid a white key'**) demand the listener return **'wid de whole of yu mind'**!",
+     "who": "dev"
+    },
+    {
+     "id": "fanthorpe",
+     "start": 167.873,
+     "end": 187.244,
+     "cap": "**Subtext:** U.A. Fanthorpe's **Half-past Two** uses **11 tercets** (three-line stanzas): capitalised child dread (**'Something Very Wrong'**) clashes with adult parentheses (**'(I forget what it was)'**), coinages (**'Gettinguptime'**), and **synaesthesia** (blending senses in **'the silent noise his hangnail made'**) before **'the clockless land for ever'**.",
+     "who": "sub"
+    }
+   ]
+  },
+  {
+   "id": "suffering",
+   "title": "Suffering, awe & witness",
+   "short": "Cluster 2",
+   "card": true,
+   "start": 188.144,
+   "end": 293.963,
+   "lines": [
+    {
+     "id": "silh",
+     "start": 189.944,
+     "end": 205.688,
+     "cap": "**Lens:** Cluster 2 — poems six to nine! Check the **page silhouette** first: **Prayer Before Birth** cascades in jagged steps, while **War Photographer** locks trauma inside four rigid **sestets** — six-line stanzas!",
+     "who": "lens"
+    },
+    {
+     "id": "macneice",
+     "start": 206.028,
+     "end": 224.823,
+     "cap": "**Subtext:** Louis MacNeice's **Prayer Before Birth** is an unborn child's plea across eight cascading stanzas using **anaphora** (repeated openings: **'I am not yet born…'**). Claustrophobic internal rhyme (**'bat or the rat or the stoat'**) and **'cog in a machine'** snap into a 2-line coda: **'Let them not make me a stone… / Otherwise kill me.'**",
+     "who": "sub"
+    },
+    {
+     "id": "wpquote",
+     "start": 225.163,
+     "end": 237.28,
+     "cap": "Carol Ann Duffy's **War Photographer** — strict ABBCDD sestets: 'Belfast. Beirut. Phnom Penh. All flesh is grass… tears between the bath and pre-lunch beers.'",
+     "who": "narr"
+    },
+    {
+     "id": "wpzoom",
+     "start": 237.62,
+     "end": 254.239,
+     "cap": "**Hinge:** Blunt full-stop **caesurae** (**'Belfast. Beirut. Phnom Penh.'**) click like camera shutters before the Isaiah allusion **'All flesh is grass'**. Then the chime of **'tears'** and **'pre-lunch beers'** triggers bitter **bathos** — dropping from solemn tragedy to shallow comfort — until **'spools of suffering'** hit **'they do not care.'**",
+     "who": "hinge"
+    },
+    {
+     "id": "blessing",
+     "start": 254.579,
+     "end": 272.136,
+     "cap": "**Ms Chen:** Imtiaz Dharker's **Blessing** expands across **4 irregular stanzas** of **2, 4, 11, and 6 lines**: drought (**'The skin cracks like a pod'**) bursts in stanza three (**'The municipal pipe bursts'**), pouring **'silver crashes to the ground'**, **'liquid sun'**, and **'the voice of a kindly god'** **'over their small bones.'**",
+     "who": "ms_chen"
+    },
+    {
+     "id": "tyger",
+     "start": 272.476,
+     "end": 293.063,
+     "cap": "**Dev:** William Blake's **The Tyger** hammers across **6 AABB quatrains** (four-line stanzas) in **catalectic trochaic tetrameter** — clipped beats striking like a **'hammer'** on an **'anvil'**! Fourteen questions probe the **oxymoron** (clashing pair) **'fearful symmetry'** and **'Did he who made the Lamb make thee?'** — shifting **'Could'** to **'Dare'**!",
+     "who": "dev"
+    }
+   ]
+  },
+  {
+   "id": "memory",
+   "title": "Love, memory & loss",
+   "short": "Cluster 3",
+   "card": true,
+   "start": 293.963,
+   "end": 419.899,
+   "lines": [
+    {
+     "id": "sonnets",
+     "start": 295.763,
+     "end": 314.451,
+     "cap": "**Ms Chen:** Cluster 3 finishes all **16 poems** — starting with two 14-line **sonnets**! Shakespeare's **Sonnet 116** uses **3 quatrains** plus a **heroic couplet** to proclaim love an **'ever-fixed mark'** and **'star to every wand'ring bark'**, defying **'Time's fool'** with a wager: **'I never writ, nor no man ever loved.'**",
+     "who": "ms_chen"
+    },
+    {
+     "id": "rossetti",
+     "start": 314.791,
+     "end": 335.313,
+     "cap": "**Subtext:** Christina Rossetti's **Remember** is a **Petrarchan sonnet** — **8-line octave** plus **6-line sestet**. She is NOT indifferent: the octave clings anxiously before **'the silent land'**, making the **line-9 volta** (**'Yet if you should forget me'**) and closing **antithesis** (balanced contrast) — **'forget and smile'** vs **'remember and be sad'** — costly, selfless love.",
+     "who": "sub"
+    },
+    {
+     "id": "keats",
+     "start": 335.653,
+     "end": 353.403,
+     "cap": "**Lens:** John Keats's **La Belle Dame sans Merci** uses **12 ABCB ballad quatrains** whose truncated fourth line (**'And no birds sing'**) starves the rhythm, mirroring the drained knight (**'lily on thy brow'**, **'fading rose'**, **'Alone and palely loitering'**).",
+     "who": "lens"
+    },
+    {
+     "id": "thomas",
+     "start": 353.743,
+     "end": 372.004,
+     "cap": "**Hinge:** Dylan Thomas's **Do not go gentle into that good night** is a **19-line villanelle** — five ABA tercets plus an ABAA quatrain bound by twin refrains! Past **'wise'**, **'good'**, **'wild'**, and **'grave'** men, **epizeuxis** (immediate repetition: **'Rage, rage against the dying of the light'**) and **'Curse, bless, me now'** defy death.",
+     "who": "hinge"
+    },
+    {
+     "id": "parents",
+     "start": 372.344,
+     "end": 399.907,
+     "cap": "**Dev:** Compare two parent poems! D.H. Lawrence's **Piano** is NOT happy nostalgia: surging **AABB** couplets (**'insidious mastery of song / Betrays me back'**) overwhelm him until **'I weep like a child for the past'**. Alice Walker's **Poem at Thirty-Nine** shifts punctuation across **6 free-verse stanzas** — **'How I miss my father.'** becomes **'How I miss my father!'** — healing into strength, **'seasoning none of my life / the same way twice'**!",
+     "who": "dev"
+    },
+    {
+     "id": "scannell",
+     "start": 400.247,
+     "end": 418.999,
+     "cap": "**Subtext:** Poem sixteen: Vernon Scannell's **Hide and Seek** traps you in **one unbroken 27-line block** and the **'salty dark'** shed (**'Don't breathe. Don't move. Stay dumb.'**). Then eerie **pathetic fallacy** (giving human watchfulness to nature: **'The darkening garden watches. Nothing stirs.'**) ends in betrayal: **'But where are they who sought you?'**",
+     "who": "sub"
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "title": "Anthology Part 2: woven comparison",
+   "short": "Comparison",
+   "card": true,
+   "start": 419.899,
+   "end": 513.771,
+   "lines": [
+    {
+     "id": "marks",
+     "start": 421.699,
+     "end": 435.821,
+     "cap": "**Ms Chen:** All **16 Anthology poems** unlocked! **Section B (Part 2)** carries **30 marks** — **15 AO2** plus **15 AO3** — in **40 minutes**. Spend **5 minutes** sketching a 3-row grid: Form & Voice, Imagery & Sound, Volta & Ending.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "block",
+     "start": 436.161,
+     "end": 450.881,
+     "cap": "**Lens:** Ditch the Band-3 **Block Essay** — all of Poem A then all of Poem B glued with 'Similarly'! That caps **AO3**. Write **three woven comparative paragraphs**, keeping both poems inside every paragraph!",
+     "who": "lens"
+    },
+    {
+     "id": "thesis",
+     "start": 451.221,
+     "end": 462.741,
+     "cap": "**Hinge:** Open with a **divergent thesis** — wait for it — **colon**: **'Both poets explore X, yet whereas Poet A…, Poet B…'** Pair similarity with sharp divergence in attitude and form!",
+     "who": "hinge"
+    },
+    {
+     "id": "hingepara",
+     "start": 463.081,
+     "end": 475.903,
+     "cap": "**Hinge:** Build every paragraph on **BOTH → POEM A → HINGE → POEM B**: shared topic sentence, Poem A micro-quote and method, evaluative **hinge** ('Whereas', 'Conversely'), then Poem B's contrasting method!",
+     "who": "hinge"
+    },
+    {
+     "id": "upgrade",
+     "start": 476.243,
+     "end": 495.891,
+     "cap": "**Dev:** Upgrade **Sonnet 116** vs **My Last Duchess**! Shakespeare's poised **ABAB** quatrains elevate love as a guiding **'star to every wand'ring bark'**, **whereas** Browning subverts couplets via restless **enjambment** (**'none puts by / The curtain… but I'**), freezing his wife **'painted on the wall'**!",
+     "who": "dev"
+    },
+    {
+     "id": "matrix",
+     "start": 496.231,
+     "end": 512.871,
+     "cap": "**Ms Chen:** Ready-made pairings: **Piano + Poem at Thirty-Nine** (parents), **Half-past Two + Hide and Seek** (childhood), **War Photographer + Prayer Before Birth** (cruelty), **Sonnet 116 + Remember** (love), **The Tyger + Blessing** (awe), and **Half-caste + Search For My Tongue** (identity)!",
+     "who": "ms_chen"
+    }
+   ]
+  },
+  {
+   "id": "unseen",
+   "title": "Unseen Poetry: 4-pass framework",
+   "short": "Unseen 4-Pass",
+   "card": true,
+   "start": 513.771,
+   "end": 610.523,
+   "lines": [
+    {
+     "id": "clock",
+     "start": 515.571,
+     "end": 529.736,
+     "cap": "**Ms Chen:** Now **Section A (Part 1)**: **Unseen Modern Poetry**, **20 marks** of pure **AO2**. Budget **35 minutes** — **7 minutes** reading across four passes, **28 minutes** writing — saving **40 minutes** for Anthology Comparison!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "whyend",
+     "start": 530.076,
+     "end": 544.945,
+     "cap": "**Lens:** Never highlight line 3 and start writing! Modern poems almost always pivot on a **volta** in the final third, turning an everyday object into grief or epiphany. Read the **title, opening, and ending** first!",
+     "who": "lens"
+    },
+    {
+     "id": "fourpass",
+     "start": 545.285,
+     "end": 560.091,
+     "cap": "**Subtext:** Run **T-V-S-E** in seven minutes! Pass 1: **Title** and literal situation ('I' vs 'you'). Pass 2: stanza silhouette and **Volta**. Pass 3: two contrasting **Semantic fields**. Pass 4: **caesura**, **enjambment**, and **Ending** resonance!",
+     "who": "sub"
+    },
+    {
+     "id": "shedquote",
+     "start": 560.431,
+     "end": 578.841,
+     "cap": "Unseen miniature — **Sorting the Shed**: 'Three rusted trowels, twine knotted by your thumb, / tin jars of bent nails hoarded against waste. / I lift your canvas coat from its iron hook — / woodsmoke and rain still cling inside the cuff. / Nothing here knows yet that you will not come.'",
+     "who": "narr"
+    },
+    {
+     "id": "shedzoom",
+     "start": 579.181,
+     "end": 598.595,
+     "cap": "**Dev:** Direct address (**'your thumb'**) and thrifty objects (**'rusted trowels'**, **'bent nails'**) pivot at the line-3 em-dash into scent (**'woodsmoke and rain still cling'**). Then personifying the shed (**'Nothing here knows yet'**) in an almost wholly **monosyllabic** (one-syllable) closing line captures raw disbelief!",
+     "who": "dev"
+    },
+    {
+     "id": "verbs",
+     "start": 598.935,
+     "end": 609.623,
+     "cap": "**Ms Chen:** Ban 'makes it flow' and 'creates drama'! Use **enactment verbs** — **mirrors, fractures, arrests, stretches, contains, subverts** — and check **SMILE**: **S**tructure, **M**eaning, **I**magery, **L**anguage, **E**nding!",
+     "who": "ms_chen"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 610.523,
+   "end": 683.571,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 612.323,
+     "end": 619.192,
+     "cap": "**Ms Chen:** Three Grade-9 formulas and six Edexcel 4ET1 examiner traps — keep my Cliché Jar empty.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "hooks",
+     "start": 619.532,
+     "end": 631.351,
+     "cap": "**Dev:** **S-M-I-L-E** (Structure, Meaning, Imagery, Language, Ending). **BOTH → POEM A → HINGE → POEM B**. And **T-V-S-E** (Title, Volta, Semantic fields, Ending)!",
+     "who": "dev"
+    },
+    {
+     "id": "t1",
+     "start": 631.691,
+     "end": 640.949,
+     "cap": "**Ms Chen:** Trap 1: writing **AO4 poet biography** — Sections A and B award **zero context marks**! Spend 100% on craft and comparison.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "t2",
+     "start": 641.289,
+     "end": 649.076,
+     "cap": "**Hinge:** Trap 2: writing two separate **block essays**! Weave both poems inside every paragraph, comparing **methods**, not just topics.",
+     "who": "hinge"
+    },
+    {
+     "id": "t3",
+     "start": 649.416,
+     "end": 658.141,
+     "cap": "**Dev:** Trap 3: writing **'enjambment makes it flow'** or bare technique-spotting! Explain the exact local effect with enactment verbs.",
+     "who": "dev"
+    },
+    {
+     "id": "t4",
+     "start": 658.481,
+     "end": 666.439,
+     "cap": "**Subtext:** Trap 4: misreading **Piano** as happy nostalgia ('In spite of myself') or **Remember** as indifference before its sacrificial volta.",
+     "who": "sub"
+    },
+    {
+     "id": "t5",
+     "start": 666.779,
+     "end": 673.307,
+     "cap": "**Ms Chen:** Trap 5: blowing your timing! Stick strictly to **35 minutes Unseen** and **40 minutes Anthology Comparison**.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "t6",
+     "start": 673.647,
+     "end": 682.671,
+     "cap": "**Lens:** Trap 6: skipping **form and structure** on Unseen, panicking over one unfamiliar word, or confusing Anthology poets!",
+     "who": "lens"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 683.571,
+   "end": 802.148,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 685.371,
+     "end": 691.451,
+     "cap": "**Dev:** Five rapid Edexcel Poetry questions! Call out your answer before the timer ring closes.",
+     "who": "dev"
+    },
+    {
+     "id": "q1",
+     "start": 691.791,
+     "end": 699.279,
+     "cap": "**Ms Chen:** Question 1: How many marks out of 50 on Paper 1 Sections A and B are awarded for **AO4 biographical context**?",
+     "who": "ms_chen"
+    },
+    {
+     "id": "a1",
+     "start": 703.619,
+     "end": 709.933,
+     "cap": "**Dev:** **Zero marks!** Sections A and B test **AO2** (craft) and **AO3** (comparison) only.",
+     "who": "dev"
+    },
+    {
+     "id": "q2",
+     "start": 710.273,
+     "end": 718.209,
+     "cap": "**Subtext:** Question 2: What two-word poetic form describes Browning's **My Last Duchess**, where a single persona addresses a silent listener?",
+     "who": "sub"
+    },
+    {
+     "id": "a2",
+     "start": 722.549,
+     "end": 728.651,
+     "cap": "**Subtext:** A **dramatic monologue** — creating sharp dramatic irony as the Duke unwittingly condemns himself!",
+     "who": "sub"
+    },
+    {
+     "id": "q3",
+     "start": 728.991,
+     "end": 735.945,
+     "cap": "**Lens:** Question 3: In William Blake's **The Tyger**, what single modal verb replaces **'Could'** in the final line?",
+     "who": "lens"
+    },
+    {
+     "id": "a3",
+     "start": 740.285,
+     "end": 746.579,
+     "cap": "**Dev:** **'Dare'** — 'Dare frame thy fearful symmetry?' — shifting from capability to awe at the Creator's audacity!",
+     "who": "dev"
+    },
+    {
+     "id": "q4",
+     "start": 746.919,
+     "end": 754.129,
+     "cap": "**Hinge:** Question 4: What Italian poetic term names the structural or tonal **turn** at line 9 of Rossetti's **Remember**?",
+     "who": "hinge"
+    },
+    {
+     "id": "a4",
+     "start": 758.469,
+     "end": 763.44,
+     "cap": "**Hinge:** The **volta** — pivoting from the anxious octave into the tender, selfless sestet!",
+     "who": "hinge"
+    },
+    {
+     "id": "q5",
+     "start": 763.78,
+     "end": 769.988,
+     "cap": "**Ms Chen:** Question 5: What poetic term names a deliberate **pause inside a line of verse** created by punctuation?",
+     "who": "ms_chen"
+    },
+    {
+     "id": "a5",
+     "start": 774.328,
+     "end": 779.555,
+     "cap": "**Ms Chen:** **Caesura** (plural: caesurae) — whereas running a sentence across a line break is **enjambment**!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "outro",
+     "start": 779.895,
+     "end": 786.679,
+     "cap": "**Ms Chen:** Brilliant craft. Open **Practise** for the Quick check, Anthology drills, and AI-marked Edexcel Poetry questions!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "sting1",
+     "start": 787.019,
+     "end": 792.907,
+     "cap": "**Ms Chen:** Dev — zero Wikipedia biographies and zero clichés. Here is one dollar back from the jar.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "sting2",
+     "start": 793.247,
+     "end": 800.948,
+     "cap": "**Dev:** YES! That really makes my revision flow— uh, I mean: it **enacts structural liberation across a cyclical frame**!",
+     "who": "dev"
+    }
+   ]
+  }
+ ],
+ "total": 802.148
+}

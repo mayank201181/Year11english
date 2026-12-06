@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Source Silo",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 80.023,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 10.243,
+     "cap": "Room S4, Singapore. The Sixth Form Press Room. Three weeks before OxfordAQA 9270 Paper 2 Section A.",
+     "who": "narr"
+    },
+    {
+     "id": "dev1",
+     "start": 10.583,
+     "end": 23.617,
+     "cap": "**Dev:** Hear my Paper 2A mock, Ms Chen! 'Source A says the factory is dangerous. Source B says something else. Both have a negative viewpoint that paints a vivid picture.' Plus a quote from Source E!",
+     "who": "dev"
+    },
+    {
+     "id": "jar1",
+     "start": 23.957,
+     "end": 34.368,
+     "cap": "**Ms Chen:** Four dollars in the Cliché Jar, Dev! Siloed summary, flat 'negative' label, 'paints a vivid picture' — and the question asked for Source A and Source C, so Source E scores **zero**!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "dev2",
+     "start": 34.708,
+     "end": 40.127,
+     "cap": "**Dev:** Wait — there are five or six texts in the pack! How do I juggle them all in sixty minutes?",
+     "who": "dev"
+    },
+    {
+     "id": "lens1",
+     "start": 40.467,
+     "end": 58.131,
+     "cap": "**Lens:** Wide shot! **OxfordAQA 9270 Paper 2A** awards **40 marks** across **5–6 linked texts** — journalism, memoirs, letters, reports, and data — in **~60 minutes** (**~1.5 min per mark**).",
+     "who": "lens"
+    },
+    {
+     "id": "sub1",
+     "start": 58.471,
+     "end": 67.473,
+     "cap": "**Subtext:** Stop writing parallel monologues. Grade-9 readers lock writers into conversation around shared tensions, **vested interests**, and contrasting craft.",
+     "who": "sub"
+    },
+    {
+     "id": "hinge1",
+     "start": 67.813,
+     "end": 74.235,
+     "cap": "**Hinge:** Behold the rescue kit — wait for it — **colon**: **GAP-R**, **BRIDGE**, **ROLE-STAKE-ERA**, method engines, and **WEAVE**!",
+     "who": "hinge"
+    },
+    {
+     "id": "title",
+     "start": 74.575,
+     "end": 78.223,
+     "cap": "**BETWEEN THE LINES** — Episode 3: The Source Silo.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "gapr",
+   "title": "Decoding the stimulus pack (GAP-R)",
+   "short": "GAP-R triage",
+   "card": true,
+   "start": 80.023,
+   "end": 174.64,
+   "lines": [
+    {
+     "id": "curfew",
+     "start": 81.823,
+     "end": 95.412,
+     "cap": "Urban curfew pack. Source A: 'Reclaiming Midnight', a youth-club volunteer's column (2024). Source B: 'Nocturnal Disorder Metrics', a transport security summary (2023).",
+     "who": "narr"
+    },
+    {
+     "id": "blurb",
+     "start": 95.752,
+     "end": 108.957,
+     "cap": "**Subtext:** Read the italicised **contextual header** first! Source A predicts anecdotes, **pathos** (emotion), and community **ethos** (credibility); Source B predicts bureaucratic stats and **logos** (logic).",
+     "who": "sub"
+    },
+    {
+     "id": "gapr",
+     "start": 109.297,
+     "end": 121.841,
+     "cap": "**Ms Chen:** Run a **4-minute GAP-R triage** (~45 s each): **G**enre (form), **A**udience (jargon vs inclusive 'we' and 'our'), **P**urpose & **vested interest** (personal or financial stake), and **R**egister & Era!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "rail",
+     "start": 122.181,
+     "end": 136.027,
+     "cap": "Source D: Heritage Steam Railway Trust fundraising circular (2024). 'Every silent platform we abandon to rust is not merely scrap iron; it is a severed artery of regional memory.'",
+     "who": "narr"
+    },
+    {
+     "id": "anti",
+     "start": 136.367,
+     "end": 148.207,
+     "cap": "**Hinge:** Seeking donations, the Director rejects routine decay ('scrap iron') via **antithesis** — balanced contrast ('not merely X; it is Y') — turning neglect into cultural violence via **'severed artery'**!",
+     "who": "hinge"
+    },
+    {
+     "id": "data",
+     "start": 148.547,
+     "end": 163.459,
+     "cap": "**Lens:** No table or infographic is 100% neutral! Statistical sources encode slant via **selection, framing, and scale** — percentage rises manufacture alarm with zero emotive adjectives.",
+     "who": "lens"
+    },
+    {
+     "id": "box",
+     "start": 163.799,
+     "end": 173.74,
+     "cap": "**Ms Chen:** Always **box the exact source letters** in the stem and cross out the rest! Quoting Source C on a Source B and D question causes **source cross-contamination** — **zero marks**.",
+     "who": "ms_chen"
+    }
+   ]
+  },
+  {
+   "id": "synthesis",
+   "title": "Synthesising implicit links",
+   "short": "Synthesis",
+   "card": true,
+   "start": 174.64,
+   "end": 268.852,
+   "lines": [
+    {
+     "id": "mine",
+     "start": 176.44,
+     "end": 191.373,
+     "cap": "Deep-sea mining. Source A (biologist): '…glass-sponges that took **four centuries** to grow crumbled under a single sediment plume.' Source B (economist): '…a **35% cobalt shortfall by 2032**.'",
+     "who": "narr"
+    },
+    {
+     "id": "silo",
+     "start": 191.713,
+     "end": 202.529,
+     "cap": "**Dev:** Writing 'Source A talks about glass-sponges and rovers. Source B talks about cobalt and batteries' is bottom-band **siloed listing** — zero conceptual bridge!",
+     "who": "dev"
+    },
+    {
+     "id": "axis",
+     "start": 202.869,
+     "end": 213.173,
+     "cap": "**Subtext:** True **synthesis** fuses texts on one **conceptual axis**: **ecological fragility vs industrial transition** — **'four centuries'** clashing against **'by 2032'**.",
+     "who": "sub"
+    },
+    {
+     "id": "diff",
+     "start": 213.513,
+     "end": 223.22,
+     "cap": "**Ms Chen:** Match the stem! **Synthesis** ('What do we learn…') rewards **grouped implicit inferences** + **2–5 word micro-quotes**; save heavy method analysis for **'how'** stems.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "bridge",
+     "start": 223.56,
+     "end": 237.043,
+     "cap": "**Dev:** Run **BRIDGE**! **B**ucket by concept · **R**etrieve micro-quotes · **I**nfer subtext · **D**istinguish nuance (**convergent diagnosis, divergent priority**) · **G**lue with hinges · **E**xclude unasked sources!",
+     "who": "dev"
+    },
+    {
+     "id": "parks",
+     "start": 237.383,
+     "end": 256.156,
+     "cap": "Parks across nearly 140 years. Source B (1885): '…temper the feverish humours of crowded tenement labourers and **instil orderly Sabbath conduct**.' Source E (2024): '…a **22% drop in salivary cortisol** and… **neighbourhood trust**.'",
+     "who": "narr"
+    },
+    {
+     "id": "pater",
+     "start": 256.496,
+     "end": 267.952,
+     "cap": "**Subtext:** Both view parks as public health, yet Source B is **paternalistic** — top-down control 'for their own good' (**'orderly Sabbath conduct'**) — while Source E cites **'salivary cortisol'** and **'neighbourhood trust'**.",
+     "who": "sub"
+    }
+   ]
+  },
+  {
+   "id": "viewpoints",
+   "title": "Viewpoints & tonal shifts",
+   "short": "Viewpoints",
+   "card": true,
+   "start": 268.852,
+   "end": 368.163,
+   "lines": [
+    {
+     "id": "queue",
+     "start": 270.652,
+     "end": 285.628,
+     "cap": "Border queue. Writer 1: '…strip-lights had **pickled us all** into identical, shuffling specimens of bureaucratic limbo…' Writer 2: '…an **inexcusable operational failure** that treats… passengers with open contempt.'",
+     "who": "narr"
+    },
+    {
+     "id": "ban",
+     "start": 285.968,
+     "end": 297.317,
+     "cap": "**Ms Chen:** 'Both writers have a negative viewpoint' scores almost zero! Ban **'positive'**, **'negative'**, **'biased'**, **'emotional'**. Writer 1 is **wry, sardonic**; Writer 2 is **indignant, prosecutorial**.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "bank",
+     "start": 297.657,
+     "end": 312.761,
+     "cap": "**Dev:** Upgrade tone! Angry → **indignant, scathing**. Funny → **sardonic** (grimly mocking) or **self-deprecating**. Sad → **elegiac** (mournful) or **rueful**. Neutral → **pragmatic, forensic**!",
+     "who": "dev"
+    },
+    {
+     "id": "ambi",
+     "start": 313.101,
+     "end": 324.173,
+     "cap": "**Subtext:** Never confuse **ambivalent** with **indifferent**! **Ambivalent** means pulled simultaneously in two conflicting emotional directions — awe mixed with unease; **indifferent** means not caring.",
+     "who": "sub"
+    },
+    {
+     "id": "traj",
+     "start": 324.513,
+     "end": 339.553,
+     "cap": "**Lens:** Explain splits via **ROLE-STAKE-ERA** (positionality) and track **tonal pivots**: Source A rising from **wry scepticism** to **reluctant awe**, Source C sliding from **buoyant optimism** to **rueful disillusionment**!",
+     "who": "lens"
+    },
+    {
+     "id": "mount",
+     "start": 339.893,
+     "end": 352.8,
+     "cap": "Wilderness pack. Source A: 'At base camp I **scoffed**… **the glacier does not negotiate with vanity**.' Source C: '…another amateur armed with **a titanium flask and an influencer tripod**…'",
+     "who": "narr"
+    },
+    {
+     "id": "irony",
+     "start": 353.14,
+     "end": 367.263,
+     "cap": "**Ms Chen:** Source A arcs from hubris to humility via personification. Source C uses **bathos** — an abrupt comic drop from danger to trivial gear (**'an influencer tripod'**). And watch **irony**: never read 'a modest four-hour delay' literally!",
+     "who": "ms_chen"
+    }
+   ]
+  },
+  {
+   "id": "methods",
+   "title": "Comparing rhetorical methods",
+   "short": "Methods",
+   "card": true,
+   "start": 368.163,
+   "end": 482.215,
+   "lines": [
+    {
+     "id": "fashion",
+     "start": 369.963,
+     "end": 389.184,
+     "cap": "Fast-fashion pack. Source C: '**Every 60 seconds**, a refuse truck's weight in unworn polyester is incinerated or buried — representing **$100 billion**…' Source D: '**Stand on the dunes** outside Atacama… a **suffocating tide** of price-tagged party dresses.'",
+     "who": "narr"
+    },
+    {
+     "id": "engines",
+     "start": 389.524,
+     "end": 408.916,
+     "cap": "**Lens:** Contrast their **rhetorical engines**! Source C runs an **empirical engine** — quantitative **logos** ('Every 60 seconds', '$100 billion') for rational assent. Source D runs a **visceral engine** — imperative ('Stand') + **'suffocating tide'** via **pathos**!",
+     "who": "lens"
+    },
+    {
+     "id": "fams1",
+     "start": 409.256,
+     "end": 425.341,
+     "cap": "**Ms Chen:** Five method families! 1. **Evidential framing** (stats vs anecdote). 2. **Figurative patterns** (semantic fields, **hyperbole** vs **litotes**). 3. **Rhetorical logic**: **hypophora** (Q + instant answer) & **antithesis**.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "fams2",
+     "start": 425.681,
+     "end": 439.143,
+     "cap": "**Hinge:** 4. **Voice** — inclusive 'we' and 'our' vs 'you', or **agentless passive** ('errors were incurred') vs active ('executives gutted')! 5. **Syntactic pacing** — **anaphora** (repeated openings), tricolons, minor drops, **bathos**!",
+     "who": "hinge"
+    },
+    {
+     "id": "trains",
+     "start": 439.483,
+     "end": 453.584,
+     "cap": "Commuter rail. Source B: '**One can scarcely call** standing wedged beneath a dripping air-vent… **a triumph**…' Source D: '…rush hour **traps** thousands of commuters inside **sweltering cattle-trucks** of misery!'",
+     "who": "narr"
+    },
+    {
+     "id": "litotes",
+     "start": 453.924,
+     "end": 468.281,
+     "cap": "**Subtext:** Source B uses **litotes** — ironic understatement negating its contrary (**'scarcely call… a triumph'**) — with formal **'One'** so readers supply the outrage. Source D uses **hyperbole** and **zoomorphic metaphor** (**'sweltering cattle-trucks'**).",
+     "who": "sub"
+    },
+    {
+     "id": "spot",
+     "start": 468.621,
+     "end": 481.315,
+     "cap": "**Dev:** Terminology is a lens, never a trophy! Explain effect, reject **false symmetry** ('Source A uses adjectives whereas Source B uses verbs'), and ban 'makes the reader want to read on'!",
+     "who": "dev"
+    }
+   ]
+  },
+  {
+   "id": "weave",
+   "title": "Woven Grade-9 paragraphs (WEAVE)",
+   "short": "WEAVE",
+   "card": true,
+   "start": 482.215,
+   "end": 587.797,
+   "lines": [
+    {
+     "id": "drafts",
+     "start": 484.015,
+     "end": 505.348,
+     "cap": "Draft 1: 'In Source A, the writer uses lots of metaphors… \"furnace jaws\". Also, in Source C, the writer uses statistics.' Draft 2: 'Both writers expose the **physical peril**… **yet whereas** Source A… via **\"furnace jaws\"**, Source C… relying on stark fatality ratios (**\"fourteen per thousand\"**) to compel parliamentary reform.'",
+     "who": "narr"
+    },
+    {
+     "id": "four",
+     "start": 505.688,
+     "end": 516.397,
+     "cap": "**Ms Chen:** Draft 2 hits **four criteria in one sentence**: conceptual thesis ('physical peril'), hinge ('yet whereas'), paired micro-quotes ('furnace jaws' vs 'fourteen per thousand'), and purpose!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "weave",
+     "start": 516.737,
+     "end": 530.177,
+     "cap": "**Dev:** Write **3 WEAVE paragraphs** in **20–22 minutes** after a 90-second T-grid! **W**oven Thesis · **E**vidence Zoom (Text 1) · **A**nalytical Hinge · **V**iewpoint Zoom (Text 2) · **E**valuative **'Why'** Clincher!",
+     "who": "dev"
+    },
+    {
+     "id": "hinges",
+     "start": 530.517,
+     "end": 542.4,
+     "cap": "**Hinge:** Retire 'However' and 'Similarly'! Contrast with **'Whereas Writer A weaponises…'** or **'Diametrically opposed in register…'**. Link nuance with **'Corroborating this urgency — albeit through clinical statistics…'**!",
+     "who": "hinge"
+    },
+    {
+     "id": "light",
+     "start": 542.74,
+     "end": 558.015,
+     "cap": "Lighthouse pack. Source A (memoir): 'The Atlantic's **iron fist** battered our lantern pane… we kept a stubborn **vigil**.' Source D (brochure): '…eliminate **human fatigue errors** while **slashing**… expenditure by **68%**.'",
+     "who": "narr"
+    },
+    {
+     "id": "clincher",
+     "start": 558.355,
+     "end": 573.437,
+     "cap": "**Subtext:** Put **both sources** in your opening AND closing line! Source A personifies **'iron fist'** and sacred **'vigil'**. 'Diametrically opposed in register', Source D pairs **'human fatigue errors'** with **'slashing… 68%'** — pride vs a budget pitch!",
+     "who": "sub"
+    },
+    {
+     "id": "clock",
+     "start": 573.777,
+     "end": 586.897,
+     "cap": "**Ms Chen:** Guard the **Paper 2A clock**: **~1.5 min per mark** (≈ **60 min for 40 marks**, including 4-min GAP-R)! Save **3 minutes** to check source letters, protecting all **60 minutes** for Paper 2B!",
+     "who": "ms_chen"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 587.797,
+   "end": 661.443,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 589.597,
+     "end": 596.701,
+     "cap": "**Ms Chen:** Four Grade-9 memory hooks and six Paper 2A examiner traps — master these and my Cliché Jar stays empty.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "hooks",
+     "start": 597.041,
+     "end": 606.172,
+     "cap": "**Dev:** **GAP-R** (4-min triage) · **BRIDGE** (synthesis) · **ROLE-STAKE-ERA** (divergent views) · **WEAVE** (interlocked comparative paragraphs)!",
+     "who": "dev"
+    },
+    {
+     "id": "t1",
+     "start": 606.512,
+     "end": 613.275,
+     "cap": "**Ms Chen:** Trap 1: **source drift** — quoting Source E on a Source A and C question scores **zero**! Box permitted letters first.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "t2",
+     "start": 613.615,
+     "end": 621.359,
+     "cap": "**Subtext:** Trap 2: **silo essays and walk-throughs** ('Source A says… Source B says…'). Open every paragraph with a **woven conceptual thesis**!",
+     "who": "sub"
+    },
+    {
+     "id": "t3",
+     "start": 621.699,
+     "end": 629.891,
+     "cap": "**Dev:** Trap 3: mixing **synthesis** ('What') with **methods** ('How'), or dumping **25-word quotes** — slice to **2–5 words**!",
+     "who": "dev"
+    },
+    {
+     "id": "t4",
+     "start": 630.231,
+     "end": 640.236,
+     "cap": "**Lens:** Trap 4: the **static tone fallacy**! Never write 'negative' or 'angry throughout' — track mid-text pivots and decode dry **litotes** irony!",
+     "who": "lens"
+    },
+    {
+     "id": "t5",
+     "start": 640.576,
+     "end": 650.816,
+     "cap": "**Hinge:** Trap 5: **neutral-data myth** & **false symmetry**! Tables encode framing, drop fake 'Source A uses adjectives whereas Source B uses verbs', and ban 'paints a vivid picture'!",
+     "who": "hinge"
+    },
+    {
+     "id": "t6",
+     "start": 651.156,
+     "end": 660.543,
+     "cap": "**Ms Chen:** Trap 6: **time starvation** — spending 15 full minutes on a 4-mark question rushes the 16-mark climax! Hold **~1.5 min per mark**.",
+     "who": "ms_chen"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 661.443,
+   "end": 784.5,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 663.243,
+     "end": 669.856,
+     "cap": "**Dev:** Five rapid Paper 2A questions! Say each answer aloud before the countdown ring closes.",
+     "who": "dev"
+    },
+    {
+     "id": "q1",
+     "start": 670.196,
+     "end": 675.231,
+     "cap": "**Ms Chen:** Question 1: In the 4-minute triage acronym **GAP-R**, what do all four letters stand for?",
+     "who": "ms_chen"
+    },
+    {
+     "id": "a1",
+     "start": 679.571,
+     "end": 684.627,
+     "cap": "**Ms Chen:** **Genre**, **Audience**, **Purpose** (including vested interest), and **Register** (formality and era)!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "q2",
+     "start": 684.967,
+     "end": 692.988,
+     "cap": "**Subtext:** Question 2: Which adjective describes a top-down attitude managing people 'for their own good' — like the 1885 parks report?",
+     "who": "sub"
+    },
+    {
+     "id": "a2",
+     "start": 697.328,
+     "end": 703.152,
+     "cap": "**Subtext:** **Paternalistic** — top-down controlling benevolence treating citizens as needing moral policing!",
+     "who": "sub"
+    },
+    {
+     "id": "q3",
+     "start": 703.492,
+     "end": 710.895,
+     "cap": "**Hinge:** Question 3: What rhetorical device names ironic understatement negating the opposite — like 'scarcely a triumph'?",
+     "who": "hinge"
+    },
+    {
+     "id": "a3",
+     "start": 715.235,
+     "end": 720.525,
+     "cap": "**Hinge:** **Litotes**! It projects cool poise, forcing the reader to supply the outrage.",
+     "who": "hinge"
+    },
+    {
+     "id": "q4",
+     "start": 720.865,
+     "end": 730.38,
+     "cap": "**Lens:** Question 4: What term names an abrupt comic drop from grandeur to trivial detail — like mountain rescue and 'an influencer tripod'?",
+     "who": "lens"
+    },
+    {
+     "id": "a4",
+     "start": 734.72,
+     "end": 739.84,
+     "cap": "**Lens:** **Bathos** (or anti-climax) — puncturing pomposity or hypocrisy!",
+     "who": "lens"
+    },
+    {
+     "id": "q5",
+     "start": 740.18,
+     "end": 745.812,
+     "cap": "**Dev:** Question 5: Name all five stages of a Grade-9 **WEAVE** comparative paragraph!",
+     "who": "dev"
+    },
+    {
+     "id": "a5",
+     "start": 750.152,
+     "end": 758.152,
+     "cap": "**Dev:** **W**oven Thesis, **E**vidence Zoom (Text 1), **A**nalytical Hinge, **V**iewpoint Zoom (Text 2), and **E**valuative 'Why' Clincher!",
+     "who": "dev"
+    },
+    {
+     "id": "outro",
+     "start": 758.492,
+     "end": 765.255,
+     "cap": "**Ms Chen:** Razor-sharp synthesis. Now open **Practise** for the Quick check, drills, and AI-marked Paper 2A questions!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "sting1",
+     "start": 765.595,
+     "end": 774.533,
+     "cap": "**Ms Chen:** Dev — I marked your Paper 2A rewrite. Zero silos, zero source drift, three airtight WEAVE paragraphs. One dollar back from the Cliché Jar.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "sting2",
+     "start": 774.873,
+     "end": 783.3,
+     "cap": "**Dev:** One could **scarcely call** this refund unmerited — wait for it — **colon**: Source A and Source C are officially on speaking terms!",
+     "who": "dev"
+    }
+   ]
+  }
+ ],
+ "total": 784.5
+}

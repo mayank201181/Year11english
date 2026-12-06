@@ -1,0 +1,507 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Out, Damned Cliché!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 71.447,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.323,
+     "cap": "Room S4, Singapore. The Sixth Form Press Room. Ten days before Edexcel 4ET1 Paper 2.",
+     "who": "narr"
+    },
+    {
+     "id": "dev1",
+     "start": 8.663,
+     "end": 19.095,
+     "cap": "**Dev:** MACBETH draft done, Ms Chen! History paragraph on King James, 'Witches control him like a puppet', and 'alliteration makes it flow and creates a vivid picture'!",
+     "who": "dev"
+    },
+    {
+     "id": "jar1",
+     "start": 19.435,
+     "end": 26.091,
+     "cap": "**Ms Chen:** Four dollars in the Cliché Jar, Dev! Bolt-on history, puppet Witches, two clichés — and you yelled Macbeth backstage!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "dev2",
+     "start": 26.431,
+     "end": 33.065,
+     "cap": "**Dev:** Actors still call it 'The Scottish Play' after four hundred years? And isn't Paper 2 Section B open-book?",
+     "who": "dev"
+    },
+    {
+     "id": "sub1",
+     "start": 33.405,
+     "end": 45.117,
+     "cap": "**Subtext:** Open-book allows a clean copy — not four-line quote dumps! It assesses **AO1** argument, **AO2** language, form and structure, and **AO4** 1606 Jacobean context.",
+     "who": "sub"
+    },
+    {
+     "id": "lens1",
+     "start": 45.457,
+     "end": 55.74,
+     "cap": "**Lens:** Never bolt on history! Treat Shakespeare's stage as an ideological crucible where **regicide** — murdering an anointed king — shatters cosmic order.",
+     "who": "lens"
+    },
+    {
+     "id": "hinge1",
+     "start": 56.08,
+     "end": 65.147,
+     "cap": "**Hinge:** Enter the cure — wait for it — **colon**: Jacobean context and metre, Macbeth's tragic arc, Lady Macbeth's chiasmus, four key motifs, and structure!",
+     "who": "hinge"
+    },
+    {
+     "id": "title",
+     "start": 65.487,
+     "end": 69.647,
+     "cap": "**BETWEEN THE LINES** — Episode 7: Out, Damned Cliché!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "jacobean",
+   "title": "Jacobean context, metre & equivocation",
+   "short": "AO4 & Metre",
+   "card": true,
+   "start": 71.447,
+   "end": 165.511,
+   "lines": [
+    {
+     "id": "echo",
+     "start": 73.247,
+     "end": 84.511,
+     "cap": "**Ms Chen:** Compare Act 1.1 — 'Fair is foul, and foul is fair' — with Macbeth's first line in 1.3: 'So foul and fair a day I have not seen.' He echoes the Witches before even meeting them!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "metre",
+     "start": 84.851,
+     "end": 100.787,
+     "cap": "**Hinge:** Noble order speaks **blank verse** — unrhymed **iambic pentameter** (five rising da-DUM beats). The Witches chant **chiasmus** (mirror reversal) in **trochaic tetrameter** (four falling DUM-da beats, often **catalectic**, dropping the final beat): 'WHEN shall WE three MEET a-GAIN'!",
+     "who": "hinge"
+    },
+    {
+     "id": "chain",
+     "start": 101.127,
+     "end": 119.857,
+     "cap": "**Lens:** Staged around **1606** for **King James I** after the **November 1605 Gunpowder Plot**, regicide breaks the **Divine Right of Kings** ('The Lord's anointed temple', 2.3) and **Great Chain of Being**: a 'mousing owl' kills a falcon and Duncan's horses eat each other (2.4)!",
+     "who": "lens"
+    },
+    {
+     "id": "james",
+     "start": 120.197,
+     "end": 136.411,
+     "cap": "**Subtext:** James wrote **Daemonologie** (1597) and passed the **1604 Witchcraft Act**. Yet **Banquo** — his Stuart ancestor — acts as a moral **foil** (contrasting character), warning 'The instruments of darkness tell us truths… to betray's / In deepest consequence' (1.3).",
+     "who": "sub"
+    },
+    {
+     "id": "equiv",
+     "start": 136.751,
+     "end": 152.559,
+     "cap": "**Subtext:** Such deceptive half-truths are **equivocation** — recalling Father Henry Garnet's **1606** trial! The Porter mocks an 'equivocator… could not equivocate to heaven' (2.3), while 'Look like th' innocent flower, / But be the serpent under't' (1.5) echoes James's 1605 medal.",
+     "who": "sub"
+    },
+    {
+     "id": "upgrade",
+     "start": 152.899,
+     "end": 164.611,
+     "cap": "**Dev:** Zero history-dumping! Pairing Banquo's 'instruments of darkness' with Macbeth's 'foul and fair' fuses AO4 into AO2 — proving the Sisters tempt rather than compel.",
+     "who": "dev"
+    }
+   ]
+  },
+  {
+   "id": "tragedy",
+   "title": "Macbeth's tragic arc & soliloquies",
+   "short": "Macbeth's arc",
+   "card": true,
+   "start": 165.511,
+   "end": 263.991,
+   "lines": [
+    {
+     "id": "aristotle",
+     "start": 167.311,
+     "end": 183.993,
+     "cap": "**Ms Chen:** A **tragic hero** ('brave Macbeth', 'valour's minion', 1.2) falls via **hamartia** (fatal flaw), **anagnorisis** (recognition), and **peripeteia** / **nemesis** (reversal and downfall), purging pity and terror (**catharsis**). Seven major **soliloquies** (speeches alone onstage) expose his conscience.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "descent",
+     "start": 184.333,
+     "end": 197.603,
+     "cap": "**Lens:** Track his descent across four speeches: moral hesitation (1.7), hallucination (2.1), paranoid tyranny (Act 3), and nihilism (5.5)!",
+     "who": "lens"
+    },
+    {
+     "id": "spur",
+     "start": 197.943,
+     "end": 213.452,
+     "cap": "**Subtext:** In 1.7, **euphemism** (indirect wording) — 'If it were done when 'tis done' — dodges murder. Duncan's virtues 'plead like angels, trumpet-tongued', leaving only Macbeth's equestrian hamartia: 'Vaulting ambition, which o'erleaps itself / And falls on th' other.'",
+     "who": "sub"
+    },
+    {
+     "id": "dagger",
+     "start": 213.792,
+     "end": 229.6,
+     "cap": "**Lens:** In 2.1, 'Is this a dagger which I see before me, / The handle toward my hand?' uses questions and **apostrophe** (addressing an imaginary object, 'a dagger of the mind, a false creation') to stage mental fracture.",
+     "who": "lens"
+    },
+    {
+     "id": "scorpions",
+     "start": 229.94,
+     "end": 246.644,
+     "cap": "**Dev:** Haunted by a 'fruitless crown' (3.1), he cries 'O, full of scorpions is my mind, dear wife!' (3.2). After Banquo's ghost (3.4), 'I am in blood / Stepp'd in so far that… Returning were as tedious as go o'er' — slaughtering Macduff's family (4.2) with zero soliloquy.",
+     "who": "dev"
+    },
+    {
+     "id": "tomorrow",
+     "start": 246.984,
+     "end": 263.091,
+     "cap": "**Hinge:** Act 5.5: 'Tomorrow, and tomorrow, and tomorrow, / Creeps in this petty pace'! **Polysyndeton** (repeated 'and') and **caesurae** (mid-line pauses) drag time flat, before 'Out, out, brief candle!' and **metatheatre** (play-about-a-play) shrink life to 'a poor player… Signifying nothing.'",
+     "who": "hinge"
+    }
+   ]
+  },
+  {
+   "id": "ladymacbeth",
+   "title": "Lady Macbeth's chiasmic arc & guilt",
+   "short": "Chiasmic arc",
+   "card": true,
+   "start": 263.991,
+   "end": 360.444,
+   "lines": [
+    {
+     "id": "contrast",
+     "start": 265.791,
+     "end": 280.532,
+     "cap": "**Ms Chen:** Contrast 2.2 — poised blank verse: 'A little water clears us of this deed: / How easy is it then!' — with 5.1, clutching a candle in broken **prose** (everyday unmeasured speech): 'Out, damned spot! out, I say!… What, will these hands ne'er be clean?'",
+     "who": "ms_chen"
+    },
+    {
+     "id": "chiasmus",
+     "start": 280.872,
+     "end": 299.368,
+     "cap": "**Lens:** Their marriage forms a **chiasmic arc** — an X-shaped crossover! She drives Act 1 while he hesitates with 'milk of human kindness'. In 3.2 she sighs 'Nought's had, all's spent', while he locks her out ('Be innocent of the knowledge, dearest chuck') into tyranny.",
+     "who": "lens"
+    },
+    {
+     "id": "unsex",
+     "start": 299.708,
+     "end": 317.628,
+     "cap": "**Subtext:** In patriarchal Jacobean England, 1.5 horrified audiences: 'Come, you spirits / That tend on mortal thoughts, unsex me here' and 'take my milk for gall'. In 1.7 she weaponises manhood — 'When you durst do it, then you were a man' — evoking infanticide: 'dash'd the brains out'.",
+     "who": "sub"
+    },
+    {
+     "id": "crack",
+     "start": 317.968,
+     "end": 332.923,
+     "cap": "**Dev:** Calling her a pure monster misses her conscience! She begs to be unsexed because she feels — cracking in 2.2 ('Had he not resembled / My father as he slept, I had done't'), making Malcolm's 'his fiend-like queen' (5.9) deeply ironic.",
+     "who": "dev"
+    },
+    {
+     "id": "manhood",
+     "start": 333.263,
+     "end": 343.417,
+     "cap": "**Ms Chen:** In 4.3, **Macduff** refutes her cruel manhood! Told to 'Dispute it like a man', he answers: 'I shall do so; / But I must also feel it as a man' — uniting grief with courage.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "prose",
+     "start": 343.757,
+     "end": 359.544,
+     "cap": "**Hinge:** Noble characters drop blank verse only in comedy, letters, or **madness**! In **somnambulism** (sleepwalking), her rhyme 'The Thane of Fife had a wife' and despairing 'All the perfumes of Arabia will not sweeten this little hand' make the Doctor warn: 'More needs she the divine than the physician.'",
+     "who": "hinge"
+    }
+   ]
+  },
+  {
+   "id": "motifs",
+   "title": "Four whole-play motifs (B-S-L-R)",
+   "short": "Four motifs",
+   "card": true,
+   "start": 360.444,
+   "end": 449.196,
+   "lines": [
+    {
+     "id": "board",
+     "start": 362.244,
+     "end": 372.228,
+     "cap": "**Lens:** Track a **motif** — a recurring image cluster whose meaning shifts across acts! Memorise **B-S-L-R**: **Blood**, **Sleep**, **Light**, and **Robes**.",
+     "who": "lens"
+    },
+    {
+     "id": "blood",
+     "start": 372.568,
+     "end": 388.184,
+     "cap": "**Hinge:** **Blood** shifts from valour ('smoked with bloody execution', 1.2) to cosmic stain ('Will all great Neptune's ocean wash this blood / Clean from my hand?', 2.2) — slamming Latinate 'multitudinous seas incarnadine' into Anglo-Saxon 'Making the green one red' — down to an invisible 'damned spot' (5.1)!",
+     "who": "hinge"
+    },
+    {
+     "id": "sleep",
+     "start": 388.524,
+     "end": 402.263,
+     "cap": "**Subtext:** **Sleep** starts restorative ('knits up the ravell'd sleave of care', 2.2) until 'Macbeth does murder sleep'! By 3.2, 'terrible dreams' make him envy dead Duncan — 'After life's fitful fever he sleeps well' — before her sleepwalking collapse.",
+     "who": "sub"
+    },
+    {
+     "id": "light",
+     "start": 402.603,
+     "end": 419.776,
+     "cap": "**Ms Chen:** **Light** pits Duncan's stars ('like stars, shall shine', 1.4) against 'Stars, hide your fires; / Let not light see my black and deep desires'. In 2.4, **pathetic fallacy** (nature mirroring moral chaos) chokes the sun — 'dark night strangles the travelling lamp' — ending in her taper and his 'brief candle!' (5.5).",
+     "who": "ms_chen"
+    },
+    {
+     "id": "robes",
+     "start": 420.116,
+     "end": 436.756,
+     "cap": "**Dev:** The **sartorial** (clothing) motif links 'borrow'd robes' and 'strange garments' (1.3) plus 'golden opinions' (1.7) to Angus's 5.2 **antithesis** (contrasted opposites): 'like a giant's robe / Upon a dwarfish thief' — stolen power shrinks the usurper!",
+     "who": "dev"
+    },
+    {
+     "id": "disease",
+     "start": 437.096,
+     "end": 448.296,
+     "cap": "**Subtext:** Pair robes with **disease**: Scotland bleeds as a 'sickly weal', while English **King Edward the Confessor** heals scrofula by prayer (4.3) and Malcolm brings 'the med'cine of the sickly weal' (5.2).",
+     "who": "sub"
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Symmetry, stagecraft & natural order",
+   "short": "Structure",
+   "card": true,
+   "start": 449.196,
+   "end": 547.271,
+   "lines": [
+    {
+     "id": "arch",
+     "start": 450.996,
+     "end": 472.564,
+     "cap": "**Lens:** Wide director's cut! **Cyclical symmetry** opens in 1.2 with loyal Macbeth beheading traitor **Macdonwald** (and Cawdor dying nobly: 'Nothing in his life / Became him like the leaving it', 1.4), and closes in 5.9 with **Macduff** holding 'Th' usurper's cursed head', Malcolm creating **Earls**, and **Fleance** free!",
+     "who": "lens"
+    },
+    {
+     "id": "half",
+     "start": 472.904,
+     "end": 484.851,
+     "cap": "**Hinge:** After regicide (2.2), they fire split half-lines — **stichomythia** (rapid alternating dialogue): 'Did not you speak?' / 'When?' / 'Now.' / 'As I descended?' Sharing ten syllables creates breathless panic!",
+     "who": "hinge"
+    },
+    {
+     "id": "porter",
+     "start": 485.191,
+     "end": 500.359,
+     "cap": "**Ms Chen:** The drunken **Porter** (2.3) lets bloodied actors wash while using **bathos** (tragic drop to low prose) and **dramatic irony** (we know what he doesn't): joking as 'porter of hell-gate' welcoming an 'equivocator', he proves Inverness castle IS Hell!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "stage",
+     "start": 500.699,
+     "end": 519.472,
+     "cap": "**Lens:** Act 3 is **peripeteia**: **Fleance's escape** (3.3) and Banquo's silent **Ghost** (3.4) break control. Notice **stagecraft**: Duncan dies **off-stage** (guilt focus, sparing James I a staged Scottish regicide), while Banquo (3.3) and young Macduff (4.2) die **on-stage**!",
+     "who": "lens"
+    },
+    {
+     "id": "foils",
+     "start": 519.812,
+     "end": 534.319,
+     "cap": "**Dev:** Never skip 4.3! Three **foil kings** judge Macbeth: trusting **Duncan** ('I have begun to plant thee'; 'There's no art / To find the mind's construction in the face', 1.4), healer **Edward**, and shrewd **Malcolm**, who tests Macduff.",
+     "who": "dev"
+    },
+    {
+     "id": "riddles",
+     "start": 534.659,
+     "end": 546.371,
+     "cap": "**Subtext:** Natural agency unravels the riddles (5.4–5.8): **Birnam Wood** boughs march against tyranny, **Macduff** was 'from his mother's womb / Untimely ripp'd', and Macbeth's 'Yet I will try the last' recalls Act 1's warrior.",
+     "who": "sub"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 547.271,
+   "end": 630.111,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 549.071,
+     "end": 555.769,
+     "cap": "**Ms Chen:** Three Grade-9 memory hooks and six Macbeth examiner traps — lock these in and my Cliché Jar stays empty.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "hooks",
+     "start": 556.109,
+     "end": 568.12,
+     "cap": "**Dev:** **CAT → CRACK → CROWN** (3-shift essay plan). **THESIS → QUOTE → CRAFT → KING** (AO1 + micro-quote + AO2 + AO4). And **B-S-L-R** (Blood, Sleep, Light, Robes)!",
+     "who": "dev"
+    },
+    {
+     "id": "t1",
+     "start": 568.46,
+     "end": 577.313,
+     "cap": "**Ms Chen:** Trap 1: chronological plot retelling or bolt-on King James history! Plan three conceptual shifts and weave AO4 inside AO2 quotes.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "t2",
+     "start": 577.653,
+     "end": 586.891,
+     "cap": "**Subtext:** Trap 2: calling Macbeth a Witch-puppet or misattributing quotes! The Witches never mention murder in 1.3 — and Macbeth never says 'unsex me here'!",
+     "who": "sub"
+    },
+    {
+     "id": "t3",
+     "start": 587.231,
+     "end": 598.303,
+     "cap": "**Dev:** Trap 3: treating characters like real people, or calling Lady Macbeth a pure monster! Keep **Shakespeare** central and cite her 2.2 'resembled / My father' crack.",
+     "who": "dev"
+    },
+    {
+     "id": "t4",
+     "start": 598.643,
+     "end": 607.944,
+     "cap": "**Hinge:** Trap 4: four-line quote dumps, clichés ('alliteration makes it flow', 'creates a vivid picture'), or ignoring **stagecraft**, props, prose, and metre!",
+     "who": "hinge"
+    },
+    {
+     "id": "t5",
+     "start": 608.284,
+     "end": 618.097,
+     "cap": "**Lens:** Trap 5: stopping in Acts 1 and 2 or skipping Act 4.3! Level 5 demands whole-text reach across Acts 1 to 5.",
+     "who": "lens"
+    },
+    {
+     "id": "t6",
+     "start": 618.437,
+     "end": 629.211,
+     "cap": "**Ms Chen:** Trap 6: scrambling the three M's! **Macdonwald** (rebel killed in 1.2), **Macduff** (Thane of Fife who kills Macbeth in 5.8), and **Malcolm** (Duncan's son crowned King)!",
+     "who": "ms_chen"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 630.111,
+   "end": 747.237,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 631.911,
+     "end": 637.607,
+     "cap": "**Dev:** Five rapid Macbeth questions! Call out your answer before the timer ring closes.",
+     "who": "dev"
+    },
+    {
+     "id": "q1",
+     "start": 637.947,
+     "end": 647.163,
+     "cap": "**Subtext:** Question 1: What term — spoken by the Porter (2.3) and tied to Father Garnet's 1606 trial — names deceptive half-truths like 'none of woman born'?",
+     "who": "sub"
+    },
+    {
+     "id": "a1",
+     "start": 651.503,
+     "end": 656.047,
+     "cap": "**Subtext:** **Equivocation**! Literal half-truths weaponised to trap Macbeth in ruin.",
+     "who": "sub"
+    },
+    {
+     "id": "q2",
+     "start": 656.387,
+     "end": 663.832,
+     "cap": "**Lens:** Question 2: What metre do the Witches chant in 'Fair is foul, and foul is fair' to invert iambic pentameter?",
+     "who": "lens"
+    },
+    {
+     "id": "a2",
+     "start": 668.172,
+     "end": 674.103,
+     "cap": "**Lens:** **Trochaic tetrameter** — four falling DUM-da beats marking supernatural disorder!",
+     "who": "lens"
+    },
+    {
+     "id": "q3",
+     "start": 674.443,
+     "end": 682.528,
+     "cap": "**Hinge:** Question 3: What Aristotelian term names a tragic hero's fatal flaw — called 'vaulting ambition' in Act 1.7?",
+     "who": "hinge"
+    },
+    {
+     "id": "a3",
+     "start": 686.868,
+     "end": 690.9,
+     "cap": "**Hinge:** **Hamartia** — the fatal flaw that precipitates his downfall!",
+     "who": "hinge"
+    },
+    {
+     "id": "q4",
+     "start": 691.24,
+     "end": 697.213,
+     "cap": "**Ms Chen:** Question 4: Does Lady Macbeth speak blank verse or prose while sleepwalking in 5.1, and why?",
+     "who": "ms_chen"
+    },
+    {
+     "id": "a4",
+     "start": 701.553,
+     "end": 705.863,
+     "cap": "**Ms Chen:** **Prose** — signalling psychological breakdown and loss of rational control!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "q5",
+     "start": 706.203,
+     "end": 715.483,
+     "cap": "**Dev:** Question 5: Complete Angus's 5.2 simile: 'like a _____'s robe / Upon a dwarfish thief' — and name the Act 1 quote it echoes!",
+     "who": "dev"
+    },
+    {
+     "id": "a5",
+     "start": 719.823,
+     "end": 724.943,
+     "cap": "**Dev:** A **giant's** robe — completing Macbeth's 'borrow'd robes' from Act 1.3!",
+     "who": "dev"
+    },
+    {
+     "id": "outro",
+     "start": 725.283,
+     "end": 731.469,
+     "cap": "**Ms Chen:** Crown-worthy work. Now open **Practise** for the Quick check, drills, and AI-marked Macbeth essays!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "sting1",
+     "start": 731.809,
+     "end": 738.295,
+     "cap": "**Ms Chen:** Dev — zero clichés, integrated AO4, and all three M's intact. Take one dollar back from the jar.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "sting2",
+     "start": 738.635,
+     "end": 746.037,
+     "cap": "**Dev:** YES! Nothing can jinx us now — MACBETH is officially conquered! …Wait, why did the Press Room lights just go out?!",
+     "who": "dev"
+    }
+   ]
+  }
+ ],
+ "total": 747.237
+}

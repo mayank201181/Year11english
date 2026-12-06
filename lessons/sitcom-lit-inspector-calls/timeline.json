@@ -1,0 +1,507 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "An Examiner Calls",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 74.54,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.173,
+     "cap": "Room S4, Singapore. The Sixth Form Press Room. Two weeks before Edexcel 4ET1 Paper 2.",
+     "who": "narr"
+    },
+    {
+     "id": "dev1",
+     "start": 8.513,
+     "end": 20.183,
+     "cap": "**Dev:** Grade 9 locked in, Ms Chen! Two pages on the Titanic and 1945 Labour, Goole sad because he knew Eva Smith personally, and 'makes the audience want to watch on'!",
+     "who": "dev"
+    },
+    {
+     "id": "jar1",
+     "start": 20.523,
+     "end": 29.163,
+     "cap": "**Ms Chen:** Four dollars in the Cliché Jar, Dev! Bolt-on history, treating Goole like a real person, skipping stagecraft, and 'makes the audience want to watch on'!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "dev2",
+     "start": 29.503,
+     "end": 34.175,
+     "cap": "**Dev:** Wait — zero context marks? And don't we get a clean copy of the play?",
+     "who": "dev"
+    },
+    {
+     "id": "sub1",
+     "start": 34.515,
+     "end": 45.651,
+     "cap": "**Subtext:** Paper 2 Section A is **open-book** with no extract, worth **30 marks**: **15 AO1** for textual knowledge, **15 AO2** for dramatic craft — and **zero separate AO4**.",
+     "who": "sub"
+    },
+    {
+     "id": "lens1",
+     "start": 45.991,
+     "end": 58.215,
+     "cap": "**Lens:** So 1912 versus 1945 only scores as Priestley's **AO2 method**: **dramatic irony**, lighting, stage directions, props, doors, and cliffhangers!",
+     "who": "lens"
+    },
+    {
+     "id": "hinge1",
+     "start": 58.555,
+     "end": 68.411,
+     "cap": "**Hinge:** Tonight's interrogation — wait for it — **colon**: double time-frame, capitalism versus socialism, generational divide, stagecraft, and Goole's cyclical twist!",
+     "who": "hinge"
+    },
+    {
+     "id": "title",
+     "start": 68.751,
+     "end": 72.74,
+     "cap": "**BETWEEN THE LINES** — Episode 6: An Examiner Calls.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "irony",
+   "title": "1912 vs 1945 & dramatic irony",
+   "short": "1912 vs 1945",
+   "card": true,
+   "start": 74.54,
+   "end": 179.975,
+   "lines": [
+    {
+     "id": "double",
+     "start": 76.34,
+     "end": 90.612,
+     "cap": "**Ms Chen:** J.B. Priestley wrote this **didactic** — teaching — socialist morality play in winter **1944–45**, yet set it **33 years earlier** in **Spring 1912**. That **double time-frame** weaponises history as AO2.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "timeline",
+     "start": 90.952,
+     "end": 116.701,
+     "cap": "**Lens:** Pan across the gap! Spring **1912** meant rigid class hierarchy, no Welfare State or NHS, no vote for women, and the **1912 National Coal Strike**. By **1945–46**, two World Wars, the **1926 General Strike**, and the **1930s Depression** swept **Clement Attlee's** Labour landslide in during **July 1945**!",
+     "who": "lens"
+    },
+    {
+     "id": "titanic",
+     "start": 117.041,
+     "end": 135.559,
+     "cap": "**Subtext:** That triggers **dramatic irony** — the audience knows what characters miss! Birling boasts: **'The Titanic — she sails next week… unsinkable, absolutely unsinkable.'** It sank on **15 April 1912** killing over **1,500**; immediate repetition — **epizeuxis** — exposes his **hubris**, arrogant blindness.",
+     "who": "sub"
+    },
+    {
+     "id": "war",
+     "start": 135.899,
+     "end": 152.048,
+     "cap": "**Dev:** Then he scoffs **'fiddlesticks! The Germans don't want war. Nobody wants war'** and promises progress **'except of course in Russia'** — right before **1914–18**, the **1917 Russian Revolution**, and **1939–45**!",
+     "who": "dev"
+    },
+    {
+     "id": "nonsense",
+     "start": 152.388,
+     "end": 166.916,
+     "cap": "**Ms Chen:** Turn history into AO2! Placing those boasts **before** Goole arrives makes the 1945 audience reject Birling's **laissez-faire** individualism — **'community and all that nonsense'**, **'a man has to make his own way'** — by association.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "bell",
+     "start": 167.256,
+     "end": 179.075,
+     "cap": "**Hinge:** Sharpest Act 1 cue — **colon**: Birling preaches **'a man has to mind his own business and look after himself and his own — and —'**, cut off by **'the sharp ring of a front door bell.'** Conscience slices capitalism mid-clause!",
+     "who": "hinge"
+    }
+   ]
+  },
+  {
+   "id": "class",
+   "title": "Capitalism vs socialism: Birling, Sybil & Eva",
+   "short": "Class & Eva",
+   "card": true,
+   "start": 179.975,
+   "end": 284.512,
+   "lines": [
+    {
+     "id": "clash",
+     "start": 181.775,
+     "end": 191.673,
+     "cap": "**Ms Chen:** At the play's core, **laissez-faire capitalism** — chasing private profit without welfare duty — collides with **democratic socialism**, shared collective responsibility.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "arthur",
+     "start": 192.013,
+     "end": 210.616,
+     "cap": "**Dev:** Arthur calls Sheila's engagement a merger between **Birling and Company** and **Crofts Limited** **'for lower costs and higher prices'**. When Eva strikes in autumn **1910** to raise wages from **'twenty-two and six'** to **'twenty-five shillings'**, he sacks her: **'It's my duty to keep labour costs down.'**",
+     "who": "dev"
+    },
+    {
+     "id": "sybil",
+     "start": 210.956,
+     "end": 227.02,
+     "cap": "**Subtext:** **Sybil Birling** — **'a rather cold woman and her husband's social superior'** — chairs the **Brumley Women's Charity Organisation** for prestige. Offended when pregnant Eva uses 'Mrs Birling' (**'a piece of gross impertinence'**), she stays **'prejudiced'** against **'girls of that class'**.",
+     "who": "sub"
+    },
+    {
+     "id": "eva",
+     "start": 227.36,
+     "end": 239.968,
+     "cap": "**Subtext:** Keeping **Eva Smith** offstage and voiceless turns her into an **allegory** — a universal symbol: **Eva** echoes **Eve**; **Smith** is the commonest surname. Renamed **Daisy Renton**, she is a crushed flower **'rented'** and discarded.",
+     "who": "sub"
+    },
+    {
+     "id": "chain",
+     "start": 240.308,
+     "end": 260.511,
+     "cap": "**Lens:** Track Goole's **'chain of events'** — **B-S-G-E-S**! **Arthur** sacks Eva; **Sheila** gets her fired at **Milwards** in a **'furious temper'**; **Gerald** keeps Daisy from the **Palace Variety Theatre** bar at Morgan Terrace; **Eric** forces entry and steals **'about fifty pounds'**; **Sybil** blocks charity!",
+     "who": "lens"
+    },
+    {
+     "id": "euph",
+     "start": 260.851,
+     "end": 270.728,
+     "cap": "**Hinge:** Goole shatters polite **euphemism** — softened phrasing hiding ugliness — with brutal physicality: **'swallowed a lot of strong disinfectant. Burnt her inside out, of course.'**",
+     "who": "hinge"
+    },
+    {
+     "id": "pronouns",
+     "start": 271.068,
+     "end": 283.612,
+     "cap": "**Ms Chen:** Contrast pronouns! Birling's singular pun **'mind his own business'** clashes with Goole's biblical **anaphora** — repeating 'We' from Corinthians: **'We don't live alone. We are members of one body. We are responsible for each other.'**",
+     "who": "ms_chen"
+    }
+   ]
+  },
+  {
+   "id": "divide",
+   "title": "Generational divide: Sheila, Eric & Gerald",
+   "short": "Generations",
+   "card": true,
+   "start": 284.512,
+   "end": 383.333,
+   "lines": [
+    {
+     "id": "young",
+     "start": 286.312,
+     "end": 296.019,
+     "cap": "**Ms Chen:** In Act 2 Goole says: **'We often do on the young ones. They're more impressionable.'** Splitting the family challenges the 1945 audience to choose Britain's future.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "sheila1",
+     "start": 296.359,
+     "end": 316.967,
+     "cap": "**Dev:** Track **Sheila's** **register** — speech style! Act 1 opens childishly (**'mummy'**, **'squiffy'**, **'Now I really feel engaged'**), then hits her **peripeteia** — turning point — with sharp **antithesis** (direct contrast): **'But these girls aren't cheap labour — they're people.'** Confessing Milwards, she vows: **'I'll never, never do it again to anybody.'**",
+     "who": "dev"
+    },
+    {
+     "id": "sheila2",
+     "start": 317.307,
+     "end": 329.659,
+     "cap": "**Subtext:** Switching to 'Mother', Sheila warns Sybil **'You mustn't try to build up a kind of wall between us and that girl'**, returns Gerald's ring, and becomes Goole's proxy: **'Fire and blood and anguish. And it frightens me the way you talk'**!",
+     "who": "sub"
+    },
+    {
+     "id": "eric",
+     "start": 329.999,
+     "end": 351.801,
+     "cap": "**Dev:** **Eric** is **'not quite at ease, half shy, half assertive'**, blaming cold parenting: **'You're not the kind of father a chap could go to when he's in trouble.'** Despite drunken coercion (**'when a chap easily turns nasty'**), pregnancy, and theft, he reaches **anagnorisis** — moral recognition: **'the girl's dead and we all helped to kill her — and that's what matters.'**",
+     "who": "dev"
+    },
+    {
+     "id": "gerald",
+     "start": 352.141,
+     "end": 365.773,
+     "cap": "**Ms Chen:** Never say 'all the young change'! **Gerald Croft**, aged **thirty**, is a vital **foil** — contrasting character. Heir to **Sir George and Lady Croft**, he feels brief Act 2 pity yet leads the Act 3 hoax cover-up: class interest overrides age!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "graph",
+     "start": 366.113,
+     "end": 382.433,
+     "cap": "**Lens:** Look at our Act 3 Hoax Test chart! Sheila and Eric rise into lasting conscience; Gerald U-turns to offer the ring back; Arthur and Sybil celebrate escaping **'a public scandal'** and mock **'the famous younger generation who know it all'**!",
+     "who": "lens"
+    }
+   ]
+  },
+  {
+   "id": "stagecraft",
+   "title": "Stagecraft (AO2): lighting, props & cliffhangers",
+   "short": "AO2 Stagecraft",
+   "card": true,
+   "start": 383.333,
+   "end": 478.891,
+   "lines": [
+    {
+     "id": "unities",
+     "start": 385.133,
+     "end": 402.755,
+     "cap": "**Lens:** Half your 30 marks are **AO2** — treat this as live theatre! Priestley uses **classical unities**: one evening, one room, one unbroken plot. The dining room is **'substantial and heavily comfortable, but not cosy and homelike'** — wealthy yet cold.",
+     "who": "lens"
+    },
+    {
+     "id": "lights",
+     "start": 403.095,
+     "end": 416.62,
+     "cap": "**Lens:** Queue the lighting shift! **'The lighting should be pink and intimate until the INSPECTOR arrives, and then it should be brighter and harder.'** Rose-tinted bourgeois illusion snaps into clinical interrogation glare!",
+     "who": "lens"
+    },
+    {
+     "id": "ring",
+     "start": 416.96,
+     "end": 433.536,
+     "cap": "**Subtext:** Track three props! The **engagement ring**: accepted Act 1, returned Act 2, refused Act 3 (**'No, not yet'**). **Port and whisky**: Birling's snobbery beside Eric's drinking. And **the photograph**: Goole's **'one line of inquiry at a time'** builds tension while seeding the hoax theory!",
+     "who": "sub"
+    },
+    {
+     "id": "whodunnit",
+     "start": 433.876,
+     "end": 447.38,
+     "cap": "**Ms Chen:** Priestley subverts the **well-made play** — a neat drawing-room whodunnit: instead of one culprit among innocents, **every suspect is guilty**! Always quote italicised directions like **[cutting through, massively]**, **[distressed]**, and **[coldly]**.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "cliffs",
+     "start": 447.72,
+     "end": 461.651,
+     "cap": "**Hinge:** Feel the frozen **tableaux** — silent stage pictures — **colon**: Act 1 ends and Act 2 opens on Goole's single monosyllable, **'Well?'** Then Act 2 closes as Sybil condemns the **'drunken young idler'** father: the door slams, and pale **Eric** enters!",
+     "who": "hinge"
+    },
+    {
+     "id": "daldry",
+     "start": 461.991,
+     "end": 477.991,
+     "cap": "**Lens:** Even **Stephen Daldry's 1992** National Theatre staging visualised this blueprint: a miniature 1912 doll's-house on stilts above wet 1945 cobblestones — cracking open in Act 3!",
+     "who": "lens"
+    }
+   ]
+  },
+  {
+   "id": "goole",
+   "title": "Inspector Goole & the cyclical final twist",
+   "short": "Goole & Twist",
+   "card": true,
+   "start": 478.891,
+   "end": 561.692,
+   "lines": [
+    {
+     "id": "presence",
+     "start": 480.691,
+     "end": 492.637,
+     "cap": "**Ms Chen:** Goole creates **'an impression of massiveness, solidity and purposefulness'**. That abstract **tricolon** — three-part list — overrides Birling's **'Lord Mayor two years ago'** as Goole reclaims duty: **'I'm on duty'**.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "mgc",
+     "start": 492.977,
+     "end": 510.641,
+     "cap": "**Subtext:** Use **M-G-C**! **Authorial Mouthpiece** voicing 1945 socialism, like Priestley's 1940 BBC **Postscripts** to over **16 million** listeners; spectral **Ghoul** — a **homophone** (identical-sounding pun) for a spirit; and **Dramatic Catalyst** driving every turning point!",
+     "who": "sub"
+    },
+    {
+     "id": "sermon",
+     "start": 510.981,
+     "end": 525.189,
+     "cap": "**Hinge:** In Act 3, Goole's sermon uses **polysyndeton** — repeated 'and's piling up weight: **'millions and millions and millions of Eva Smiths and John Smiths'** — warning humanity **'will be taught it in fire and blood and anguish.'** Blitz, trenches, civilian grief!",
+     "who": "hinge"
+    },
+    {
+     "id": "hoax",
+     "start": 525.529,
+     "end": 540.441,
+     "cap": "**Dev:** Why include the **Act 3 hoax**? Gerald's sergeant, Birling's call to **Colonel Roberts**, and the Infirmary phone call strip away legal fear to test **intrinsic conscience**: Arthur, Sybil, and Gerald fail; Sheila and Eric pass!",
+     "who": "dev"
+    },
+    {
+     "id": "loop",
+     "start": 540.781,
+     "end": 560.792,
+     "cap": "**Lens:** Then snaps the **cyclical structure**! **'The telephone rings sharply.'** A girl has just died of disinfectant, and a real inspector is coming! Echoing **J.W. Dunne** and **P.D. Ouspensky's** eternal recurrence, they **'stare guiltily and dumbfounded'** — reliving judgement until they change!",
+     "who": "lens"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 561.692,
+   "end": 644.468,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 563.492,
+     "end": 570.169,
+     "cap": "**Ms Chen:** Four memory hooks and six Edexcel 4ET1 traps — lock these in and my Cliché Jar stays empty.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "hooks",
+     "start": 570.509,
+     "end": 583.053,
+     "cap": "**Dev:** **LIGHTS** for AO2 stagecraft; **B-S-G-E-S** for the five abuses; **M-G-C** for Goole (Mouthpiece, Ghoul, Catalyst); and **ACT-CRAFT-AIM** for every paragraph!",
+     "who": "dev"
+    },
+    {
+     "id": "t1",
+     "start": 583.393,
+     "end": 595.724,
+     "cap": "**Ms Chen:** Trap 1: bolt-on Titanic or 1945 history! Paper 2 Section A has **zero separate AO4 marks** — turn 1912 versus 1945 into **AO2 dramatic irony**.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "t2",
+     "start": 596.064,
+     "end": 605.856,
+     "cap": "**Lens:** Trap 2: treating a play like a novel! Include at least two lighting, prop, door, cliffhanger, or **[cutting through, massively]** cues in every essay.",
+     "who": "lens"
+    },
+    {
+     "id": "t3",
+     "start": 606.196,
+     "end": 615.327,
+     "cap": "**Subtext:** Trap 3: treating Goole or Eva as real people! Open analytical sentences with **'Priestley constructs…'**, **'Priestley juxtaposes…'**, and **'Priestley punctures…'**.",
+     "who": "sub"
+    },
+    {
+     "id": "t4",
+     "start": 615.667,
+     "end": 625.8,
+     "cap": "**Dev:** Trap 4: claiming 'all the young change'! Always analyse **Gerald Croft** — aged 30, brief Act 2 pity, yet leads the Act 3 hoax cover-up!",
+     "who": "dev"
+    },
+    {
+     "id": "t5",
+     "start": 626.14,
+     "end": 634.737,
+     "cap": "**Hinge:** Trap 5: retelling plot Act 1 to Act 3, or writing **'makes the audience want to watch on'**! Organise **conceptually** across all three acts.",
+     "who": "hinge"
+    },
+    {
+     "id": "t6",
+     "start": 635.077,
+     "end": 643.568,
+     "cap": "**Ms Chen:** Trap 6: stopping at 'fire and blood and anguish' and skipping the final ten minutes! The **hoax test** and **sharp telephone ring** seal the cyclical reckoning.",
+     "who": "ms_chen"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 644.468,
+   "end": 765.776,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 646.268,
+     "end": 652.561,
+     "cap": "**Dev:** Five rapid An Inspector Calls questions! Call out your answer before the timer ring closes.",
+     "who": "dev"
+    },
+    {
+     "id": "q1",
+     "start": 652.901,
+     "end": 659.259,
+     "cap": "**Ms Chen:** Question 1: How many marks is Edexcel 4ET1 Paper 2 Section A worth, and how are they split?",
+     "who": "ms_chen"
+    },
+    {
+     "id": "a1",
+     "start": 663.599,
+     "end": 672.281,
+     "cap": "**Dev:** **30 marks**: **15 AO1** (textual knowledge) plus **15 AO2** (dramatic craft) — **zero separate AO4 marks**!",
+     "who": "dev"
+    },
+    {
+     "id": "q2",
+     "start": 672.621,
+     "end": 679.32,
+     "cap": "**Lens:** Question 2: Complete Priestley's Act 1 lighting shift — from **'pink and intimate'** to **'brighter and ___'**.",
+     "who": "lens"
+    },
+    {
+     "id": "a2",
+     "start": 683.66,
+     "end": 689.74,
+     "cap": "**Lens:** **'brighter and harder'** — replacing rose-tinted complacency with clinical interrogation light!",
+     "who": "lens"
+    },
+    {
+     "id": "q3",
+     "start": 690.08,
+     "end": 694.667,
+     "cap": "**Subtext:** Question 3: What does **Eva Smith's** name symbolise, and why keep her offstage?",
+     "who": "sub"
+    },
+    {
+     "id": "a3",
+     "start": 699.007,
+     "end": 705.663,
+     "cap": "**Subtext:** **Eve** plus **Smith** (commonest surname) — keeping her voiceless turns her into a universal symbol for **'millions and millions'**!",
+     "who": "sub"
+    },
+    {
+     "id": "q4",
+     "start": 706.003,
+     "end": 712.317,
+     "cap": "**Hinge:** Question 4: What single word freezes the Act 1-to-2 curtain — and who enters as Act 2 ends?",
+     "who": "hinge"
+    },
+    {
+     "id": "a4",
+     "start": 716.657,
+     "end": 723.121,
+     "cap": "**Hinge:** Goole's **'Well?'** freezes Acts 1 and 2 — and pale, silent **Eric** walks in right after Sybil condemns him!",
+     "who": "hinge"
+    },
+    {
+     "id": "q5",
+     "start": 723.461,
+     "end": 729.925,
+     "cap": "**Ms Chen:** Question 5: Complete Goole's triad — **'taught it in fire and blood and ___'** — and what sound snaps the ending shut?",
+     "who": "ms_chen"
+    },
+    {
+     "id": "a5",
+     "start": 734.265,
+     "end": 740.921,
+     "cap": "**Dev:** **'anguish'** — and **'The telephone rings sharply.'**, echoing Act 1's doorbell as a real inspector heads over!",
+     "who": "dev"
+    },
+    {
+     "id": "outro",
+     "start": 741.261,
+     "end": 748.557,
+     "cap": "**Ms Chen:** Sharp work. Now open **Practise** for the Quick check, stagecraft drills, and AI-marked Edexcel 4ET1 essays!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "sting1",
+     "start": 748.897,
+     "end": 755.34,
+     "cap": "**Ms Chen:** Dev — zero bolt-on history and crisp stagecraft in that entire quiz. One dollar back from the Cliché Jar.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "sting2",
+     "start": 755.68,
+     "end": 764.576,
+     "cap": "**Dev:** YES! That really makes the audience want to watch— uh, I mean: it **completes my cyclical transformation under brighter and harder light**!",
+     "who": "dev"
+    }
+   ]
+  }
+ ],
+ "total": 765.776
+}

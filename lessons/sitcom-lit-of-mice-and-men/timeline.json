@@ -1,0 +1,528 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Best-Laid Mock Essays",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 78.615,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.877,
+     "cap": "Room S4, Singapore. The Sixth Form Press Room. Three weeks before Edexcel 4ET1 Literature Paper 1.",
+     "who": "narr"
+    },
+    {
+     "id": "dev1",
+     "start": 9.217,
+     "end": 22.252,
+     "cap": "**Dev:** Listen, Ms Chen! 'In October 1929 the Wall Street Crash caused the Great Depression. Unemployment hit 25 percent under President Hoover.' Wait — where's the printed extract?",
+     "who": "dev"
+    },
+    {
+     "id": "jar1",
+     "start": 22.592,
+     "end": 32.384,
+     "cap": "**Ms Chen:** Four dollars in the Cliché Jar, Dev! Bolt-on history, hunting for a **closed-book** extract, calling Curley's wife an evil temptress, and treating Lennie like a real neighbour.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "dev2",
+     "start": 32.724,
+     "end": 38.868,
+     "cap": "**Dev:** Zero extract?! How is Edexcel 4ET1 Paper 1 Section C actually marked?",
+     "who": "dev"
+    },
+    {
+     "id": "sub1",
+     "start": 39.208,
+     "end": 50.984,
+     "cap": "**Subtext:** One closed-book essay worth **40 marks**: **20 marks AO1** — thesis and memorised micro-quotes — plus **20 marks AO4**, weaving 1930s context into Steinbeck's prose.",
+     "who": "sub"
+    },
+    {
+     "id": "lens1",
+     "start": 51.324,
+     "end": 63.036,
+     "cap": "**Lens:** And **AO2 is not separately weighted**! Craft earns AO1 marks, while the ranch is a **microcosm** — a tiny world representing Depression-era America.",
+     "who": "lens"
+    },
+    {
+     "id": "hinge1",
+     "start": 63.376,
+     "end": 72.123,
+     "cap": "**Hinge:** Tonight's rescue — wait for it — **colon**: fused AO4 context, the broken Dream, Curley's wife, ranch hierarchy, and Steinbeck's play-novelette!",
+     "who": "hinge"
+    },
+    {
+     "id": "title",
+     "start": 72.463,
+     "end": 76.815,
+     "cap": "**BETWEEN THE LINES** — Episode 5: Best-Laid Mock Essays.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "context",
+   "title": "1930s context & AO4 fusion",
+   "short": "1930s Context",
+   "card": true,
+   "start": 78.615,
+   "end": 159.92,
+   "lines": [
+    {
+     "id": "bolton",
+     "start": 80.415,
+     "end": 89.865,
+     "cap": "**Ms Chen:** Rule one for AO4: never start 'In the 1930s…' with Hoover textbook facts. Examiners penalise **bolt-on history** detached from Steinbeck's text.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "sol",
+     "start": 90.205,
+     "end": 99.315,
+     "cap": "**Subtext:** Lead with Steinbeck's craft! Setting the novella **'a few miles south of Soledad'** — Spanish for **loneliness** — builds migrant isolation straight into the map.",
+     "who": "sub"
+    },
+    {
+     "id": "threads",
+     "start": 99.655,
+     "end": 111.367,
+     "cap": "**Dev:** With **Murray and Ready's** **'work cards and the bus tickets'** and **'hunderds of men come by on the road'** from Dust Bowl droughts, itinerant **bindle-stiffs** — bedroll migrants — become disposable!",
+     "who": "dev"
+    },
+    {
+     "id": "stake",
+     "start": 111.707,
+     "end": 122.181,
+     "cap": "**Ms Chen:** Fuse AO1 and AO4! When the Boss asks **'What stake you got in this guy?'**, Steinbeck exposes how predatory ranch capitalism made selfless loyalty unimaginable.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "burns",
+     "start": 122.521,
+     "end": 132.868,
+     "cap": "**Hinge:** Even the title warns us — **colon**: **Robert Burns's** 1785 poem 'To a Mouse' — **'The best laid schemes o' Mice an' Men / Gang aft agley'** — proves fragile plans shatter.",
+     "who": "hinge"
+    },
+    {
+     "id": "nat",
+     "start": 133.208,
+     "end": 144.899,
+     "cap": "**Lens:** Steinbeck's original title was **'Something That Happened'** — **non-teleological naturalism**, viewing humans like objective biology shaped by harsh social forces.",
+     "who": "lens"
+    },
+    {
+     "id": "salinas",
+     "start": 145.239,
+     "end": 159.02,
+     "cap": "Born in **Salinas** in 1902, Steinbeck worked Spreckels ranches in the 1920s — echoing **Dorothea Lange's** 1936 photograph **Migrant Mother**, one year before publication.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "dream",
+   "title": "George, Lennie & the broken Dream",
+   "short": "American Dream",
+   "card": true,
+   "start": 159.92,
+   "end": 245.556,
+   "lines": [
+    {
+     "id": "adams",
+     "start": 161.72,
+     "end": 172.536,
+     "cap": "**Ms Chen:** In **1931**, historian **James Truslow Adams** coined **the American Dream**: hard work earning independence and land. George Milton and Lennie Small test — and shatter — that myth.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "anti",
+     "start": 172.876,
+     "end": 185.527,
+     "cap": "**Lens:** Spot physical **antithesis** — direct contrast side by side! George is **'small and quick… with restless eyes and sharp, strong features'**; Lennie is **'a huge man, shapeless of face'**.",
+     "who": "lens"
+    },
+    {
+     "id": "zoo",
+     "start": 185.867,
+     "end": 196.256,
+     "cap": "**Subtext:** Add **zoomorphism** — describing humans through animal traits: Lennie walks **'the way a bear drags his paws'** and drinks **'snorting into the water like a horse'** — plus terrier, bull, and lamb.",
+     "who": "sub"
+    },
+    {
+     "id": "care",
+     "start": 196.596,
+     "end": 207.967,
+     "cap": "**Dev:** That pairs pre-moral innocence with lethal force! With zero 1930s care for intellectual disability, Lennie risked **'a cage'** in an asylum or being **'strung up'** by a mob.",
+     "who": "dev"
+    },
+    {
+     "id": "liturgy",
+     "start": 208.307,
+     "end": 219.677,
+     "cap": "**Hinge:** Without Lennie, George blows his **50-dollar** stake like **'the loneliest guys in the world'**. Their chant — **'Tell how it's gonna be'** and **'An' live off the fatta the lan''** — acts as **secular liturgy**, a comforting ritual!",
+     "who": "hinge"
+    },
+    {
+     "id": "arc",
+     "start": 220.017,
+     "end": 233.393,
+     "cap": "**Ms Chen:** Track the Dream! Section 1: myth. Section 3 peak: **Candy** offers **$350** ($250 hand, $50 saved, $50 wages) toward the **$600** farm — George gasps **'I bet we could swing her'**.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "fall",
+     "start": 233.733,
+     "end": 244.656,
+     "cap": "**Subtext:** Section 4: Crooks warns **'Nobody never gets to heaven, and nobody gets no land'**. Sections 5–6: George admits **'I think I knowed from the very first'** — a merciful illusion.",
+     "who": "sub"
+    }
+   ]
+  },
+  {
+   "id": "wife",
+   "title": "Curley's Wife & patriarchal myth",
+   "short": "Curley's Wife",
+   "card": true,
+   "start": 245.556,
+   "end": 318.052,
+   "lines": [
+    {
+     "id": "name",
+     "start": 247.356,
+     "end": 256.892,
+     "cap": "**Ms Chen:** Even Whit, Carlson, and Slim's dog Lulu have names. Why is **Curley's wife** nameless? That **genitive** — possessive apostrophe — reduces her to **patriarchal property**!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "gaze",
+     "start": 257.232,
+     "end": 268.859,
+     "cap": "**Lens:** Track **focalisation** — whose eyes frame her! In Section 2, men brand her **'a tart'**, **'jail bait'**, and **'poison'** as **'the rectangle of sunshine in the doorway was cut off'**.",
+     "who": "lens"
+    },
+    {
+     "id": "red",
+     "start": 269.199,
+     "end": 280.249,
+     "cap": "**Subtext:** Watch Steinbeck's **red motif** — recurring symbolic colour: **'full, rouged lips'** and **'red mules… little bouquets of red ostrich feathers'** echo the Weed dress, pairing vitality with danger.",
+     "who": "sub"
+    },
+    {
+     "id": "holly",
+     "start": 280.589,
+     "end": 292.643,
+     "cap": "**Dev:** Over **60 million** Americans bought cheap cinema tickets weekly in the 1930s. Trapped beside Curley's **vaseline-filled glove**, she clung to starring **'in the pitchers'** — her Hollywood Dream!",
+     "who": "dev"
+    },
+    {
+     "id": "both",
+     "start": 292.983,
+     "end": 305.42,
+     "cap": "**Ms Chen:** Keep critical balance! Steinbeck called her a symbol in 1937, yet wrote to actress **Claire Luce** in 1938 calling her **'a nice, kind girl and not a floozy'**. She is both victim and oppressor.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "death",
+     "start": 305.76,
+     "end": 317.152,
+     "cap": "**Hinge:** In Section 5, Steinbeck unmasks her using **polysyndeton** — repeated 'and's: **'the meanness and the plannings and the discontent and the ache for attention were all gone from her face… sweet and young.'**",
+     "who": "hinge"
+    }
+   ]
+  },
+  {
+   "id": "hierarchy",
+   "title": "Crooks, Candy & ranch hierarchy",
+   "short": "Ranch Hierarchy",
+   "card": true,
+   "start": 318.052,
+   "end": 404.136,
+   "lines": [
+    {
+     "id": "pyr",
+     "start": 319.852,
+     "end": 331.841,
+     "cap": "**Lens:** Wide shot of the ranch pyramid! Top: **Boss and Curley** (capital). Next: **Slim**, **'prince of the ranch'** with **'God-like eyes'**. Then white hands. Base: **'all the weak ones'**.",
+     "who": "lens"
+    },
+    {
+     "id": "sec4",
+     "start": 332.181,
+     "end": 344.021,
+     "cap": "**Dev:** Section 4 is Steinbeck's sociological X-ray! Four outcasts meet in the harness room — **Crooks**, **Lennie**, **Candy**, and **Curley's wife** — and instead of uniting, they punch downward!",
+     "who": "dev"
+    },
+    {
+     "id": "crooks",
+     "start": 344.361,
+     "end": 355.177,
+     "cap": "**Subtext:** Segregated because **'They say I stink'**, the **'proud, aloof'** stable buck keeps **'a mauled copy of the California civil code for 1905'** — proving he knows his legal rights by heart.",
+     "who": "sub"
+    },
+    {
+     "id": "jimcrow",
+     "start": 355.517,
+     "end": 366.76,
+     "cap": "**Ms Chen:** Yet de facto — unofficial yet enforced — **Jim Crow** terror ruled California! When Curley's wife threatens **'strung up on a tree so easy it ain't even funny'**, Crooks must **'reduce himself to nothing'**.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "sick",
+     "start": 367.1,
+     "end": 377.34,
+     "cap": "**Subtext:** First Crooks torments Lennie, then warns **'A guy goes nuts if he ain't got nobody… a guy gets too lonely an' he gets sick.'** Segregation turns isolation into sickness.",
+     "who": "sub"
+    },
+    {
+     "id": "candy",
+     "start": 377.68,
+     "end": 388.603,
+     "cap": "**Hinge:** Now pair Crooks with **Candy** — **colon**: Roosevelt's **1935 Social Security Act** excluded farm hands, leaving elderly, one-handed Candy terrified of being canned!",
+     "who": "hinge"
+    },
+    {
+     "id": "dog",
+     "start": 388.943,
+     "end": 403.236,
+     "cap": "**Dev:** Candy's sheepdog is an **allegory** — an emblem of capitalist disposability! **Carlson** shoots it with his **Luger** as **'ain't no good to himself'**; Candy's regret — **'I ought to of shot that dog myself, George'** — seeds Section 6!",
+     "who": "dev"
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Play-novelette structure & fatalism",
+   "short": "Structure & Fate",
+   "card": true,
+   "start": 404.136,
+   "end": 480.749,
+   "lines": [
+    {
+     "id": "play",
+     "start": 405.936,
+     "end": 421.616,
+     "cap": "**Lens:** Steinbeck wrote a **play-novelette** — a short novel framed like a stage play with lighting cues opening each scene. It hit **Broadway in November 1937**, and Steinbeck won the **1962 Nobel Prize**!",
+     "who": "lens"
+    },
+    {
+     "id": "cycle",
+     "start": 421.956,
+     "end": 434.244,
+     "cap": "**Lens:** Track the **cyclical structure** — ending where it began: **Pool, Bunkhouse, Bunkhouse, Harness Room, Barn, Pool**. Four cramped ranch interiors sit trapped inside the Salinas brush!",
+     "who": "lens"
+    },
+    {
+     "id": "chain",
+     "start": 434.584,
+     "end": 445.699,
+     "cap": "**Hinge:** Relentless **foreshadowing** — planting earlier clues of fate — links Weed's red dress, dead mice, Curley's hand **'flopping like a fish'**, dead puppy, Curley's wife **'flopped like a fish'**, and Carlson's Luger!",
+     "who": "hinge"
+    },
+    {
+     "id": "heron",
+     "start": 446.039,
+     "end": 457.111,
+     "cap": "**Subtext:** Compare the Salinas pool! Section 1: a water snake glides safely. Section 6: **'A silent head and beak lanced down and plucked it out by the head'** **'while its tail waved frantically'**.",
+     "who": "sub"
+    },
+    {
+     "id": "mercy",
+     "start": 457.451,
+     "end": 468.416,
+     "cap": "**Ms Chen:** After Lennie hallucinates Aunt Clara and a giant rabbit, **George** — NOT Curley — brings Carlson's Luger. Whispering **'I never been mad, an' I ain't now'**, he spares Lennie **'Shoot for his guts'** or a cage.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "final",
+     "start": 468.756,
+     "end": 479.849,
+     "cap": "**Hinge:** Slim tells George **'A guy got to sometimes'** — then **bathos**, a jarring drop from tragedy to banality, closes on Carlson asking: **'Now what the hell ya suppose is eatin' them two guys?'**",
+     "who": "hinge"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 480.749,
+   "end": 571.269,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 482.549,
+     "end": 489.227,
+     "cap": "**Ms Chen:** Three memory hooks and six Edexcel 4ET1 traps — lock these in and my Cliché Jar stays empty.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "hooks",
+     "start": 489.567,
+     "end": 504.649,
+     "cap": "**Dev:** **B-J-H-D-A** for AO4 (Bindle-stiff, Jim Crow, Hollywood, Disposability, American Dream). **C-L-C-W** for Section 4's outcasts. And **P-B-B-H-B-P** for the six-section cycle!",
+     "who": "dev"
+    },
+    {
+     "id": "t1",
+     "start": 504.989,
+     "end": 514.056,
+     "cap": "**Ms Chen:** Trap 1: opening with a **bolt-on 1929 Hoover paragraph**! Open with Steinbeck's construct and weave AO4 inside character analysis.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "t2",
+     "start": 514.396,
+     "end": 526.364,
+     "cap": "**Subtext:** Trap 2: expecting a **printed extract** or separate AO2 marks — or treating characters as real people! Section C is **closed-book**, 50% AO1 plus 50% AO4.",
+     "who": "sub"
+    },
+    {
+     "id": "t3",
+     "start": 526.704,
+     "end": 537.883,
+     "cap": "**Dev:** Trap 3: flattening **Curley's wife**, or writing 'women had no rights in the 1930s' — women won the vote in **1920**, yet domestic dependence still trapped her!",
+     "who": "dev"
+    },
+    {
+     "id": "t4",
+     "start": 538.223,
+     "end": 548.271,
+     "cap": "**Hinge:** Trap 4: claiming California had no racism! Crooks's segregated shed and **1905 civil code** prove de facto Jim Crow terror ruled nationwide.",
+     "who": "hinge"
+    },
+    {
+     "id": "t5",
+     "start": 548.611,
+     "end": 559.853,
+     "cap": "**Lens:** Trap 5: misattributing quotes! **Crooks** — not George — says **'Nobody never gets to heaven, and nobody gets no land'**, and **George** shoots Lennie from mercy, not anger.",
+     "who": "lens"
+    },
+    {
+     "id": "t6",
+     "start": 560.193,
+     "end": 570.369,
+     "cap": "**Ms Chen:** Trap 6: retelling plot chronologically until you miss **Section 6**, or ignoring **Slim** and **Carlson**! Plan 3–4 conceptual ideas and end on the heron and Carlson.",
+     "who": "ms_chen"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 571.269,
+   "end": 708.535,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 573.069,
+     "end": 579.213,
+     "cap": "**Dev:** Five rapid Of Mice and Men questions! Call out your answer before the timer ring closes.",
+     "who": "dev"
+    },
+    {
+     "id": "q1",
+     "start": 579.553,
+     "end": 585.804,
+     "cap": "**Ms Chen:** Question 1: How many marks is the Edexcel 4ET1 closed-book essay worth, and how are they split?",
+     "who": "ms_chen"
+    },
+    {
+     "id": "a1",
+     "start": 590.144,
+     "end": 601.515,
+     "cap": "**Dev:** **40 marks** total: **20 marks AO1** (interpretation and references) plus **20 marks AO4** (1930s context) — no separate AO2 weighting!",
+     "who": "dev"
+    },
+    {
+     "id": "q2",
+     "start": 601.855,
+     "end": 608.767,
+     "cap": "**Subtext:** Question 2: What does **Soledad** mean in Spanish, and which 1785 poet inspired Steinbeck's title?",
+     "who": "sub"
+    },
+    {
+     "id": "a2",
+     "start": 613.107,
+     "end": 620.701,
+     "cap": "**Subtext:** **Loneliness** or **solitude** — and **Robert Burns**, whose 1785 poem 'To a Mouse' warns best-laid schemes often go awry!",
+     "who": "sub"
+    },
+    {
+     "id": "q3",
+     "start": 621.041,
+     "end": 629.895,
+     "cap": "**Hinge:** Question 3: How much does **Candy** offer toward the **$600** farm in Section 3, and which 1935 law excluded farm workers?",
+     "who": "hinge"
+    },
+    {
+     "id": "a3",
+     "start": 634.235,
+     "end": 643.088,
+     "cap": "**Hinge:** **$350** ($250 hand + $50 saved + $50 wages) — and Roosevelt's **1935 Social Security Act**!",
+     "who": "hinge"
+    },
+    {
+     "id": "q4",
+     "start": 643.428,
+     "end": 650.98,
+     "cap": "**Ms Chen:** Question 4: Which worn 1905 book in Crooks's harness room proves his legal awareness before Curley's wife threatens lynching?",
+     "who": "ms_chen"
+    },
+    {
+     "id": "a4",
+     "start": 655.32,
+     "end": 663.533,
+     "cap": "**Dev:** **'a mauled copy of the California civil code for 1905'** — exposing the gulf between written law and Jim Crow terror!",
+     "who": "dev"
+    },
+    {
+     "id": "q5",
+     "start": 663.873,
+     "end": 672.108,
+     "cap": "**Lens:** Question 5: In Section 6 at the Salinas pool, which bird swallows the water snake, and who speaks the final line?",
+     "who": "lens"
+    },
+    {
+     "id": "a5",
+     "start": 676.448,
+     "end": 684.576,
+     "cap": "**Lens:** A motionless **heron** swallows the snake — and **Carlson** asks Curley, **'Now what the hell ya suppose is eatin' them two guys?'**",
+     "who": "lens"
+    },
+    {
+     "id": "outro",
+     "start": 684.916,
+     "end": 692.084,
+     "cap": "**Ms Chen:** Sharp work. Now open **Practise** for the Quick check, quotation drills, and AI-marked Edexcel 4ET1 essays!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "sting1",
+     "start": 692.424,
+     "end": 698.056,
+     "cap": "**Ms Chen:** Dev — zero bolt-on history in that entire quiz. Here is one dollar back from the Cliché Jar.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "sting2",
+     "start": 698.396,
+     "end": 707.335,
+     "cap": "**Dev:** YES! In October 1929— uh, I mean: through Steinbeck's **microcosm** of Soledad, my essay finally earned its stake!",
+     "who": "dev"
+    }
+   ]
+  }
+ ],
+ "total": 708.535
+}

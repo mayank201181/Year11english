@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Yours Faithfully, Dev",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 71.169,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 10.328,
+     "cap": "Room S4, Singapore. The Sixth Form Press Room. Three weeks before OxfordAQA 9270 Paper 2 Section B.",
+     "who": "narr"
+    },
+    {
+     "id": "dev1",
+     "start": 10.668,
+     "end": 28.417,
+     "cap": "**Dev:** Behold my formal letter, Ms Chen! 'Dear Sir or Madam. As Source E says, tree-canopy loss reached 18%. 94% of Oxford experts call this atrocious, horrific, and devastating! Yours sincerely, Dev.' Plus I drew newspaper columns!",
+     "who": "dev"
+    },
+    {
+     "id": "jar1",
+     "start": 28.757,
+     "end": 36.117,
+     "cap": "**Ms Chen:** Four dollars in the Cliché Jar, Dev! Botched sign-off, verbatim source lifting, fake statistics, and sketched newspaper columns!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "dev2",
+     "start": 36.457,
+     "end": 42.879,
+     "cap": "**Dev:** Wait — Paper 2 Section B is worth **40 marks**, half of Paper 2! How do I fix all four?",
+     "who": "dev"
+    },
+    {
+     "id": "sub1",
+     "start": 43.219,
+     "end": 48.936,
+     "cap": "**Subtext:** Stay inside the real world. Your council or newspaper reader has never seen an exam insert.",
+     "who": "sub"
+    },
+    {
+     "id": "lens1",
+     "start": 49.276,
+     "end": 55.015,
+     "cap": "**Lens:** Swap shopping-list paragraphs for a five-stage persuasive arc and a cyclical close!",
+     "who": "lens"
+    },
+    {
+     "id": "hinge1",
+     "start": 55.355,
+     "end": 64.912,
+     "cap": "**Hinge:** And let me rescue your syntax — wait for it — **colon**: authentic form, re-forged sources, classical rhetoric, steelman rebuttal, and architectural punctuation!",
+     "who": "hinge"
+    },
+    {
+     "id": "title",
+     "start": 65.252,
+     "end": 69.369,
+     "cap": "**BETWEEN THE LINES** — Episode 4: Yours Faithfully, Dev.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "fapr",
+   "title": "Form, audience & purpose",
+   "short": "FAP-R & forms",
+   "card": true,
+   "start": 71.169,
+   "end": 173.104,
+   "lines": [
+    {
+     "id": "fapr",
+     "start": 72.969,
+     "end": 87.113,
+     "cap": "**Ms Chen:** Paper 2 Section B offers a **choice of two tasks** worth **40 marks** — about **60 minutes** — linked to Section A's **5–6 sources**. First, lock in **FAP-R**: **Form**, **Audience**, **Purpose**, and **Register** — your tone and formality.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "forms",
+     "start": 87.453,
+     "end": 109.363,
+     "cap": "**Lens:** Match the blueprint! A **broadsheet article** uses a **headline** plus a **strapline** (one-sentence sub-headline) — zero drawn columns. A **speech** addresses the room ('Parents, governors, and fellow Year 11s —'), with zero '[applause]' tags or 'Thank you for listening'. A **formal essay** skips headings for a conceptual thesis.",
+     "who": "lens"
+    },
+    {
+     "id": "twos",
+     "start": 109.703,
+     "end": 122.716,
+     "cap": "**Ms Chen:** For formal letters, obey **never two S's**: opening 'Dear **S**ir or Madam' or 'Dear Editor' closes **'Yours faithfully'**; named ('Dear Councillor Tan', 'Dear Mrs Henderson') closes **'Yours sincerely'**.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "editor",
+     "start": 123.056,
+     "end": 140.635,
+     "cap": "Broadsheet letter model: 'Dear Editor, Recent calls to police commuters' pockets on morning trains confuse a symptom of urban exhaustion with its cause — and risk turning ticket inspectors into reluctant arbiters of etiquette.' Signed: **'Yours faithfully'**.",
+     "who": "narr"
+    },
+    {
+     "id": "peers",
+     "start": 140.975,
+     "end": 146.479,
+     "cap": "**Dev:** Wait — if I speak to **Year 11 peers**, can I use 'lowkey' and 'gonna' to sound relatable?",
+     "who": "dev"
+    },
+    {
+     "id": "dist",
+     "start": 146.819,
+     "end": 160.28,
+     "cap": "**Ms Chen:** Never! Peer register means shared references and warm solidarity in ambitious **Standard English**, never slang. Writing to governors, ministers, or editors demands **diplomatic steel**: challenge the policy while respecting the office.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "dual",
+     "start": 160.62,
+     "end": 172.204,
+     "cap": "**Subtext:** Avoid **genre evaporation** — saying 'Good morning Year 11' then writing a detached essay. And spot an open letter's **dual audience**: addressing one minister while performing before public readers.",
+     "who": "sub"
+    }
+   ]
+  },
+  {
+   "id": "sources",
+   "title": "Transforming Section A sources",
+   "short": "Re-forge sources",
+   "card": true,
+   "start": 173.104,
+   "end": 296.841,
+   "lines": [
+    {
+     "id": "wall",
+     "start": 174.904,
+     "end": 189.752,
+     "cap": "**Ms Chen:** Section B tests **100% original craft** sparked by Section A's **5–6 texts**. Copying **four or more consecutive words** is **verbatim lifting** — zero original style credit! And NEVER cite 'Source C': real readers have no exam insert!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "pipe",
+     "start": 190.092,
+     "end": 209.505,
+     "cap": "**Lens:** Run **Harvest, Distil, Re-Forge**! **Harvest** 3–4 facts with margin stars in Section A. **Distil** into real-world attribution ('Recent urban-health studies confirm', 'Municipal transport audits reveal'). **Re-Forge** scale and syntax into your own voice!",
+     "who": "lens"
+    },
+    {
+     "id": "tree",
+     "start": 209.845,
+     "end": 225.568,
+     "cap": "Raw Source E: 'Municipal tree-canopy loss reached 18% between 2014 and 2024; asphalt pavement temperatures in treeless wards averaged 7°C hotter during July peaks.'",
+     "who": "narr"
+    },
+    {
+     "id": "reforge",
+     "start": 225.908,
+     "end": 243.124,
+     "cap": "**Dev:** Re-forged for a speech: 'Having **stripped** **nearly a fifth** of our city's living shade in a single decade, can we honestly feign surprise when bare concrete **bakes** poorer neighbourhoods seven degrees hotter every July?' Human ratio, active verbs, rhetorical bite!",
+     "who": "dev"
+    },
+    {
+     "id": "trainee",
+     "start": 243.464,
+     "end": 259.549,
+     "cap": "**Ms Chen:** Same with '62% of apprentices quit unpaid placements within six months': 'When **more than three in five** young trainees are priced out… we are not testing grit — we are rationing ambition.' Even 1905's 'Twelve-hour looms' reframes modern unpaid digital overtime!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "hostile",
+     "start": 259.889,
+     "end": 281.436,
+     "cap": "**Subtext:** Try flipping a **hostile source**! Source C boasts a Meadow Park arena injects '£14 million into seasonal hospitality retail'. Re-forged: 'Developers trumpet a promised £14 million boost… yet trading a century-old public meadow for overpriced match-day burger stalls confuses transient private turnover with permanent civic wealth.'",
+     "who": "sub"
+    },
+    {
+     "id": "frame",
+     "start": 281.776,
+     "end": 295.941,
+     "cap": "**Subtext:** **Framing owns the fact**: 'online lectures save 9 hours of commuting weekly' becomes 'liberated study time' or 'atomised bedroom isolation'. Never invent absurd stats like '99.9% of doctors cried'!",
+     "who": "sub"
+    }
+   ]
+  },
+  {
+   "id": "rhetoric",
+   "title": "Ethos, logos, pathos & rhetoric",
+   "short": "Rhetorical poise",
+   "card": true,
+   "start": 296.841,
+   "end": 404.344,
+   "lines": [
+    {
+     "id": "shill",
+     "start": 298.641,
+     "end": 316.263,
+     "cap": "**Dev:** My draft screamed: 'How would YOU feel if your future was ruined?! Statistics show 94% of experts made up by Dr John Smith of Oxford University agree this is atrocious, horrific, and devastating!' Four **DAFOREST** ticks — yet Band 2 or 3?!",
+     "who": "dev"
+    },
+    {
+     "id": "triad",
+     "start": 316.603,
+     "end": 332.005,
+     "cap": "**Ms Chen:** Checklist-stuffing sounds fake! Balance Aristotle's **ELP Triad**: **Ethos** (credibility and fairness), **Logos** (causal logic and re-forged metrics), and **Pathos** (one dignified concrete human detail, zero cheese or double punctuation '?!').",
+     "who": "ms_chen"
+    },
+    {
+     "id": "hypo",
+     "start": 332.345,
+     "end": 347.599,
+     "cap": "**Hinge:** Upgrade crude rhetorical questions into **hypophora** — ask a pointed question and answer it yourself: 'What, then, does cutting youth arts save? Barely the cost of resurfacing two car parks — at the price of silencing a generation.' At most two rhetorical questions total!",
+     "who": "hinge"
+    },
+    {
+     "id": "tri",
+     "start": 347.939,
+     "end": 362.189,
+     "cap": "**Dev:** Swap synonym lists for an **escalating tricolon** — widening from individual to institution to principle: 'It narrows a student's curiosity, impoverishes our classrooms, and reduces education to an assembly line.'",
+     "who": "dev"
+    },
+    {
+     "id": "work",
+     "start": 362.529,
+     "end": 379.127,
+     "cap": "**Ms Chen:** Fuse hypophora and **antithesis** (sharp balanced contrast) on work experience: 'Does five days outside the exam hall genuinely jeopardise five years of schooling? **Hardly.** Education is meant to prepare young people **not merely to annotate the world from a desk, but to step into it**…'",
+     "who": "ms_chen"
+    },
+    {
+     "id": "chia",
+     "start": 379.467,
+     "end": 392.8,
+     "cap": "**Lens:** Try **anaphora** (repeated opening clauses) and **chiasmus** — an **AB → BA** mirror inversion: 'A city that closes its libraries to save money will soon need money to save its city.'",
+     "who": "lens"
+    },
+    {
+     "id": "lit",
+     "start": 393.14,
+     "end": 403.444,
+     "cap": "**Subtext:** Swap wild hyperbole for **litotes** — cool ironic understatement: 'Replacing trained school counsellors with a chatbot is **scarcely a triumph** of pastoral care.'",
+     "who": "sub"
+    }
+   ]
+  },
+  {
+   "id": "arc",
+   "title": "Cohesion & steelman rebuttal",
+   "short": "5-stage arc",
+   "card": true,
+   "start": 404.344,
+   "end": 500.519,
+   "lines": [
+    {
+     "id": "shop",
+     "start": 406.144,
+     "end": 414.741,
+     "cap": "**Dev:** At least my essay is organised! 'Firstly…' 'Secondly…' 'Furthermore…' 'In conclusion…' — wait, why is the Cliché Jar rattling?",
+     "who": "dev"
+    },
+    {
+     "id": "hcer",
+     "start": 415.081,
+     "end": 434.9,
+     "cap": "**Lens:** Shopping-list signposts glue disconnected boxes! Build the **5-Stage Arc — H-C-E-R-C**: **1. Hook** scene (never 'Today I am writing…'); **2. Context & Thesis**; **3. Evidential Core**; **4. Preemptive Steelman Rebuttal**; **5. Cyclical Call to Action**!",
+     "who": "lens"
+    },
+    {
+     "id": "echo",
+     "start": 435.24,
+     "end": 447.955,
+     "cap": "**Lens:** Link paragraphs smoothly with **echo transitions** (also called **lexical hooks** or **anadiplosis**): pick up a key word from Paragraph N's close and twist it in Paragraph N+1's opening!",
+     "who": "lens"
+    },
+    {
+     "id": "steel",
+     "start": 448.295,
+     "end": 459.836,
+     "cap": "**Subtext:** In Paragraph 4, **steelman, never strawman**! Never call opponents 'clueless idiots'. Earn **ethos** with a fair **concession** ('Admittedly…', 'Granted…') to their strongest objection, then pivot with **'Yet…'**!",
+     "who": "sub"
+    },
+    {
+     "id": "shop_ex",
+     "start": 460.176,
+     "end": 478.501,
+     "cap": "**Dev:** Workshop model: Para 3 ends '…warrant skill, not **instant** replacement.' Para 4 echoes 'instant': '**Admittedly**, treasurers… may view workshop lathes… as luxuries far costlier than **instant** digital simulations. **Yet** that short-term saving rests on a costly illusion…'",
+     "who": "dev"
+    },
+    {
+     "id": "endf",
+     "start": 478.841,
+     "end": 489.828,
+     "cap": "**Hinge:** Put **concession first, rebuttal second**: English places **end-focus weight** on the final main clause so your rebuttal lingers! Drop one **single-sentence paragraph** for dramatic pacing.",
+     "who": "hinge"
+    },
+    {
+     "id": "cyc",
+     "start": 490.168,
+     "end": 499.619,
+     "cap": "**Ms Chen:** Close with a **cyclical callback** to Paragraph 1's opening motif — now transformed — and NEVER introduce a brand-new, unanalysed argument in your conclusion!",
+     "who": "ms_chen"
+    }
+   ]
+  },
+  {
+   "id": "polish",
+   "title": "Syntax, tone & top-band SPaG",
+   "short": "SPaG & polish",
+   "card": true,
+   "start": 500.519,
+   "end": 605.527,
+   "lines": [
+    {
+     "id": "splice",
+     "start": 502.319,
+     "end": 518.959,
+     "cap": "**Ms Chen:** Technical accuracy weighs heavily in Paper 2B's **40 marks**. Spot two felonies: 'Public transport fares have risen three times this year, commuters are totally fed up, something needs to be done ASAP.' A **double comma splice** — joining full clauses with commas alone — plus slang!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "hinges",
+     "start": 519.299,
+     "end": 538.776,
+     "cap": "**Hinge:** Four punctuation power moves! **Colon (:)**: follows a full clause to spotlight a reveal ('…one inescapable truth**:** austerity had cost twice what it saved'). **Semicolon (;)**: balances antithesis ('Cynics see an expense**;** educators see an investment'). **Em-dashes (— … —)**: wry aside. Plus a **short sentence**: 'Nothing changed.'",
+     "who": "hinge"
+    },
+    {
+     "id": "fix",
+     "start": 539.116,
+     "end": 551.553,
+     "cap": "**Dev:** Repaired with a colon: 'Public transport fares have climbed three times in twelve months**:** commuters are exhausted, household budgets are strained, and reform can no longer wait.'",
+     "who": "dev"
+    },
+    {
+     "id": "subj",
+     "start": 551.893,
+     "end": 567.488,
+     "cap": "**Ms Chen:** Shade **modal verbs** ('may', 'ought to', 'cannot responsibly'), cut formal contractions ('won't', 'can't'), and use the **formal subjunctive** (hypothetical): '**Were the Board to curtail** curricular music provision, the consequences would be deeply inequitable…'",
+     "who": "ms_chen"
+    },
+    {
+     "id": "verbs",
+     "start": 567.828,
+     "end": 584.127,
+     "cap": "**Subtext:** Beat **thesaurus bloat**: one surgical verb ('erodes', 'commodifies', 'contended') beats 'argued strongly'. Vary **sentence openers** — participle ('Stripped of funding,…'), concessive ('Granted,…'), or prepositional ('Behind the glossy brochure,…')!",
+     "who": "sub"
+    },
+    {
+     "id": "audit",
+     "start": 584.467,
+     "end": 604.627,
+     "cap": "**Ms Chen:** Protect your **60-minute clock**: **6 minutes** planning FAP-R and your 5-stage spine, **50 minutes** drafting, and **4 minutes** strictly for your **SPaG audit** — hunt comma splices, apostrophes ('its' vs 'it's'; 'students'' vs 'student's'), spellings ('privilege', 'consensus', 'indispensable'), and your sign-off!",
+     "who": "ms_chen"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 605.527,
+   "end": 700.313,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 607.327,
+     "end": 614.473,
+     "cap": "**Ms Chen:** Four Grade-9 formulas and six Paper 2B examiner traps — memorise these and my Cliché Jar stays empty.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "hooks",
+     "start": 614.813,
+     "end": 635.379,
+     "cap": "**Dev:** **FAP-R** (Form, Audience, Purpose, Register). **NEVER TWO S's** (Sir/Madam → faithfully; named → sincerely). **ELP TRIAD** (Ethos, Logos, Pathos). **H-C-E-R-C** (Hook, Context, Evidence, Rebuttal, Cyclical close). And **6 + 50 + 4 = 60 min**!",
+     "who": "dev"
+    },
+    {
+     "id": "t1",
+     "start": 635.719,
+     "end": 646.087,
+     "cap": "**Ms Chen:** Trap 1: **salutation mismatch** ('Dear Sir or Madam' + 'Yours sincerely') or **drawing fake newspaper columns**! Use Headline, Strapline, and authentic register.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "t2",
+     "start": 646.427,
+     "end": 654.96,
+     "cap": "**Subtext:** Trap 2: **verbatim lifting** (4+ consecutive words from Section A) or citing 'Source C'. Harvest, distil, and re-forge!",
+     "who": "sub"
+    },
+    {
+     "id": "t3",
+     "start": 655.3,
+     "end": 667.055,
+     "cap": "**Dev:** Trap 3: **fake statistics** ('98.7% of Harvard scientists') or noisy **DAFOREST stuffing** ('?!'). Balance Ethos, Logos, and restrained Pathos!",
+     "who": "dev"
+    },
+    {
+     "id": "t4",
+     "start": 667.395,
+     "end": 679.683,
+     "cap": "**Lens:** Trap 4: **genre evaporation** (forgetting speech voice after line 1) and **shopping-list transitions** ('Firstly / Secondly / In conclusion'). Use echo transitions!",
+     "who": "lens"
+    },
+    {
+     "id": "t5",
+     "start": 680.023,
+     "end": 689.239,
+     "cap": "**Subtext:** Trap 5: **strawman ridicule** ('clueless idiots') or skipping counter-arguments. Steelman the strongest objection with 'Admittedly… Yet…'!",
+     "who": "sub"
+    },
+    {
+     "id": "t6",
+     "start": 689.579,
+     "end": 699.413,
+     "cap": "**Hinge:** Trap 6: **comma splices**, peer slang, apostrophe slips, or spending **80 minutes on Section A** and starving Section B's **40 marks**! Guard your 60 minutes!",
+     "who": "hinge"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 700.313,
+   "end": 834.955,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 702.113,
+     "end": 708.3,
+     "cap": "**Dev:** Five rapid Paper 2B questions! Call out your answer before the countdown ring closes.",
+     "who": "dev"
+    },
+    {
+     "id": "q1",
+     "start": 708.64,
+     "end": 717.131,
+     "cap": "**Ms Chen:** Question 1: If a formal letter opens with a **named** salutation — 'Dear Mrs Henderson,' — what exact two-word complimentary close must you use?",
+     "who": "ms_chen"
+    },
+    {
+     "id": "a1",
+     "start": 721.471,
+     "end": 728.596,
+     "cap": "**Ms Chen:** **Yours sincerely**! Never two S's: named recipient → 'Yours sincerely'; 'Dear Sir or Madam' → 'Yours faithfully'.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "q2",
+     "start": 728.936,
+     "end": 736.808,
+     "cap": "**Subtext:** Question 2: What two-word exam fault occurs when you copy 4+ consecutive words directly from Section A into Section B?",
+     "who": "sub"
+    },
+    {
+     "id": "a2",
+     "start": 741.148,
+     "end": 748.188,
+     "cap": "**Dev:** **Verbatim lifting**! Always harvest, distil into real-world attribution, and re-forge in your own voice!",
+     "who": "dev"
+    },
+    {
+     "id": "q3",
+     "start": 748.528,
+     "end": 760.816,
+     "cap": "**Hinge:** Question 3: What single rhetorical term names asking a question and **immediately answering it yourself** ('Does five days outside the exam hall genuinely jeopardise five years of schooling? Hardly.')?",
+     "who": "hinge"
+    },
+    {
+     "id": "a3",
+     "start": 765.156,
+     "end": 770.575,
+     "cap": "**Hinge:** **Hypophora**! It steers the audience directly to your verdict without leaving doubt hanging.",
+     "who": "hinge"
+    },
+    {
+     "id": "q4",
+     "start": 770.915,
+     "end": 781.24,
+     "cap": "**Lens:** Question 4: What single rhetorical term names briefly granting a valid point to the opposing side ('Admittedly…', 'Granted…') before your rebuttal?",
+     "who": "lens"
+    },
+    {
+     "id": "a4",
+     "start": 785.58,
+     "end": 791.681,
+     "cap": "**Lens:** A **concession**! Steelmanning the strongest opposing case before your 'Yet…' pivot builds **ethos**.",
+     "who": "lens"
+    },
+    {
+     "id": "q5",
+     "start": 792.021,
+     "end": 801.621,
+     "cap": "**Hinge:** Question 5: What two-word grammatical error joins two complete independent clauses with a comma alone ('Fares rose again, commuters protested')?",
+     "who": "hinge"
+    },
+    {
+     "id": "a5",
+     "start": 805.961,
+     "end": 813.556,
+     "cap": "**Dev:** A **comma splice**! Fix it with a **semicolon**, a **colon** (if causal), a coordinating conjunction, or a **full stop**.",
+     "who": "dev"
+    },
+    {
+     "id": "outro",
+     "start": 813.896,
+     "end": 819.763,
+     "cap": "**Ms Chen:** Sharp work. Now open **Practise** for the Quick check, drills, and AI-marked Paper 2B tasks!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "sting1",
+     "start": 820.103,
+     "end": 826.865,
+     "cap": "**Ms Chen:** Dev — authentic voice, re-forged sources, zero comma splices. You have earned your Grade-9 formal letter stamp!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "sting2",
+     "start": 827.205,
+     "end": 833.755,
+     "cap": "**Dev:** Dear Ms Chen, your praise is scarcely undeserved — wait for it — **colon**: **Yours sincerely**, Dev!",
+     "who": "dev"
+    }
+   ]
+  }
+ ],
+ "total": 834.955
+}

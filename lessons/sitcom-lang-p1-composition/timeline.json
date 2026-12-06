@@ -1,0 +1,514 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Five Lenses, Zero Explosions",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 77.228,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 10.2,
+     "cap": "Room S4, Singapore. The Sixth Form Press Room. Four weeks before OxfordAQA 9270 Paper 1 Section B.",
+     "who": "narr"
+    },
+    {
+     "id": "dev1",
+     "start": 10.54,
+     "end": 24.641,
+     "cap": "**Dev:** Listen to my descriptive mock, Ms Chen! 'The railway station was very cold, empty, and scary at midnight.' Then 'Suddenly a masked stranger grabbed my bag...', a Cairo helicopter crashes, and it was all a dream!",
+     "who": "dev"
+    },
+    {
+     "id": "jar1",
+     "start": 24.981,
+     "end": 31.744,
+     "cap": "**Ms Chen:** Four dollars in the Cliché Jar, Dev! Telling not showing, an action hijack, 'it was all a dream', and three comma splices.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "dev2",
+     "start": 32.084,
+     "end": 38.036,
+     "cap": "**Dev:** Wait — I even squeezed in 'lugubrious, cerulean precipitation'! Why isn't that Grade 9?",
+     "who": "dev"
+    },
+    {
+     "id": "lens1",
+     "start": 38.376,
+     "end": 54.483,
+     "cap": "**Lens:** Paper 1 Section B gives about **60 minutes** — half of the two-hour paper — for **one composition** worth **40 marks**: **30** for content and organisation, plus **10** (a quarter) purely for **SPaG** (spelling, punctuation, and grammar)!",
+     "who": "lens"
+    },
+    {
+     "id": "sub1",
+     "start": 54.823,
+     "end": 62.204,
+     "cap": "**Subtext:** Across **descriptive**, **narrative**, or **discursive** prompts, deliberate craft beats Hollywood chaos and thesaurus stuffing every time.",
+     "who": "sub"
+    },
+    {
+     "id": "hinge1",
+     "start": 62.544,
+     "end": 70.032,
+     "cap": "**Hinge:** Behold the Paper 1B cure — wait for it — **colon**: **ZOOM-5**, **ARC-4**, the **Punctuation Quartet**, **THESIS-5**, and **PACE**!",
+     "who": "hinge"
+    },
+    {
+     "id": "title",
+     "start": 70.372,
+     "end": 75.428,
+     "cap": "**BETWEEN THE LINES** — Episode 2: Five Lenses, Zero Explosions.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "sensory",
+   "title": "Sensory zoom & show-don't-tell",
+   "short": "Sensory zoom",
+   "card": true,
+   "start": 77.228,
+   "end": 184.304,
+   "lines": [
+    {
+     "id": "raila",
+     "start": 79.028,
+     "end": 98.42,
+     "cap": "Railway station openings. Draft A: 'The railway station was very cold, empty, and scary at midnight.' Draft B: 'Sodium lamps bled amber slicks across the **rain-varnished tarmac**; overhead, the departure board **clicked through blank black slats** to an **audience of chained luggage trolleys**.'",
+     "who": "narr"
+    },
+    {
+     "id": "show",
+     "start": 98.76,
+     "end": 109.576,
+     "cap": "**Subtext:** Zero emotion labels! That is **show-don't-tell** — concrete sensory evidence: cold damp in **'rain-varnished tarmac'**, and abandonment in **'chained luggage trolleys'** as the sole **'audience'**.",
+     "who": "sub"
+    },
+    {
+     "id": "zoom5",
+     "start": 109.916,
+     "end": 129.223,
+     "cap": "**Lens:** Never hijack description with plot! Plan **ZOOM-5**: 1. **Wide Sky** with **pathetic fallacy** (mood onto weather); 2. **Mid-Ground** + one **extended metaphor**; 3. **Micro-Object Close-Up**; 4. **Non-Visual Senses**; 5. **Sky Return** with altered light!",
+     "who": "lens"
+    },
+    {
+     "id": "senses",
+     "start": 129.563,
+     "end": 140.443,
+     "cap": "**Ms Chen:** Anchor every paragraph in two non-visual senses: **auditory** (sound), **olfactory** (smell), **tactile** (touch), or **gustatory** (taste) — ditching clichés like 'as hot as fire'!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "market",
+     "start": 140.783,
+     "end": 156.463,
+     "cap": "**Dev:** Listen to the Grade-9 market: 'crushed cardamom and diesel exhaust thickened the alley air into a warm, peppery broth. Brass scales chimed… a fishmonger's thumb — **silvered with herring scales** — slit ice-blocks that **hissed** onto warm cobbles.'",
+     "who": "dev"
+    },
+    {
+     "id": "dentist",
+     "start": 156.803,
+     "end": 169.709,
+     "cap": "**Ms Chen:** Upgrade 'feeling very anxious while rain fell': **'a neurotic drizzle drummed irregular Morse code against the sill'**, sharp **'clove-oil antiseptic'**, and a thumb worrying a **'dog-eared corner of a three-year-old travel magazine'**.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "cliches",
+     "start": 170.049,
+     "end": 183.404,
+     "cap": "**Lens:** Coin **hyphenated compound modifiers** — **'rain-varnished'**, **'salt-stiffened'**, **'neon-bruised'** — and kill dead clichés: 'cold as ice', 'quiet as a mouse', 'pitch black', 'heart pounding like a drum'!",
+     "who": "lens"
+    }
+   ]
+  },
+  {
+   "id": "narrative",
+   "title": "Cyclical framing & tight narratives",
+   "short": "Micro-narrative",
+   "card": true,
+   "start": 184.304,
+   "end": 286.815,
+   "lines": [
+    {
+     "id": "candxy",
+     "start": 186.104,
+     "end": 204.771,
+     "cap": "Compare two 60-minute stories. Candidate X: secret map, Cairo helicopter crash, ancient curse, 'it was all a dream'. Candidate Y: **500 words set during a twelve-minute piano recital**, where a **chipped metronome** echoes a quarrel with her estranged brother.",
+     "who": "narr"
+    },
+    {
+     "id": "rule1",
+     "start": 205.111,
+     "end": 220.001,
+     "cap": "**Ms Chen:** Candidate X collapses into 'and then…' summary. Candidate Y wins Grade 9 via the **Rule of One**: **1 protagonist**, **max 2 characters**, **1 tension**, **no more than 15 minutes** real time inside **500–650 words**!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "arc4",
+     "start": 220.341,
+     "end": 238.24,
+     "cap": "**Lens:** Use **ARC-4**! 1. Open **in medias res** (mid-action — no 7:00 a.m. toast!), planting a **motif** (a recurring symbolic object). 2. One brief **analepsis** (flashback). 3. **Quiet epiphany**. 4. **Transformed cyclical ending**!",
+     "who": "lens"
+    },
+    {
+     "id": "teacup",
+     "start": 238.58,
+     "end": 250.953,
+     "cap": "**Dev:** Like the apology teacup! Opening: 'Hot tap-water hissed over my knuckles, steaming the **hairline glue-scar** along my mother's **blue porcelain cup** while her footsteps paused on the stairs behind me.'",
+     "who": "dev"
+    },
+    {
+     "id": "teacup2",
+     "start": 251.293,
+     "end": 262.067,
+     "cap": "**Subtext:** Closing: 'Setting the warm blue cup between us — **glue-scar turned outward in the morning light** — I poured the tea and waited for her to sit.' **Action-as-subtext** beats corny 'I forgive you' speeches!",
+     "who": "sub"
+    },
+    {
+     "id": "latchkey",
+     "start": 262.407,
+     "end": 272.86,
+     "cap": "**Ms Chen:** Draft your final line **first** — like the **brass latchkey**: 'no longer a cold weight anchoring me to my father's silence, but light enough, at last, to leave behind beside the unlatched door.'",
+     "who": "ms_chen"
+    },
+    {
+     "id": "bans",
+     "start": 273.2,
+     "end": 285.915,
+     "cap": "**Dev:** Keep dialogue minimal (**2–4 oblique lines**), signal flashbacks with **past perfect** ('Three winters earlier, he had promised…'), drop a **one-sentence fulcrum paragraph**, and ban 'it was all a dream'!",
+     "who": "dev"
+    }
+   ]
+  },
+  {
+   "id": "rhythm",
+   "title": "Sentence rhythm & punctuation",
+   "short": "Rhythm & SPaG",
+   "card": true,
+   "start": 286.815,
+   "end": 378.66,
+   "lines": [
+    {
+     "id": "splice",
+     "start": 288.615,
+     "end": 299.58,
+     "cap": "**Hinge:** Spot the SPaG killer: 'The ferry horn echoed across the harbour**,** gulls rose in a white cloud from the pier.' That is a **comma splice** — two independent clauses glued illegally by a weak comma!",
+     "who": "hinge"
+    },
+    {
+     "id": "cure",
+     "start": 299.92,
+     "end": 310.459,
+     "cap": "**Ms Chen:** Cure every splice — like 'Rain lashed the glass, the candle flickered' — with a **semicolon**, **colon**, **full stop**, **conjunction** (', and'), or **subordination** ('As the ferry horn echoed…').",
+     "who": "ms_chen"
+    },
+    {
+     "id": "quartet",
+     "start": 310.799,
+     "end": 327.183,
+     "cap": "**Hinge:** Deploy the **Punctuation Quartet**! **Colon (:)** reveals: 'One truth remained**:** nobody was coming.' **Semicolon (;)** balances: 'Outside, hail lashed the slate**;** inside, peat embers glowed.' **Em-dash (—)** jolts: 'I reached for the handle **—** and froze.' **Ellipsis (…)** — at most **once**!",
+     "who": "hinge"
+    },
+    {
+     "id": "rules",
+     "start": 327.523,
+     "end": 340.451,
+     "cap": "**Hinge:** Two iron rules! A colon's left side **must** be a complete clause — never 'The things I saw were: trees, cars…'. And **both sides** of a semicolon must stand alone! Ban '!!' and 'BOOM!' too.",
+     "who": "hinge"
+    },
+    {
+     "id": "cadence",
+     "start": 340.791,
+     "end": 360.716,
+     "cap": "**Dev:** Vary pace with the **3-Speed Cadence**! 1. **Fronted opener** ('Shivering beneath the awning, …'). 2. A **28–38 word periodic or cumulative wave** with **tricolon** (three-part list) or **polysyndeton** (repeated conjunctions). 3. A **2–6 word drop**: **'Nobody answered.'**",
+     "who": "dev"
+    },
+    {
+     "id": "corridor",
+     "start": 361.056,
+     "end": 377.76,
+     "cap": "**Ms Chen:** Watch choppy 'I walked down the corridor…' transform: 'With every hesitant step down the corridor, warped floorboards groaned beneath my boots **— dry, hollow, accusing —** while a cellar draught coiled icy fingers around my ankles**: I froze.**' Never start three sentences in a row with 'I' or 'The'!",
+     "who": "ms_chen"
+    }
+   ]
+  },
+  {
+   "id": "discursive",
+   "title": "Discursive balance & steelmanning",
+   "short": "Discursive",
+   "card": true,
+   "start": 378.66,
+   "end": 476.629,
+   "lines": [
+    {
+     "id": "social",
+     "start": 380.46,
+     "end": 404.332,
+     "cap": "On 'Social media has destroyed genuine human friendship': Candidate A rants 'I completely agree 100%!!… Everyone who uses apps is fake and lonely!' Candidate B counters: '…overlooks how **diaspora families and isolated rural teenagers** sustain vital lifelines online**; nevertheless**,… companionship **risks** thinning into performance.'",
+     "who": "narr"
+    },
+    {
+     "id": "steel",
+     "start": 404.672,
+     "end": 419.179,
+     "cap": "**Subtext:** A **discursive essay** weighs complexity like a broadsheet columnist. Candidate B uses **steelmanning** — building the **strongest, fairest opposing case**, opposite of mocking a weak **strawman** — plus **modal nuance** ('risks', 'may', 'tends to', 'seldom')!",
+     "who": "sub"
+    },
+    {
+     "id": "thesis5",
+     "start": 419.519,
+     "end": 437.652,
+     "cap": "**Ms Chen:** Plan five paragraphs with **THESIS-5**: 1. Hook + nuanced thesis (cut 'In this essay I am going to discuss…'). 2. Angle 1: social mechanism. 3. Angle 2: deeper human values. 4. **Concession & Rebuttal Pivot** ('Admittedly… Yet…'). 5. Measured **synthesis** reframing the question!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "exams",
+     "start": 437.992,
+     "end": 458.173,
+     "cap": "**Dev:** Check the exam-debate pivot: 'Admittedly, anonymised terminal examinations remain one of education's fairest shields against patronage… **Nevertheless**, when schooling narrows three years of inquiry into memorizing mark-scheme formulas… assessment **stops measuring curiosity and begins replacing it.**'",
+     "who": "dev"
+    },
+    {
+     "id": "rhetoric",
+     "start": 458.513,
+     "end": 475.729,
+     "cap": "**Hinge:** Use **hypophora** (a sharp question immediately answered) and **antithesis** (balanced contrast: 'We have multiplied credentials**;** we have rationed wisdom.'). Add markers like **Admittedly, Granted, Ostensibly, Conversely** — and NEVER invent fake stats like '99.8% of doctors at Oxford'!",
+     "who": "hinge"
+    }
+   ]
+  },
+  {
+   "id": "polish",
+   "title": "Precision register & PACE audit",
+   "short": "Polish & PACE",
+   "card": true,
+   "start": 476.629,
+   "end": 576.752,
+   "lines": [
+    {
+     "id": "purple",
+     "start": 478.429,
+     "end": 489.224,
+     "cap": "**Dev:** So what failed in: 'The **lugubrious, cerulean precipitation** cascaded **plethora-like** upon my multitudinous emerald umbrella while I **perambulated lugubriously**'?",
+     "who": "dev"
+    },
+    {
+     "id": "malaprop",
+     "start": 489.564,
+     "end": 504.796,
+     "cap": "**Ms Chen:** **Purple prose** and **malapropism** (misusing fancy words)! 'Plethora' is a noun, blue rain makes no sense, and 'lugubriously' repeats. Compare Grade-9 precision: 'Slanted sleet **needled** the **canvas ribs** of my umbrella as I **ducked** into the station arch.'",
+     "who": "ms_chen"
+    },
+    {
+     "id": "verbs",
+     "start": 505.136,
+     "end": 518.533,
+     "cap": "**Subtext:** **Muscular verbs beat stacked adjectives!** Swap 'walked slowly and tiredly' for **trudged**, 'looked closely' for **scrutinised**, 'shone unsteadily' for **guttered** or **smouldered**, 'made weaker' for **eroded** — and delete **'very'** and **'really'** everywhere!",
+     "who": "sub"
+    },
+    {
+     "id": "clock",
+     "start": 518.873,
+     "end": 540.079,
+     "cap": "**Lens:** Guard the **60-minute clock**: **5–10 min** plan, **45 min** drafting **450–650 words**, **5 min** proofreading! Break paragraphs via **TiPToP** (**Ti**me, **P**lace, **To**pic, **P**erson) — new speaker, new line; punctuation inside quotes: '\"Wait here,\" she whispered.'",
+     "who": "lens"
+    },
+    {
+     "id": "pace",
+     "start": 540.419,
+     "end": 557.891,
+     "cap": "**Ms Chen:** **10 of 40 marks** are pure **SPaG**! Run **PACE**: **P** — Punctuation, splices, **its** vs **it's**. **A** — Agreement & zero **tense drift**. **C** — Confusables: **affect** (verb) vs **effect** (noun), their/there/they're, definitely, separate. **E** — Echoes & 'very/really' cuts!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "harbour",
+     "start": 558.231,
+     "end": 575.852,
+     "cap": "**Hinge:** Watch **PACE** fix four errors! Draft: 'The storm severely **effected** the harbour**,** waves crashed over **it's** stone wall and **pushes** fishing boats onto the shingle.' Fixed: '…severely **affected** the harbour**;** waves crashed over **its** stone wall and **hurled** fishing boats onto the shingle.'",
+     "who": "hinge"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 576.752,
+   "end": 648.925,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 578.552,
+     "end": 585.507,
+     "cap": "**Ms Chen:** Three Grade-9 memory hooks and six Paper 1B examiner traps — nail these and your 40-mark essay shines.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "hooks",
+     "start": 585.847,
+     "end": 596.663,
+     "cap": "**Dev:** **ZOOM-5** for slow descriptive lenses. **ARC-4** plus **TiPToP** for tight cyclical stories and clean paragraphs. And **PACE** inside your final **5 minutes**!",
+     "who": "dev"
+    },
+    {
+     "id": "t1",
+     "start": 597.003,
+     "end": 605.024,
+     "cap": "**Ms Chen:** Trap 1: repeated **comma splices** ('The door slammed, nobody moved') or posh-comma semicolons — check both clauses stand alone!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "t2",
+     "start": 605.364,
+     "end": 613.961,
+     "cap": "**Lens:** Trap 2: turning a **descriptive** prompt into an action plot by Paragraph 2, or ending a narrative with **'it was all a dream'**!",
+     "who": "lens"
+    },
+    {
+     "id": "t3",
+     "start": 614.301,
+     "end": 623.027,
+     "cap": "**Dev:** Trap 3: **purple prose** ('lugubrious, gargantuan, azure ocean')! One exact dynamic verb beats four random adjectives.",
+     "who": "dev"
+    },
+    {
+     "id": "t4",
+     "start": 623.367,
+     "end": 632.689,
+     "cap": "**Subtext:** Trap 4: one-sided **discursive rants** or invented stats ('94.7% of Cambridge professors agree') — **steelman** before rebutting!",
+     "who": "sub"
+    },
+    {
+     "id": "t5",
+     "start": 633.029,
+     "end": 639.429,
+     "cap": "**Hinge:** Trap 5: **tense drift** mid-story ('walked… whispers') and walls of text ignoring **TiPToP** breaks!",
+     "who": "hinge"
+    },
+    {
+     "id": "t6",
+     "start": 639.769,
+     "end": 648.025,
+     "cap": "**Ms Chen:** Trap 6: skipping **PACE** — dropping easy marks on **its/it's**, **affect/effect**, **definitely**, and **separate**!",
+     "who": "ms_chen"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 648.925,
+   "end": 772.324,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 650.725,
+     "end": 656.891,
+     "cap": "**Dev:** Five rapid Paper 1B questions! Say each answer aloud before the timer ring closes.",
+     "who": "dev"
+    },
+    {
+     "id": "q1",
+     "start": 657.231,
+     "end": 662.372,
+     "cap": "**Lens:** Question 1: Which 9-letter sensory adjective refers to the sense of **smell**?",
+     "who": "lens"
+    },
+    {
+     "id": "a1",
+     "start": 666.712,
+     "end": 673.304,
+     "cap": "**Lens:** **Olfactory**! Pair it with **tactile** (touch), **auditory** (sound), or **gustatory** (taste).",
+     "who": "lens"
+    },
+    {
+     "id": "q2",
+     "start": 673.644,
+     "end": 682.177,
+     "cap": "**Subtext:** Question 2: What 5-letter literary term names a concrete object — like a cracked teacup — threaded through a story to track emotional change?",
+     "who": "sub"
+    },
+    {
+     "id": "a2",
+     "start": 686.517,
+     "end": 691.019,
+     "cap": "**Subtext:** A **motif** — planted in medias res and transformed in a **cyclical ending**!",
+     "who": "sub"
+    },
+    {
+     "id": "q3",
+     "start": 691.359,
+     "end": 699.529,
+     "cap": "**Hinge:** Question 3: What two-word error joins two independent clauses with only a comma — like 'Rain lashed the glass, the candle flickered'?",
+     "who": "hinge"
+    },
+    {
+     "id": "a3",
+     "start": 703.869,
+     "end": 710.099,
+     "cap": "**Hinge:** A **comma splice**! Cure it with a semicolon, colon, full stop, conjunction, or subordination.",
+     "who": "hinge"
+    },
+    {
+     "id": "q4",
+     "start": 710.439,
+     "end": 718.033,
+     "cap": "**Ms Chen:** Question 4: What discursive verb — opposite of strawmanning — means presenting the strongest, fairest opposing view before rebutting it?",
+     "who": "ms_chen"
+    },
+    {
+     "id": "a4",
+     "start": 722.373,
+     "end": 726.384,
+     "cap": "**Ms Chen:** **Steelmanning** — paired with a concessive pivot like 'Admittedly… nevertheless…'!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "q5",
+     "start": 726.724,
+     "end": 734.66,
+     "cap": "**Dev:** Question 5: In 'the gull spread ___ wings', do you write **its** with zero apostrophe, or **it's** with an apostrophe?",
+     "who": "dev"
+    },
+    {
+     "id": "a5",
+     "start": 739.0,
+     "end": 748.045,
+     "cap": "**Dev:** **its** — zero apostrophe! Possessive **its** matches 'his' or 'hers'; **it's** always contracts 'it is' or 'it has'.",
+     "who": "dev"
+    },
+    {
+     "id": "outro",
+     "start": 748.385,
+     "end": 755.02,
+     "cap": "**Ms Chen:** Superb control. Now open **Practise** for the Quick check, drills, and AI-marked Paper 1B compositions!",
+     "who": "ms_chen"
+    },
+    {
+     "id": "sting1",
+     "start": 755.36,
+     "end": 763.744,
+     "cap": "**Ms Chen:** Dev — I marked your new draft. Five lenses, zero comma splices, zero Cairo explosions. Here is a dollar back from the Cliché Jar.",
+     "who": "ms_chen"
+    },
+    {
+     "id": "sting2",
+     "start": 764.084,
+     "end": 771.124,
+     "cap": "**Dev:** YES! Wait — does that mean my prose is finally… wait for it… **colon**: no longer lugubriously cerulean?!",
+     "who": "dev"
+    }
+   ]
+  }
+ ],
+ "total": 772.324
+}
