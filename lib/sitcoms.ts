@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Cliché Jar",
     "dek": "Dev's Band-2 mock draft fills Ms Chen's Cliché Jar in twelve seconds flat, and an iceberg, a camera lens and a dramatic colon stage an intervention — eight scenes.",
     "minutes": 12,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "wXQbUvxCQXE"
   },
   "lang-p1-composition": {
     "href": "/lessons/sitcom-lang-p1-composition.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Five Lenses, Zero Explosions",
     "dek": "Dev's Paper 1B mock crams a masked mugger, a Cairo helicopter crash and three comma splices onto page one, so Lens, Subtext and Hinge rebuild his craft from scratch — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "uUYdTsJ-mBA"
   },
   "lang-p2-sources": {
     "href": "/lessons/sitcom-lang-p2-sources.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Source Silo",
     "dek": "Dev writes a siloed 'Source A says, Source B says' mock and pulls his best quote from Source E by mistake, so Ms Chen, Subtext, Lens and Hinge stage a multi-source rescue — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "NQLNLIZnzFY"
   },
   "lang-p2-directed": {
     "href": "/lessons/sitcom-lang-p2-directed.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Yours Faithfully, Dev",
     "dek": "Dev's Paper 2B letter opens 'Dear Sir', lifts Source E verbatim, invents ninety-four per cent of Oxford experts, and signs 'Yours sincerely' — so Ms Chen, Subtext, Lens and Hinge rebuild his directed writing craft — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "JFhd8skmJJU"
   },
   "lit-of-mice-and-men": {
     "href": "/lessons/sitcom-lit-of-mice-and-men.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Best-Laid Mock Essays",
     "dek": "Dev opens his closed-book Of Mice and Men essay with a Hoover history lecture, hunts for a missing extract, and calls Curley's wife an evil temptress — so Ms Chen, Subtext, Lens and Hinge rebuild his AO1 and AO4 craft — eight scenes.",
     "minutes": 12,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "n2dmUzchN4Q"
   },
   "lit-inspector-calls": {
     "href": "/lessons/sitcom-lit-inspector-calls.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "An Examiner Calls",
     "dek": "Dev opens his open-book An Inspector Calls essay with two pages of bolt-on Titanic history, treats Goole like a real detective, and skips stagecraft — so Ms Chen, Subtext, Lens and Hinge stage an interrogation — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "17EVlP4_Wkw"
   },
   "lit-macbeth": {
     "href": "/lessons/sitcom-lit-macbeth.html",
@@ -65,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Out, Damned Cliché!",
     "dek": "Dev jinxes Room S4 by shouting Macbeth backstage, dumps bolt-on King James history, and blames the Witches for everything — so Ms Chen, Subtext, Lens and Hinge stage a Jacobean intervention — eight scenes.",
     "minutes": 12,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "AjthwpY-J0I"
   },
   "lit-poetry": {
     "href": "/lessons/sitcom-lit-poetry.html",
@@ -73,6 +81,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Verse Case Scenario",
     "dek": "Dev opens his Edexcel 4ET1 Poetry mock with a Browning Wikipedia biography, glues two separate block essays together, and claims enjambment 'makes it flow' — so Ms Chen, Subtext, Lens and Hinge stage a poetic rescue — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "kNyMTCmftOE"
   }
 };
